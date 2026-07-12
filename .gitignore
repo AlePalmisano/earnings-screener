@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets / local env
+.env
+*.local
+
+# Generated data & outputs (regenerable via the pipeline)
+data/universe/*.csv
+data/signals/*.csv
+data/signals/*.json
+data/*.csv
+output/*.csv
+
+# Keep the directory scaffolding
+!**/.gitkeep
+
+# Harness / local agent state
+.claude/

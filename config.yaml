@@ -1,0 +1,264 @@
+# Earnings Screener Configuration
+# Last updated: July 2026
+
+# ============================================================
+# PORTFOLIO CONSTRAINTS
+# ============================================================
+portfolio:
+  total_value: 212400
+  max_position_size: 6000
+  min_position_size: 4000
+  max_tactical_pct: 15          # Max 15% of portfolio in tactical
+  max_simultaneous: 5
+  stop_loss_pct: -15
+  take_profit_pct: 25
+  max_hold_months: 6
+
+# ============================================================
+# MARKET DEFINITIONS
+# ============================================================
+markets:
+  US:
+    enabled: true
+    universe_source: "finviz"    # finvizfinance screener
+    min_market_cap: 1_000_000_000      # $1B
+    min_avg_volume: 500_000
+    min_price: 5.0
+    exchanges: ["NYSE", "NASDAQ"]
+    exclude_sectors: ["Utilities", "Real Estate"]  # Not tactical candidates
+    checklist_type: "5-point"
+    min_checklist_score: 3
+    signals: ["price_dislocation", "short_interest", "insider_buys", "estimate_momentum", "valuation_extreme"]
+    yfinance_suffix: ""          # No suffix for US tickers
+
+  Europe:
+    enabled: true
+    universe_source: "stoxx_600"  # STOXX Europe 600 components
+    min_market_cap: 2_000_000_000      # $2B (larger threshold, less liquid)
+    min_avg_volume: 200_000
+    min_price: 1.0
+    checklist_type: "5-point"
+    min_checklist_score: 3
+    signals: ["price_dislocation", "short_interest", "insider_buys", "estimate_momentum", "valuation_extreme"]
+    # yfinance suffixes by exchange
+    exchange_suffixes:
+      London: ".L"
+      Paris: ".PA"
+      Frankfurt: ".DE"
+      Amsterdam: ".AS"
+      Milan: ".MI"
+      Madrid: ".MC"
+      Zurich: ".SW"
+      Stockholm: ".ST"
+      Helsinki: ".HE"
+      Copenhagen: ".CO"
+      Oslo: ".OL"
+      Brussels: ".BR"
+    # Short interest data sources (regulatory disclosures)
+    short_interest_sources:
+      UK: "FCA"          # Financial Conduct Authority short selling register
+      France: "AMF"      # Autorité des marchés financiers
+      Germany: "BaFin"   # Bundesanzeiger net short positions
+      Italy: "CONSOB"    # Commissione Nazionale per le Società e la Borsa
+      Netherlands: "AFM" # Autoriteit Financiële Markten
+
+  Korea:
+    enabled: true
+    universe_source: "kospi_200"  # KOSPI 200 index components
+    min_market_cap: 2_000_000_000
+    min_avg_volume: 100_000
+    min_price: 1000              # KRW, different scale
+    checklist_type: "3-point"    # No insider data, no revenue acceleration
+    min_checklist_score: 2
+    signals: ["price_dislocation", "short_interest", "estimate_momentum", "valuation_extreme"]
+    yfinance_suffix: ".KS"       # KOSPI suffix
+    kosdaq_suffix: ".KQ"
+    # Key tickers for manual inclusion
+    key_tickers:
+      - "005930.KS"   # Samsung Electronics
+      - "000660.KS"   # SK Hynix
+      - "373220.KS"   # LG Energy Solution
+      - "207940.KS"   # Samsung Biologics
+      - "005380.KS"   # Hyundai Motor
+      - "006400.KS"   # Samsung SDI
+      - "035420.KS"   # NAVER
+      - "035720.KS"   # Kakao
+      - "068270.KS"   # Celltrion
+
+  Taiwan:
+    enabled: true
+    universe_source: "msci_taiwan"  # MSCI Taiwan Index components
+    min_market_cap: 5_000_000_000   # $5B (focus on large caps)
+    min_avg_volume: 100_000
+    checklist_type: "3-point"
+    min_checklist_score: 2
+    signals: ["price_dislocation", "short_interest", "estimate_momentum", "valuation_extreme"]
+    yfinance_suffix: ".TW"
+    # Key tickers for manual inclusion
+    key_tickers:
+      - "2330.TW"    # TSMC
+      - "2317.TW"    # Hon Hai / Foxconn
+      - "2454.TW"    # MediaTek
+      - "2308.TW"    # Delta Electronics
+      - "2881.TW"    # Fubon Financial
+      - "2882.TW"    # Cathay Financial
+      - "3711.TW"    # ASE Technology
+      - "2303.TW"    # United Microelectronics
+      - "6505.TW"    # Formosa Petrochemical
+
+# ============================================================
+# SIGNAL THRESHOLDS
+# ============================================================
+signals:
+  price_dislocation:
+    min_pct_from_high: 25        # Down 25%+ from 52-week high
+    require_positive_revenue: true
+    # Momentum-confirmation gate: only keep dislocations that have stopped
+    # falling (falling-knife guard). Opinionated -- default off.
+    require_stabilizing: false
+    min_price_change_30d: 0.0    # if gate on: 30d return must be >= this
+
+  short_interest:
+    min_short_pct: 8.0           # Short interest > 8% of float
+    min_days_to_cover: 3
+    max_days_to_earnings: 45     # Earnings within 45 days
+
+  insider_buys:
+    lookback_days: 90
+    min_total_value: 100_000     # $100K minimum purchase
+    exclude_option_exercises: true
+    max_sell_ratio: 2.0          # Selling can't exceed 2x buying
+
+  estimate_momentum:
+    revision_lookback_days: 30
+    require_price_flat_or_down: true
+    min_beat_history: 3          # Beat 3 of last 4 quarters
+
+  valuation_extreme:
+    max_pe_ratio_vs_avg: 0.6    # Forward P/E must be <60% of 5yr avg
+    min_revenue_growth: 5.0      # Revenue still growing >5% YoY
+
+# ============================================================
+# QUALITY / GUIDANCE / RELATIVE-VALUE DISCRIMINATORS
+# These do NOT add candidates -- they separate coiled springs from value traps
+# and are surfaced in the report + used to re-rank.
+# ============================================================
+discriminators:
+  # Serial sandbaggers: guide low, beat consistently.
+  guidance_conservatism:
+    lookback_quarters: 8
+    min_beat_rate: 0.75          # beat >=75% of last 8 quarters
+    min_avg_surprise: 2.0        # average EPS surprise >= +2%
+
+  # Quality gate: the coiled-spring vs value-trap test.
+  quality_gate:
+    require_positive_fcf: true
+    min_operating_margin: 0.0    # %
+    max_debt_to_equity: 200      # yfinance reports D/E as a percent (200 = 2.0x)
+    min_current_ratio: 1.0
+
+  # Industry-relative valuation (peer z-score, computed within the universe).
+  relative_value:
+    metric: "forward_pe"
+    group_by: "industry"         # falls back to sector, then market
+    min_group_size: 5            # else fall back to a broader group
+    cheap_z: 1.0                 # >= this many MADs below peer median = "cheap"
+
+# ============================================================
+# CHECKLIST SCORING
+# ============================================================
+checklist:
+  five_point:
+    criteria:
+      - name: "expectation_gap"
+        description: "Down 30%+ from high with stable/improving fundamentals"
+        min_pct_from_high: 30
+      - name: "estimate_revisions"
+        description: "EPS estimates revised upward in last 30 days"
+      - name: "insider_buying"
+        description: "Insider open-market purchases >$50K in last 90 days"
+        min_purchase_value: 50_000
+      - name: "valuation_discount"
+        description: "Forward P/E >20% below 5-year average"
+        min_discount_pct: 20
+      - name: "revenue_acceleration"
+        description: "YoY revenue growth rate increasing Q/Q"
+    min_score: 3
+
+  three_point:
+    criteria:
+      - name: "expectation_gap"
+        description: "Down 30%+ from high with stable/improving fundamentals"
+        min_pct_from_high: 30
+      - name: "estimate_revisions"
+        description: "EPS estimates revised upward in last 30 days"
+      - name: "valuation_discount"
+        description: "Forward P/E >20% below 5-year average"
+        min_discount_pct: 20
+    min_score: 2
+
+# ============================================================
+# SETUP TYPES
+# ============================================================
+setup_types:
+  trough_earnings:
+    description: "Business bottoming, next quarter inflects positive"
+    expected_move: "30-50%"
+    hold_period: "3-5 months"
+  short_squeeze:
+    description: "High SI + positive surprise forces covering"
+    expected_move: "20-40%"
+    hold_period: "1-4 weeks"
+  guidance_rerate:
+    description: "Market expects conservative guidance, company raises"
+    expected_move: "15-30%"
+    hold_period: "1-3 months"
+  estimate_momentum:
+    description: "Rising estimates + depressed price, coiled spring"
+    expected_move: "20-35%"
+    hold_period: "2-4 months"
+
+# ============================================================
+# EARNINGS CALENDAR
+# ============================================================
+earnings_seasons:
+  Q1:
+    screening_start: "early March"
+    banks_report: "mid April"
+    big_tech_report: "late April"
+  Q2:
+    screening_start: "mid June"
+    banks_report: "mid July"
+    big_tech_report: "late July / early August"
+  Q3:
+    screening_start: "mid September"
+    banks_report: "mid October"
+    big_tech_report: "late October"
+  Q4:
+    screening_start: "mid December"
+    banks_report: "mid January"
+    big_tech_report: "late January / early February"
+
+# ============================================================
+# API CONFIGURATION
+# ============================================================
+api:
+  anthropic:
+    model: "claude-sonnet-4-6"
+    max_tokens: 2000
+    # API key should be set as ANTHROPIC_API_KEY env variable
+  sec_edgar:
+    user_agent: "EarningsScreener research@example.com"  # SEC requires user agent
+    rate_limit_per_second: 10
+  yfinance:
+    max_retries: 3
+    timeout: 30
+
+# ============================================================
+# OUTPUT
+# ============================================================
+output:
+  report_dir: "output"
+  data_dir: "data"
+  journal_file: "journal/trades.csv"
+  log_level: "INFO"

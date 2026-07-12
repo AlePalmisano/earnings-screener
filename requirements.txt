@@ -1,0 +1,17 @@
+# Core data
+yfinance>=0.2.30
+finvizfinance>=0.14.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# API clients
+anthropic>=0.25.0
+requests>=2.31.0
+
+# Output and display
+tqdm>=4.65.0
+tabulate>=0.9.0
+pyyaml>=6.0
+
+# Optional: for better date handling
+python-dateutil>=2.8.0
