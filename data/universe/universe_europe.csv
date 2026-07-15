@@ -1,0 +1,85 @@
+ticker,name,sector,industry,exchange,market_cap,price,avg_volume,market
+NOVO-B.CO,Novo Nordisk A/S,Healthcare,Drug Manufacturers - General,CPH,1448681275392.0,327.4,5574450.0,Europe
+INVE-B.ST,Investor AB (publ),Financial Services,Asset Management,STO,1222430556160.0,399.0,2947173.0,Europe
+ATCO-A.ST,Atlas Copco AB (publ),Industrials,Specialty Industrial Machinery,STO,923035041792.0,189.2,4445371.0,Europe
+EQNR.OL,Equinor ASA,Energy,Oil & Gas Integrated,OSL,777471590400.0,325.2,3525461.0,Europe
+VOLV-B.ST,AB Volvo (publ),Industrials,Farm & Heavy Construction Machinery,STO,693000404992.0,340.8,3170498.0,Europe
+ASML.AS,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials,AMS,580824399872.0,1507.0,725105.0,Europe
+DNB.OL,DNB Bank ASA,Financial Services,Banks - Regional,OSL,430116438016.0,300.3,2018243.0,Europe
+SEB-A.ST,Skandinaviska Enskilda Banken AB (publ),Financial Services,Banks - Regional,STO,391271579648.0,200.7,2303874.0,Europe
+HSBA.L,HSBC Holdings plc,Financial Services,Banks - Diversified,LSE,250089488384.0,1458.4,22570500.0,Europe
+MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",Consumer Cyclical,Luxury Goods,PAR,244698120192.0,495.85,602318.0,Europe
+NOVN.SW,Novartis AG,Healthcare,Drug Manufacturers - General,EBS,241526276096.0,126.58,2780935.0,Europe
+AZN.L,AstraZeneca PLC,Healthcare,Drug Manufacturers - General,LSE,223040634880.0,14381.581,2137414.0,Europe
+NESN.SW,Nestlé S.A.,Consumer Defensive,Packaged Foods,EBS,219641856000.0,85.39,3614412.0,Europe
+OR.PA,L'Oréal S.A.,Consumer Defensive,Household & Personal Products,PAR,208407674880.0,391.45,469801.0,Europe
+SIE.DE,Siemens Aktiengesellschaft,Industrials,Specialty Industrial Machinery,GER,205635616768.0,269.6,1150377.0,Europe
+SAN.MC,"Banco Santander, S.A.",Financial Services,Banks - Diversified,MCE,179645497344.0,12.538,25430644.0,Europe
+ITX.MC,"Industria de Diseño Textil, S.A.",Consumer Cyclical,Apparel Retail,MCE,176092037120.0,56.56,2350102.0,Europe
+SAP.DE,SAP SE,Technology,Software - Application,GER,168058454016.0,143.94,2991232.0,Europe
+SHEL.L,Shell plc,Energy,Oil & Gas Integrated,LSE,166919061504.0,3011.7925,10367383.0,Europe
+AIR.PA,Airbus SE,Industrials,Aerospace & Defense,PAR,160830701568.0,204.3,1346541.0,Europe
+ALV.DE,Allianz SE,Financial Services,Insurance - Diversified,GER,160665665536.0,423.6,639504.0,Europe
+TTE.PA,TotalEnergies SE,Energy,Oil & Gas Integrated,PAR,151849697280.0,68.25,4666864.0,Europe
+ABBN.SW,ABB Ltd,Industrials,Electrical Equipment & Parts,EBS,150996189184.0,83.2,2485330.0,Europe
+SU.PA,Schneider Electric S.E.,Industrials,Specialty Industrial Machinery,PAR,150760816640.0,268.1,981397.0,Europe
+IBE.MC,"Iberdrola, S.A.",Utilities,Utilities - Diversified,MCE,138535256064.0,21.07,12126946.0,Europe
+ABI.BR,Anheuser-Busch InBev SA/NV,Consumer Defensive,Beverages - Brewers,BRU,138376937472.0,71.58,2137435.0,Europe
+UBSG.SW,UBS Group AG,Financial Services,Banks - Diversified,EBS,136815591424.0,41.74,6265392.0,Europe
+BBVA.MC,"Banco Bilbao Vizcaya Argentaria, S.A.",Financial Services,Banks - Diversified,MCE,127357583360.0,22.98,10360431.0,Europe
+DTE.DE,Deutsche Telekom AG,Communication Services,Telecom Services,GER,125159653376.0,25.87,7875481.0,Europe
+UCG.MI,UniCredit S.p.A.,Financial Services,Banks - Regional,MIL,123862589440.0,82.67,5847735.0,Europe
+AI.PA,L'Air Liquide S.A.,Basic Materials,Specialty Chemicals,PAR,113960222720.0,179.22,947369.0,Europe
+BNP.PA,BNP Paribas SA,Financial Services,Banks - Regional,PAR,112869998592.0,102.46,2074196.0,Europe
+RIO.L,Rio Tinto Group,Basic Materials,Other Industrial Metals & Mining,LSE,111121817600.0,6833.0,2521417.0,Europe
+ISP.MI,Intesa Sanpaolo S.p.A.,Financial Services,Banks - Regional,MIL,110480875520.0,6.266,56992266.0,Europe
+CFR.SW,Compagnie Financière Richemont SA,Consumer Cyclical,Luxury Goods,EBS,108739551232.0,184.95,1014152.0,Europe
+ULVR.L,Unilever PLC,Consumer Defensive,Household & Personal Products,LSE,102104711168.0,4742.0,6044813.0,Europe
+ENEL.MI,Enel SpA,Utilities,Utilities - Diversified,MIL,100840202240.0,10.162,22641501.0,Europe
+BATS.L,British American Tobacco p.l.c.,Consumer Defensive,Tobacco,LSE,99970482176.0,4630.0,4301236.0,Europe
+ZURN.SW,Zurich Insurance Group AG,Financial Services,Insurance - Diversified,EBS,91832221696.0,614.8,289674.0,Europe
+IFX.DE,Infineon Technologies AG,Technology,Semiconductors,GER,91120918528.0,70.12,5732182.0,Europe
+SAN.PA,Sanofi,Healthcare,Drug Manufacturers - General,PAR,90628096000.0,75.72,2477024.0,Europe
+CS.PA,AXA SA,Financial Services,Insurance - Diversified,PAR,90387791872.0,44.43,3792418.0,Europe
+PRX.AS,Prosus N.V.,Consumer Cyclical,Internet Retail,AMS,83962863616.0,39.405,3462389.0,Europe
+INGA.AS,ING Groep N.V.,Financial Services,Banks - Diversified,AMS,81568415744.0,28.515,7799390.0,Europe
+GSK.L,GSK plc,Healthcare,Drug Manufacturers - General,LSE,80552525824.0,2011.0,8014672.0,Europe
+EL.PA,EssilorLuxottica Société anonyme,Healthcare,Medical Instruments & Supplies,PAR,80520413184.0,175.2,717146.0,Europe
+BP.L,BP p.l.c.,Energy,Oil & Gas Integrated,LSE,73837379584.0,477.9,42288376.0,Europe
+BARC.L,Barclays PLC,Financial Services,Banks - Diversified,LSE,70063464448.0,519.5,51094161.0,Europe
+DG.PA,Vinci SA,Industrials,Engineering & Construction,PAR,68602888192.0,123.8,936246.0,Europe
+LLOY.L,Lloyds Banking Group plc,Financial Services,Banks - Regional,LSE,66798186496.0,114.807,182977945.0,Europe
+MUV2.DE,Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München,Financial Services,Insurance - Reinsurance,GER,65158193152.0,509.2,357259.0,Europe
+G.MI,Assicurazioni Generali S.p.A.,Financial Services,Insurance - Diversified,MIL,63758581760.0,42.62,2968604.0,Europe
+MRK.DE,Merck KGaA,Healthcare,Drug Manufacturers - Specialty & Generic,GER,62108024832.0,142.85,371560.0,Europe
+NG.L,National Grid plc,Utilities,Utilities - Regulated Electric,LSE,62074077184.0,1247.5,14229815.0,Europe
+ENI.MI,Eni S.p.A.,Energy,Oil & Gas Integrated,MIL,60281171968.0,20.67,10769377.0,Europe
+RACE.MI,Ferrari N.V.,Consumer Cyclical,Auto Manufacturers,MIL,59957678080.0,340.8,600771.0,Europe
+GLEN.L,Glencore plc,Basic Materials,Other Industrial Metals & Mining,LSE,59843956736.0,510.7,39186898.0,Europe
+NDA-FI.HE,Nordea Bank Abp,Financial Services,Banks - Regional,HEL,58050154496.0,17.105,3836379.0,Europe
+NOKIA.HE,Nokia Oyj,Technology,Communication Equipment,HEL,57946705920.0,10.38,16835241.0,Europe
+NWG.L,NatWest Group plc,Financial Services,Banks - Regional,LSE,54061637632.0,678.8,24356393.0,Europe
+BAYN.DE,Bayer Aktiengesellschaft,Healthcare,Drug Manufacturers - General,GER,50182221824.0,51.08,3200816.0,Europe
+KBC.BR,KBC Group NV,Financial Services,Banks - Regional,BRU,48236519424.0,121.6,378477.0,Europe
+DB1.DE,Deutsche Börse AG,Financial Services,Financial Data & Stock Exchanges,GER,47201861632.0,259.2,412234.0,Europe
+LSEG.L,London Stock Exchange Group plc,Financial Services,Financial Data & Stock Exchanges,LSE,44114042880.0,9060.0,1616631.0,Europe
+MBG.DE,Mercedes-Benz Group AG,Consumer Cyclical,Auto Manufacturers,GER,43888803840.0,45.845,2880081.0,Europe
+HEIA.AS,Heineken N.V.,Consumer Defensive,Beverages - Brewers,AMS,43091329024.0,77.52,891619.0,Europe
+REL.L,RELX PLC,Industrials,Specialty Business Services,LSE,43004514304.0,2457.0,6048486.0,Europe
+BAS.DE,BASF SE,Basic Materials,Chemicals,GER,42098302976.0,47.605,2673720.0,Europe
+SGO.PA,Compagnie de Saint-Gobain S.A.,Industrials,Building Products & Equipment,PAR,38710292480.0,79.02,1220156.0,Europe
+AAL.L,Anglo American plc,Basic Materials,Other Industrial Metals & Mining,LSE,38637854720.0,3606.0,4704919.0,Europe
+VOW3.DE,Volkswagen AG,Consumer Cyclical,Auto Manufacturers,GER,38138544128.0,76.08,996891.0,Europe
+BMW.DE,Bayerische Motoren Werke Aktiengesellschaft,Consumer Cyclical,Auto Manufacturers,GER,36901253120.0,60.78,1470325.0,Europe
+DGE.L,Diageo plc,Consumer Defensive,Beverages - Wineries & Distilleries,LSE,35154874368.0,1581.0,5935942.0,Europe
+ADS.DE,adidas AG,Consumer Cyclical,Footwear & Accessories,GER,33119911936.0,186.75,661500.0,Europe
+AD.AS,Koninklijke Ahold Delhaize N.V.,Consumer Defensive,Grocery Stores,AMS,32180590592.0,36.49,2304423.0,Europe
+KER.PA,Kering SA,Consumer Cyclical,Luxury Goods,PAR,31206625280.0,254.5,309255.0,Europe
+TSCO.L,Tesco PLC,Consumer Defensive,Grocery Stores,LSE,29415692288.0,472.0,19875069.0,Europe
+PRU.L,Prudential plc,Financial Services,Insurance - Life,LSE,25767198720.0,1033.0,8717131.0,Europe
+PHIA.AS,Koninklijke Philips N.V.,Healthcare,Medical Devices,AMS,24124608512.0,24.82,1956789.0,Europe
+VOD.L,Vodafone Group Public Limited Company,Communication Services,Telecom Services,LSE,22857152512.0,99.26,78049071.0,Europe
+TEF.MC,"Telefónica, S.A.",Communication Services,Telecom Services,MCE,20116092928.0,3.568,13610194.0,Europe
+STLAM.MI,Stellantis N.V.,Consumer Cyclical,Auto Manufacturers,MIL,14480294912.0,4.9975,33701792.0,Europe
+STLAP.PA,Stellantis N.V.,Consumer Cyclical,Auto Manufacturers,PAR,14480294912.0,4.9975,5353958.0,Europe
+WKL.AS,Wolters Kluwer N.V.,Industrials,Specialty Business Services,AMS,13383660544.0,59.94,1204736.0,Europe

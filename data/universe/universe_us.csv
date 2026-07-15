@@ -1,0 +1,1506 @@
+ticker,name,sector,industry,exchange,market_cap,price,avg_volume,market
+NVDA,NVIDIA Corp,Technology,Semiconductors,NASDAQ,4732310000000.0,195.55,108998600.0,US
+AAPL,Apple Inc,Technology,Consumer Electronics,NASDAQ,4592150000000.0,312.66,53587948.0,US
+GOOG,Alphabet Inc,Communication Services,Internet Content & Information,NASDAQ,4442290000000.0,364.9,22652080.0,US
+GOOGL,Alphabet Inc,Communication Services,Internet Content & Information,NASDAQ,4442290000000.0,366.46,26915318.0,US
+MSFT,Microsoft Corp,Technology,Software - Infrastructure,NASDAQ,2872870000000.0,386.74,34224452.0,US
+AMZN,Amazon.com Inc,Consumer Cyclical,Internet Retail,NASDAQ,2626460000000.0,244.16,40042368.0,US
+SPCX,Space Exploration Technologies Corp,Industrials,Aerospace & Defense,NASDAQ,2114940000000.0,160.42,188829824.0,US
+AVGO,Broadcom Inc,Technology,Semiconductors,NASDAQ,1778860000000.0,373.9,24543362.0,US
+TSLA,Tesla Inc,Consumer Cyclical,Auto Manufacturers,NASDAQ,1576540000000.0,419.77,54725940.0,US
+META,Meta Platforms Inc,Communication Services,Internet Content & Information,NASDAQ,1523790000000.0,600.29,17673048.0,US
+LLY,Lilly(Eli) & Co,Healthcare,Drug Manufacturers - General,NYSE,1130150000000.0,1200.06,2348798.0,US
+MU,Micron Technology Inc,Technology,Semiconductors,NASDAQ,1112170000000.0,984.75,37115140.0,US
+BRK-B,Berkshire Hathaway Inc,Financial,Insurance - Diversified,NYSE,1091170000000.0001,506.58,4126111.0,US
+JPM,JPMorgan Chase & Co,Financial,Banks - Diversified,NYSE,904920000000.0,337.72,8673530.0,US
+AMD,Advanced Micro Devices Inc,Technology,Semiconductors,NASDAQ,900170000000.0,552.05,30683040.0,US
+WMT,Walmart Inc,Consumer Defensive,Discount Stores,NASDAQ,880560000000.0,110.65,29518704.0,US
+V,Visa Inc,Financial,Credit Services,NYSE,673100000000.0,357.25,11623763.0,US
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,NYSE,624260000000.0,259.33,6803700.0,US
+INTC,Intel Corp,Technology,Semiconductors,NASDAQ,614180000000.0,122.2,86945072.0,US
+XOM,ExxonMobil Holdings Corp,Energy,Oil & Gas Integrated,NYSE,565470000000.0,136.44,13915098.0,US
+MA,Mastercard Incorporated,Financial,Credit Services,NYSE,471040000000.0,533.1,3577963.0,US
+AMAT,Applied Materials Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,470650000000.0,592.79,8622698.0,US
+ABBV,Abbvie Inc,Healthcare,Drug Manufacturers - General,NYSE,450110000000.0,254.76,8580221.0,US
+CSCO,Cisco Systems Inc,Technology,Communication Equipment,NASDAQ,449240000000.0,113.98,22919074.0,US
+CAT,Caterpillar Inc,Industrials,Farm & Heavy Construction Machinery,NYSE,446780000000.0,969.92,2441694.0,US
+LRCX,Lam Research Corp,Technology,Semiconductor Equipment & Materials,NASDAQ,437950000000.0,350.2,13581634.0,US
+BAC,Bank Of America Corp,Financial,Banks - Diversified,NYSE,425090000000.0,59.9,34645416.0,US
+COST,Costco Wholesale Corp,Consumer Defensive,Discount Stores,NASDAQ,421420000000.0,950.25,2327275.0,US
+ORCL,Oracle Corp,Technology,Software - Infrastructure,NYSE,414100000000.0,143.76,36682952.0,US
+GE,GE Aerospace,Industrials,Aerospace & Defense,NYSE,395090000000.0,378.68,4065424.0,US
+UNH,Unitedhealth Group Inc,Healthcare,Healthcare Plans,NYSE,379600000000.0,417.99,6379040.0,US
+KO,Coca-Cola Co,Consumer Defensive,Beverages - Non-Alcoholic,NYSE,356930000000.0,82.96,18992644.0,US
+MS,Morgan Stanley,Financial,Capital Markets,NYSE,350310000000.0,222.1,4567728.0,US
+HD,Home Depot Inc,Consumer Cyclical,Home Improvement Retail,NYSE,349640000000.0,350.65,4460779.0,US
+PG,Procter & Gamble Co,Consumer Defensive,Household & Personal Products,NYSE,347680000000.0,149.31,8323139.0,US
+CVX,Chevron Corp,Energy,Oil & Gas Integrated,NYSE,334790000000.0,168.1,9974282.0,US
+NFLX,Netflix Inc,Communication Services,Entertainment,NASDAQ,320100000000.0,76.02,45054952.0,US
+PLTR,Palantir Technologies Inc,Technology,Software - Infrastructure,NASDAQ,317740000000.0,132.54,37358700.0,US
+MRK,Merck & Co Inc,Healthcare,Drug Manufacturers - General,NYSE,313120000000.0,126.78,9499258.0,US
+GS,Goldman Sachs Group Inc,Financial,Capital Markets,NYSE,311320000000.0,1055.29,1754404.0,US
+GEV,GE Vernova Inc,Industrials,Specialty Industrial Machinery,NYSE,309580000000.0,1152.04,2882933.0,US
+KLAC,KLA Corp,Technology,Semiconductor Equipment & Materials,NASDAQ,304770000000.0,233.31,12130670.0,US
+PANW,Palo Alto Networks Inc,Technology,Software - Infrastructure,NASDAQ,291390000000.0,357.53,8749386.0,US
+PM,Philip Morris International Inc,Consumer Defensive,Tobacco,NYSE,287960000000.0,184.76,4127218.0,US
+IBM,International Business Machines Corp,Technology,Information Technology Services,NYSE,281510000000.0,299.52,7181525.0,US
+TXN,Texas Instruments Inc,Technology,Semiconductors,NASDAQ,276210000000.0,303.5,6726392.0,US
+RTX,RTX Corp,Industrials,Aerospace & Defense,NYSE,271180000000.0,201.37,6571308.0,US
+WFC,Wells Fargo & Co,Financial,Banks - Diversified,NYSE,267610000000.0,87.45,9914208.0,US
+DELL,Dell Technologies Inc,Technology,Computer Hardware,NYSE,266959999999.99997,411.8,7260436.0,US
+SNDK,Sandisk Corp,Technology,Computer Hardware,NASDAQ,258329999999.99997,1744.43,9164180.0,US
+C,Citigroup Inc,Financial,Banks - Diversified,NYSE,246710000000.0,143.86,14139721.0,US
+AXP,American Express Co,Financial,Credit Services,NYSE,242930000000.0,356.03,3525188.0,US
+ANET,Arista Networks Inc,Technology,Computer Hardware,NYSE,218190000000.0,173.28,8509276.0,US
+MRVL,Marvell Technology Inc,Technology,Semiconductors,NASDAQ,218060000000.0,249.27,25703054.0,US
+APH,Amphenol Corp,Technology,Electronic Components,NYSE,205220000000.0,166.81,7625119.0,US
+CRWD,Crowdstrike Holdings Inc,Technology,Software - Infrastructure,NASDAQ,203020000000.0,199.38,10189833.0,US
+WDC,Western Digital Corp,Technology,Computer Hardware,NASDAQ,199040000000.0,577.46,7600352.0,US
+MCD,McDonald's Corp,Consumer Cyclical,Restaurants,NYSE,198590000000.0,279.5,6743955.0,US
+AMGN,AMGEN Inc,Healthcare,Drug Manufacturers - General,NASDAQ,197770000000.0,366.44,2837430.0,US
+TMUS,T-Mobile US Inc,Communication Services,Telecom Services,NASDAQ,196730000000.0,181.79,7118083.0,US
+QCOM,Qualcomm Inc,Technology,Semiconductors,NASDAQ,196550000000.0,186.48,15510509.0,US
+PEP,PepsiCo Inc,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,195840000000.0,143.29,9006385.0,US
+TMO,Thermo Fisher Scientific Inc,Healthcare,Diagnostics & Research,NYSE,192350000000.0,517.6,1857787.0,US
+ADI,Analog Devices Inc,Technology,Semiconductors,NASDAQ,189390000000.0,388.83,4447329.0,US
+BA,Boeing Co,Industrials,Aerospace & Defense,NYSE,184890000000.0,234.54,7029220.0,US
+APP,Applovin Corp,Communication Services,Advertising Agencies,NASDAQ,182680000000.0,543.79,5798711.0,US
+VZ,Verizon Communications Inc,Communication Services,Telecom Services,NYSE,175670000000.0,42.07,55342916.0,US
+SCHW,Charles Schwab Corp,Financial,Capital Markets,NYSE,174990000000.0,100.62,11391147.0,US
+DE,Deere & Co,Industrials,Farm & Heavy Construction Machinery,NYSE,171480000000.0,635.24,1081738.0,US
+DIS,Walt Disney Co,Communication Services,Entertainment,NYSE,169150000000.0,97.41,10171874.0,US
+UNP,Union Pacific Corp,Industrials,Railroads,NYSE,167780000000.0,282.59,2393417.0,US
+GLW,Corning Inc,Technology,Electronic Components,NYSE,167650000000.0,194.8,11938503.0,US
+TJX,TJX Companies Inc,Consumer Cyclical,Apparel Retail,NYSE,167150000000.0,151.31,5758000.0,US
+ABT,Abbott Laboratories,Healthcare,Medical Devices,NYSE,166570000000.0,95.63,15257038.0,US
+BLK,Blackrock Inc,Financial,Asset Management,NYSE,164430000000.0,1011.21,612983.0,US
+GILD,Gilead Sciences Inc,Healthcare,Drug Manufacturers - General,NASDAQ,160920000000.0,129.61,10729033.0,US
+ISRG,Intuitive Surgical Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,153290000000.0,432.83,3412845.0,US
+BX,Blackstone Inc,Financial,Asset Management,NYSE,150760000000.0,123.42,3156648.0,US
+UBER,Uber Technologies Inc,Technology,Software - Application,NYSE,147420000000.0,72.42,15821535.0,US
+SCCO,Southern Copper Corp,Basic Materials,Copper,NYSE,145060000000.0,173.87,703134.0,US
+T,AT&T Inc,Communication Services,Telecom Services,NYSE,143000000000.0,20.58,113634384.0,US
+BKNG,Booking Holdings Inc,Consumer Cyclical,Travel Services,NASDAQ,140280000000.0,181.03,7361889.0,US
+DHR,Danaher Corp,Healthcare,Diagnostics & Research,NYSE,137039999999.99998,193.62,4663822.0,US
+CRM,Salesforce Inc,Technology,Software - Application,NYSE,135669999999.99998,165.65,10595529.0,US
+PGR,Progressive Corp,Financial,Insurance - Property & Casualty,NYSE,135370000000.0,231.67,2829773.0,US
+PFE,Pfizer Inc,Healthcare,Drug Manufacturers - General,NYSE,135190000000.0,23.72,58576092.0,US
+VRTX,Vertex Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,134410000000.0,529.59,1515591.0,US
+SPGI,S&P Global Inc,Financial,Financial Data & Stock Exchanges,NYSE,132380000000.0,447.22,2573391.0,US
+CVS,CVS Health Corp,Healthcare,Healthcare Plans,NYSE,130250000000.0,102.08,5709883.0,US
+COF,Capital One Financial Corp,Financial,Credit Services,NYSE,127210000000.0,206.5,3842189.0,US
+COP,Conoco Phillips,Energy,Oil & Gas E&P,NYSE,126190000000.0,103.58,5371854.0,US
+LOW,Lowe's Cos. Inc,Consumer Cyclical,Home Improvement Retail,NYSE,125480000000.0,223.78,2479714.0,US
+SYK,Stryker Corp,Healthcare,Medical Devices,NYSE,124490000000.0,324.73,2141059.0,US
+LMT,Lockheed Martin Corp,Industrials,Aerospace & Defense,NYSE,124040000000.0,538.0,937944.0,US
+PH,Parker-Hannifin Corp,Industrials,Specialty Industrial Machinery,NYSE,122480000000.0,971.36,447266.0,US
+VRT,Vertiv Holdings Co,Industrials,Electrical Equipment & Parts,NYSE,122330000000.0,318.47,6428199.0,US
+MO,Altria Group Inc,Consumer Defensive,Tobacco,NYSE,120030000000.0,71.88,6047887.0,US
+FTNT,Fortinet Inc,Technology,Software - Infrastructure,NASDAQ,118950000000.0,162.35,5163063.0,US
+SBUX,Starbucks Corp,Consumer Cyclical,Restaurants,NASDAQ,116370000000.0,102.11,7403722.0,US
+BMY,Bristol-Myers Squibb Co,Healthcare,Drug Manufacturers - General,NYSE,115790000000.0,56.7,9313030.0,US
+NOW,ServiceNow Inc,Technology,Software - Application,NYSE,111310000000.0,107.93,16524508.0,US
+HWM,Howmet Aerospace Inc,Industrials,Aerospace & Defense,NYSE,111190000000.0,277.91,2388973.0,US
+CM,Canadian Imperial Bank Of Commerce,Financial,Banks - Diversified,NYSE,106890000000.0,115.36,1765266.0,US
+HOOD,Robinhood Markets Inc,Financial,Capital Markets,NASDAQ,105950000000.0,117.55,25584666.0,US
+NEM,Newmont Corp,Basic Materials,Gold,NYSE,104830000000.0,98.2,6399550.0,US
+CDNS,Cadence Design Systems Inc,Technology,Software - Application,NASDAQ,103640000000.0,375.77,1871934.0,US
+BNY,Bank Of New York Mellon Corp,Financial,Banks - Diversified,NYSE,102930000000.0,149.96,3980437.0,US
+GD,General Dynamics Corp,Industrials,Aerospace & Defense,NYSE,101920000000.0,376.88,1273856.0,US
+PNC,PNC Financial Services Group Inc,Financial,Banks - Regional,NYSE,101670000000.0,253.18,2249763.0,US
+PWR,Quanta Services Inc,Industrials,Engineering & Construction,NYSE,101150000000.0,674.04,1123140.0,US
+MAR,Marriott International Inc,Consumer Cyclical,Lodging,NASDAQ,100140000000.0,379.75,1737473.0,US
+USB,U.S. Bancorp,Financial,Banks - Regional,NYSE,97870000000.0,62.83,8638641.0,US
+ADP,Automatic Data Processing Inc,Technology,Software - Application,NASDAQ,95730000000.0,239.49,1996639.0,US
+MNST,Monster Beverage Corp,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,95230000000.0,97.37,4947203.0,US
+CMI,Cummins Inc,Industrials,Specialty Industrial Machinery,NYSE,93590000000.0,678.24,679564.0,US
+UPS,United Parcel Service Inc,Industrials,Integrated Freight & Logistics,NYSE,93520000000.0,110.02,3169276.0,US
+HCA,HCA Healthcare Inc,Healthcare,Medical Care Facilities,NYSE,92520000000.0,417.07,1274525.0,US
+WM,Waste Management Inc,Industrials,Waste Management,NYSE,91950000000.0,228.98,1536871.0,US
+MCK,Mckesson Corp,Healthcare,Medical Distribution,NYSE,91820000000.0,784.23,1130744.0,US
+DDOG,Datadog Inc,Technology,Software - Application,NASDAQ,90900000000.0,255.37,4756617.0,US
+SNOW,Snowflake Inc,Technology,Software - Application,NYSE,90840000000.0,262.09,3900586.0,US
+CSX,CSX Corp,Industrials,Railroads,NASDAQ,90700000000.0,48.81,9837326.0,US
+WMB,Williams Cos Inc,Energy,Oil & Gas Midstream,NYSE,89060000000.0,72.82,5696418.0,US
+ABNB,Airbnb Inc,Consumer Cyclical,Travel Services,NASDAQ,88990000000.0,147.65,2574699.0,US
+ELV,Elevance Health Inc,Healthcare,Healthcare Plans,NYSE,88640000000.0,408.17,1680337.0,US
+NET,Cloudflare Inc,Technology,Software - Infrastructure,NYSE,87910000000.0,247.55,2076874.0,US
+FCX,Freeport-McMoRan Inc,Basic Materials,Copper,NYSE,87690000000.0,61.0,16343697.0,US
+MCO,Moody's Corp,Financial,Financial Data & Stock Exchanges,NYSE,87140000000.0,498.78,863969.0,US
+ADBE,Adobe Inc,Technology,Software - Application,NASDAQ,86680000000.0,218.07,4799612.0,US
+KKR,KKR & Co Inc,Financial,Asset Management,NYSE,86170000000.0,95.97,3860756.0,US
+SHW,Sherwin-Williams Co,Basic Materials,Specialty Chemicals,NYSE,86110000000.0,349.13,1687968.0,US
+CME,CME Group Inc,Financial,Financial Data & Stock Exchanges,NASDAQ,85070000000.0,234.76,3042309.0,US
+SNPS,Synopsys Inc,Technology,Software - Infrastructure,NASDAQ,84690000000.0,442.27,1486467.0,US
+MRSH,Marsh,Financial,Insurance Brokers,NYSE,84180000000.0,174.73,3094754.0,US
+BE,Bloom Energy Corp,Industrials,Electrical Equipment & Parts,NYSE,83930000000.0,295.05,11624428.0,US
+CMCSA,Comcast Corp,Communication Services,Telecom Services,NASDAQ,83520000000.0,23.38,42488704.0,US
+MMM,3M Co,Industrials,Conglomerates,NYSE,83010000000.0,159.15,2180319.0,US
+DASH,DoorDash Inc,Consumer Cyclical,Internet Retail,NASDAQ,82120000000.0,188.46,5511030.0,US
+VLO,Valero Energy Corp,Energy,Oil & Gas Refining & Marketing,NYSE,80270000000.0,270.32,1751541.0,US
+ECL,Ecolab Inc,Basic Materials,Specialty Chemicals,NYSE,79850000000.0,283.72,1045496.0,US
+EMR,Emerson Electric Co,Industrials,Specialty Industrial Machinery,NYSE,79290000000.0,141.56,1896215.0,US
+ITW,Illinois Tool Works Inc,Industrials,Specialty Industrial Machinery,NYSE,78910000000.0,274.27,1044517.0,US
+EPD,Enterprise Products Partners L P,Energy,Oil & Gas Midstream,NYSE,78900000000.0,36.47,2343242.0,US
+MPC,Marathon Petroleum Corp,Energy,Oil & Gas Refining & Marketing,NYSE,78530000000.0,268.99,1720369.0,US
+NOC,Northrop Grumman Corp,Industrials,Aerospace & Defense,NYSE,77800000000.0,547.75,917811.0,US
+HLT,Hilton Worldwide Holdings Inc,Consumer Cyclical,Lodging,NYSE,77270000000.0,339.41,1340703.0,US
+CVNA,Carvana Co,Consumer Cyclical,Auto & Truck Dealerships,NYSE,77200000000.0,70.38,6016914.0,US
+RCL,Royal Caribbean Group,Consumer Cyclical,Travel Services,NYSE,77180000000.0,287.78,2147957.0,US
+ICE,Intercontinental Exchange Inc,Financial,Financial Data & Stock Exchanges,NYSE,76290000000.0,134.91,7583718.0,US
+MDLZ,Mondelez International Inc,Consumer Defensive,Confectioners,NASDAQ,75950000000.0,59.17,8108547.0,US
+BAM,Brookfield Asset Management Ltd,Financial,Asset Management,NYSE,75050000000.0,47.0,2433428.0,US
+CL,Colgate-Palmolive Co,Consumer Defensive,Household & Personal Products,NYSE,74730000000.0,93.39,5177247.0,US
+CI,Cigna Group,Healthcare,Healthcare Plans,NYSE,74590000000.0,281.98,1771024.0,US
+INTU,Intuit Inc,Technology,Software - Application,NASDAQ,74440000000.0,272.14,5539113.0,US
+ALAB,Astera Labs Inc,Technology,Semiconductors,NASDAQ,74180000000.0,432.74,4124252.0,US
+FDX,Fedex Corp,Industrials,Integrated Freight & Logistics,NYSE,73950000000.0,309.93,1422188.0,US
+HON,Honeywell International Inc,Industrials,Conglomerates,NASDAQ,73240000000.0,231.18,7537203.0,US
+HONIV,Honeywell International Inc,Industrials,Conglomerates,NASDAQ,73240000000.0,256.01,7062201.0,US
+NSC,Norfolk Southern Corp,Industrials,Railroads,NYSE,72300000000.0,321.9,869105.0,US
+TRV,Travelers Companies Inc,Financial,Insurance - Property & Casualty,NYSE,72120000000.0,339.17,1513907.0,US
+CRH,CRH Plc,Basic Materials,Building Materials,NYSE,71880000000.0,107.58,3867302.0,US
+CTAS,Cintas Corp,Industrials,Specialty Business Services,NASDAQ,71310000000.0,178.24,1939730.0,US
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,NYSE,71100000000.0,177.33,1921340.0,US
+KMI,Kinder Morgan Inc,Energy,Oil & Gas Midstream,NYSE,70500000000.0,31.69,7181082.0,US
+APO,Apollo Global Management Inc,Financial,Asset Management,NYSE,70430000000.0,122.17,4250670.0,US
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,NYSE,70190000000.0,77.85,9015737.0,US
+MSI,Motorola Solutions Inc,Technology,Communication Equipment,NYSE,70190000000.0,422.83,729112.0,US
+ORLY,O'Reilly Automotive Inc,Consumer Cyclical,Auto Parts,NASDAQ,69810000000.0,84.24,15337817.0,US
+EOG,EOG Resources Inc,Energy,Oil & Gas E&P,NYSE,68920000000.0,129.39,2346249.0,US
+URI,United Rentals Inc,Industrials,Rental & Leasing Services,NYSE,68890000000.0,1099.68,292791.0,US
+APD,Air Products & Chemicals Inc,Basic Materials,Specialty Chemicals,NYSE,68780000000.0,308.86,1368826.0,US
+SLB,SLB Ltd,Energy,Oil & Gas Equipment & Services,NYSE,68349999999.99999,45.72,10598032.0,US
+REGN,Regeneron Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,68129999999.99999,649.81,714331.0,US
+ROST,Ross Stores Inc,Consumer Cyclical,Apparel Retail,NASDAQ,67800000000.0,211.36,3323356.0,US
+BSX,Boston Scientific Corp,Healthcare,Medical Devices,NYSE,66290000000.00001,44.6,17118472.0,US
+PCAR,Paccar Inc,Industrials,Farm & Heavy Construction Machinery,NASDAQ,66260000000.00001,125.91,3899072.0,US
+ET,Energy Transfer LP,Energy,Oil & Gas Midstream,NYSE,66239999999.99999,19.25,7193022.0,US
+MPWR,Monolithic Power System Inc,Technology,Semiconductors,NASDAQ,66140000000.0,1346.13,857610.0,US
+RSG,Republic Services Inc,Industrials,Waste Management,NYSE,66019999999.99999,214.58,1145287.0,US
+COHR,Coherent Corp,Technology,Scientific & Technical Instruments,NYSE,65680000000.00001,335.7,3258274.0,US
+WBD,Warner Bros. Discovery Inc,Communication Services,Entertainment,NASDAQ,65489999999.99999,26.12,16454756.0,US
+NKE,Nike Inc,Consumer Cyclical,Footwear & Accessories,NYSE,64180000000.00001,43.34,21979114.0,US
+AJG,Arthur J. Gallagher & Co,Financial,Insurance Brokers,NYSE,64170000000.0,249.77,1868654.0,US
+TFC,Truist Financial Corp,Financial,Banks - Regional,NYSE,64060000000.0,51.42,5985938.0,US
+ALL,Allstate Corp,Financial,Insurance - Property & Casualty,NYSE,63940000000.0,248.37,1516440.0,US
+CIEN,CIENA Corp,Technology,Communication Equipment,NYSE,61410000000.0,433.83,1329638.0,US
+AFL,Aflac Inc,Financial,Insurance - Life,NYSE,61320000000.0,120.47,1563021.0,US
+DAL,Delta Air Lines Inc,Industrials,Airlines,NYSE,60230000000.0,91.68,6342213.0,US
+TER,Teradyne Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,59410000000.0,379.52,3446976.0,US
+CARR,Carrier Global Corp,Industrials,Building Products & Equipment,NYSE,58220000000.0,70.1,5481127.0,US
+MET,Metlife Inc,Financial,Insurance - Life,NYSE,58210000000.0,90.46,4103052.0,US
+COR,Cencora Inc,Healthcare,Medical Distribution,NYSE,58090000000.0,298.55,1985695.0,US
+MPLX,MPLX LP,Energy,Oil & Gas Midstream,NYSE,57810000000.0,56.97,796147.0,US
+CTVA,Corteva Inc,Basic Materials,Agricultural Inputs,NYSE,57780000000.0,86.39,4167267.0,US
+TGT,Target Corp,Consumer Defensive,Discount Stores,NYSE,57270000000.0,126.1,5209916.0,US
+HPE,Hewlett Packard Enterprise Co,Technology,Communication Equipment,NYSE,57140000000.0,43.15,16433237.0,US
+LITE,Lumentum Holdings Inc,Technology,Communication Equipment,NASDAQ,56890000000.0,731.25,3805054.0,US
+TRGP,Targa Resources Corp,Energy,Oil & Gas Midstream,NYSE,56560000000.0,263.52,870673.0,US
+MDLN,Medline Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,56160000000.0,42.75,7456503.0,US
+LHX,L3Harris Technologies Inc,Industrials,Aerospace & Defense,NYSE,56130000000.0,301.27,900923.0,US
+RKLB,Rocket Lab Corp,Industrials,Aerospace & Defense,NASDAQ,55680000000.0,93.09,20511054.0,US
+CAH,Cardinal Health Inc,Healthcare,Medical Distribution,NYSE,55630000000.0,237.52,2476985.0,US
+FAST,Fastenal Co,Industrials,Industrial Distribution,NASDAQ,55460000000.0,48.31,9657639.0,US
+F,Ford Motor Co,Consumer Cyclical,Auto Manufacturers,NYSE,55110000000.0,13.83,54301368.0,US
+OKE,Oneok Inc,Energy,Oil & Gas Midstream,NYSE,55080000000.0,87.43,3115729.0,US
+EW,Edwards Lifesciences Corp,Healthcare,Medical Devices,NYSE,54800000000.0,95.18,3958057.0,US
+KEYS,Keysight Technologies Inc,Technology,Scientific & Technical Instruments,NYSE,54640000000.0,319.73,1152267.0,US
+AME,Ametek Inc,Industrials,Specialty Industrial Machinery,NYSE,54350000000.0,237.14,846972.0,US
+ROK,Rockwell Automation Inc,Industrials,Specialty Industrial Machinery,NYSE,53730000000.0,482.87,614380.0,US
+CBRS,Cerebras Systems Inc,Technology,Semiconductors,NASDAQ,53230000000.0,192.01,4945960.0,US
+BKR,Baker Hughes Co,Energy,Oil & Gas Equipment & Services,NASDAQ,52830000000.0,53.25,15986190.0,US
+FITB,Fifth Third Bancorp,Financial,Banks - Regional,NYSE,52470000000.0,57.89,5339931.0,US
+LNG,Cheniere Energy Inc,Energy,Oil & Gas Midstream,NYSE,51570000000.0,246.09,1666331.0,US
+EA,Electronic Arts Inc,Communication Services,Electronic Gaming & Multimedia,NASDAQ,51460000000.0,205.21,2438330.0,US
+NUE,Nucor Corp,Basic Materials,Steel,NYSE,51000000000.0,223.92,1469916.0,US
+FLEX,Flex Ltd,Technology,Electronic Components,NASDAQ,50800000000.0,138.65,4619592.0,US
+EBAY,EBay Inc,Consumer Cyclical,Internet Retail,NASDAQ,50470000000.0,113.67,1941869.0,US
+AXON,Axon Enterprise Inc,Industrials,Aerospace & Defense,NASDAQ,50160000000.0,622.35,1184476.0,US
+FANG,Diamondback Energy Inc,Energy,Oil & Gas E&P,NASDAQ,48870000000.0,173.73,2059015.0,US
+STT,State Street Corp,Financial,Asset Management,NYSE,48700000000.0,175.96,3255528.0,US
+OXY,Occidental Petroleum Corp,Energy,Oil & Gas E&P,NYSE,48550000000.0,48.81,6667402.0,US
+TTWO,Take-Two Interactive Software Inc,Communication Services,Electronic Gaming & Multimedia,NASDAQ,47980000000.0,258.41,1898231.0,US
+NDAQ,Nasdaq Inc,Financial,Financial Data & Stock Exchanges,NASDAQ,47770000000.0,84.47,3269454.0,US
+MCHP,Microchip Technology Inc,Technology,Semiconductors,NASDAQ,47480000000.0,87.59,7981163.0,US
+CRWV,CoreWeave Inc,Technology,Software - Infrastructure,NASDAQ,47170000000.0,86.46,21929508.0,US
+HUM,Humana Inc,Healthcare,Healthcare Plans,NYSE,47170000000.0,392.86,1349449.0,US
+XYZ,Block Inc,Technology,Software - Infrastructure,NYSE,46970000000.0,78.92,3786546.0,US
+DVN,Devon Energy Corp,Energy,Oil & Gas E&P,NYSE,46550000000.0,40.36,18701238.0,US
+YUM,Yum Brands Inc,Consumer Cyclical,Restaurants,NYSE,45750000000.0,165.99,2212235.0,US
+AMP,Ameriprise Financial Inc,Financial,Asset Management,NYSE,45620000000.0,507.5,753190.0,US
+ODFL,Old Dominion Freight Line Inc,Industrials,Trucking,NASDAQ,45010000000.0,216.44,1240704.0,US
+MSCI,MSCI Inc,Financial,Financial Data & Stock Exchanges,NYSE,44700000000.0,614.04,422868.0,US
+IDXX,Idexx Laboratories Inc,Healthcare,Diagnostics & Research,NASDAQ,44570000000.0,564.98,631631.0,US
+COIN,Coinbase Global Inc,Financial,Financial Data & Stock Exchanges,NASDAQ,44490000000.0,168.87,6492654.0,US
+DHI,D.R. Horton Inc,Consumer Cyclical,Residential Construction,NYSE,44490000000.0,156.88,2147529.0,US
+FERG,Ferguson Enterprises Inc,Industrials,Industrial Distribution,NYSE,44400000000.0,228.92,1293354.0,US
+WAB,Westinghouse Air Brake Technologies Corp,Industrials,Railroads,NYSE,44340000000.0,261.31,678689.0,US
+RKT,Rocket Companies Inc,Financial,Mortgage Finance,NYSE,44000000000.0,15.55,23810780.0,US
+ADSK,Autodesk Inc,Technology,Software - Application,NASDAQ,43790000000.0,207.54,1670836.0,US
+CMG,Chipotle Mexican Grill,Consumer Cyclical,Restaurants,NYSE,43590000000.0,33.98,17039698.0,US
+KDP,Keurig Dr Pepper Inc,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,43200000000.0,31.75,25206886.0,US
+UAL,United Airlines Holdings Inc,Industrials,Airlines,NASDAQ,43010000000.0,132.5,4427585.0,US
+BDX,Becton Dickinson & Co,Healthcare,Medical Instruments & Supplies,NYSE,42860000000.0,155.54,1485580.0,US
+AIG,American International Group Inc,Financial,Insurance - Diversified,NYSE,42810000000.0,80.75,3941411.0,US
+IBKR,Interactive Brokers Group Inc,Financial,Capital Markets,NASDAQ,42760000000.0,95.99,4531036.0,US
+LYV,Live Nation Entertainment Inc,Communication Services,Entertainment,NYSE,42650000000.0,183.29,2461351.0,US
+AU,AngloGold Ashanti Plc,Basic Materials,Gold,NYSE,42450000000.0,84.05,2583854.0,US
+HEI,Heico Corp,Industrials,Aerospace & Defense,NYSE,42340000000.0,365.31,410653.0,US
+ALNY,Alnylam Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,41790000000.0,313.04,891867.0,US
+RBLX,Roblox Corp,Communication Services,Electronic Gaming & Multimedia,NYSE,40830000000.0,57.03,7864238.0,US
+NTRA,Natera Inc,Healthcare,Diagnostics & Research,NASDAQ,40640000000.0,283.8,1358559.0,US
+RVMD,Revolution Medicines Inc,Healthcare,Biotechnology,NASDAQ,40390000000.0,189.99,2398372.0,US
+SYY,Sysco Corp,Consumer Defensive,Food Distribution,NYSE,40280000000.0,84.23,4154583.0,US
+ARES,Ares Management Corp,Financial,Asset Management,NYSE,40190000000.0,121.83,2109640.0,US
+PYPL,PayPal Holdings Inc,Financial,Credit Services,NASDAQ,39770000000.0,45.09,11502852.0,US
+PRU,Prudential Financial Inc,Financial,Insurance - Life,NYSE,39660000000.0,114.28,1740099.0,US
+VMC,Vulcan Materials Co,Basic Materials,Building Materials,NYSE,39550000000.0,304.84,785196.0,US
+RDDT,Reddit Inc,Communication Services,Internet Content & Information,NYSE,38670000000.0,200.86,5568882.0,US
+GFS,GlobalFoundries Inc,Technology,Semiconductors,NASDAQ,37810000000.0,68.91,4149327.0,US
+HIG,Hartford Insurance Group Inc,Financial,Insurance - Diversified,NYSE,37730000000.0,137.64,1298316.0,US
+CCL,Carnival Corp Ltd,Consumer Cyclical,Travel Services,NYSE,37680000000.0,27.51,15018424.0,US
+KVUE,Kenvue Inc,Consumer Defensive,Household & Personal Products,NYSE,37560000000.0,19.56,25159300.0,US
+ADM,Archer Daniels Midland Co,Consumer Defensive,Farm Products,NYSE,37560000000.0,77.93,3145019.0,US
+KMB,Kimberly-Clark Corp,Consumer Defensive,Household & Personal Products,NASDAQ,37510000000.0,113.01,3755638.0,US
+PAYX,Paychex Inc,Technology,Software - Application,NASDAQ,37480000000.0,105.39,2628810.0,US
+WAT,Waters Corp,Healthcare,Diagnostics & Research,NYSE,37200000000.0,378.89,771731.0,US
+A,Agilent Technologies Inc,Healthcare,Diagnostics & Research,NYSE,36890000000.0,130.6,1999967.0,US
+ON,ON Semiconductor Corp,Technology,Semiconductors,NASDAQ,36850000000.0,94.69,9908075.0,US
+ROP,Roper Technologies Inc,Technology,Software - Application,NASDAQ,36760000000.0,364.25,693922.0,US
+TKO,TKO Group Holdings Inc,Communication Services,Entertainment,NYSE,36750000000.0,192.3,1015501.0,US
+MLM,Martin Marietta Materials Inc,Basic Materials,Building Materials,NYSE,36350000000.0,605.3,705220.0,US
+HBAN,Huntington Bancshares Inc,Financial,Banks - Regional,NASDAQ,36270000000.0,17.89,18066938.0,US
+HSY,Hershey Company,Consumer Defensive,Confectioners,NYSE,36010000000.0,177.51,2527982.0,US
+KR,Kroger Co,Consumer Defensive,Grocery Stores,NYSE,35690000000.0,58.25,9797147.0,US
+JBL,Jabil Inc,Technology,Electronic Components,NYSE,35440000000.0,338.22,1519379.0,US
+MSTR,Strategy Inc,Technology,Software - Application,NASDAQ,35310000000.0,100.77,27536192.0,US
+STRC,Strategy Inc - VR PRF PERPETUAL USD 100 - Ser A,Technology,Software - Application,NASDAQ,35310000000.0,88.58,2316002.0,US
+MTB,M & T Bank Corp,Financial,Banks - Regional,NYSE,35140000000.0,239.92,886764.0,US
+IQV,IQVIA Holdings Inc,Healthcare,Diagnostics & Research,NYSE,34380000000.0,205.97,896340.0,US
+CPNG,Coupang Inc,Consumer Cyclical,Internet Retail,NYSE,34380000000.0,19.15,20327594.0,US
+WDAY,Workday Inc,Technology,Software - Application,NASDAQ,34080000000.0,137.99,3887833.0,US
+NTRS,Northern Trust Corp,Financial,Asset Management,NASDAQ,33520000000.000004,181.14,722882.0,US
+QSR,Restaurant Brands International Inc,Consumer Cyclical,Restaurants,NYSE,33430000000.0,73.25,4599185.0,US
+RPRX,Royalty Pharma plc,Healthcare,Biotechnology,NASDAQ,32780000000.0,56.92,3105914.0,US
+STLD,Steel Dynamics Inc,Basic Materials,Steel,NASDAQ,32750000000.0,227.07,994130.0,US
+CNC,Centene Corp,Healthcare,Healthcare Plans,NYSE,32619999999.999996,66.05,4721753.0,US
+MRNA,Moderna Inc,Healthcare,Biotechnology,NASDAQ,32460000000.0,81.8,17296824.0,US
+RJF,Raymond James Financial Inc,Financial,Asset Management,NYSE,32430000000.0,166.41,905866.0,US
+EQT,EQT Corp,Energy,Oil & Gas E&P,NYSE,32340000000.000004,51.71,6848366.0,US
+NTAP,Netapp Inc,Technology,Software - Infrastructure,NASDAQ,32040000000.0,163.55,3630873.0,US
+EXPE,Expedia Group Inc,Consumer Cyclical,Travel Services,NASDAQ,32020000000.000004,266.76,1362057.0,US
+TWLO,Twilio Inc,Technology,Software - Infrastructure,NYSE,31730000000.0,209.08,1505649.0,US
+RMD,Resmed Inc,Healthcare,Medical Instruments & Supplies,NYSE,31680000000.0,218.4,3722027.0,US
+ZTS,Zoetis Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,31620000000.0,75.42,7187257.0,US
+IR,Ingersoll Rand Inc,Industrials,Specialty Industrial Machinery,NYSE,31550000000.0,80.63,2241000.0,US
+ASTS,AST SpaceMobile Inc,Technology,Communication Equipment,NASDAQ,31300000000.0,80.64,12128325.0,US
+VEEV,Veeva Systems Inc,Healthcare,Health Information Services,NYSE,31190000000.0,192.01,2278412.0,US
+LVS,Las Vegas Sands Corp,Consumer Cyclical,Resorts & Casinos,NYSE,30870000000.0,46.58,3911225.0,US
+BIIB,Biogen Inc,Healthcare,Drug Manufacturers - General,NASDAQ,30780000000.0,208.46,1218492.0,US
+CRS,Carpenter Technology Corp,Industrials,Metal Fabrication,NYSE,30770000000.0,619.25,798833.0,US
+EL,Estee Lauder Cos. Inc,Consumer Defensive,Household & Personal Products,NYSE,30720000000.0,84.9,2844297.0,US
+Q,Qnity Electronics Inc,Technology,Semiconductor Equipment & Materials,NYSE,30710000000.0,146.68,1946168.0,US
+CFG,Citizens Financial Group Inc,Financial,Banks - Regional,NYSE,30490000000.0,72.11,4704778.0,US
+MTZ,Mastec Inc,Industrials,Engineering & Construction,NYSE,30080000000.0,380.63,647848.0,US
+SUNB,Sunbelt Rentals Holdings Inc,Industrials,Rental & Leasing Services,NYSE,29990000000.0,73.19,1976197.0,US
+CASY,Casey's General Stores Inc,Consumer Cyclical,Specialty Retail,NASDAQ,29870000000.0,807.18,518920.0,US
+AMRZ,Amrize Ltd,Basic Materials,Building Materials,NYSE,29850000000.0,54.01,1690706.0,US
+GEHC,GE HealthCare Technologies Inc,Healthcare,Medical Devices,NASDAQ,29500000000.0,64.84,4932244.0,US
+KHC,Kraft Heinz Co,Consumer Defensive,Packaged Foods,NASDAQ,29430000000.0,24.82,15085254.0,US
+TPR,Tapestry Inc,Consumer Cyclical,Luxury Goods,NYSE,29400000000.0,145.49,1625805.0,US
+ILMN,Illumina Inc,Healthcare,Diagnostics & Research,NASDAQ,29400000000.0,194.33,2102818.0,US
+CINF,Cincinnati Financial Corp,Financial,Insurance - Property & Casualty,NASDAQ,29330000000.0,189.59,730669.0,US
+DOV,Dover Corp,Industrials,Specialty Industrial Machinery,NYSE,28920000000.0,214.74,1632563.0,US
+MDB,MongoDB Inc,Technology,Software - Infrastructure,NASDAQ,28790000000.0,357.91,1265452.0,US
+AFRM,Affirm Holdings Inc,Financial,Credit Services,NASDAQ,28730000000.0,85.78,3666762.0,US
+ECHO,EchoStar Corp,Communication Services,Telecom Services,NASDAQ,28490000000.0,98.29,5212834.0,US
+XYL,Xylem Inc,Industrials,Specialty Industrial Machinery,NYSE,28390000000.0,119.42,2124929.0,US
+OTIS,Otis Worldwide Corp,Industrials,Specialty Industrial Machinery,NYSE,28200000000.0,73.49,3368256.0,US
+DXCM,Dexcom Inc,Healthcare,Medical Devices,NASDAQ,27930000000.0,72.38,4618690.0,US
+PPG,PPG Industries Inc,Basic Materials,Specialty Chemicals,NYSE,27650000000.0,124.04,1299837.0,US
+FISV,Fiserv Inc,Technology,Information Technology Services,NASDAQ,27610000000.0,51.78,5321269.0,US
+HAL,Halliburton Co,Energy,Oil & Gas Equipment & Services,NYSE,27570000000.0,33.0,8687204.0,US
+CPRT,Copart Inc,Industrials,Specialty Business Services,NASDAQ,27070000000.0,29.24,13060705.0,US
+VG,Venture Global Inc,Energy,Oil & Gas Midstream,NYSE,26960000000.0,10.85,6652100.0,US
+FTI,TechnipFMC plc,Energy,Oil & Gas Equipment & Services,NYSE,26820000000.0,67.26,4614602.0,US
+SYM,Symbotic Inc,Industrials,Specialty Industrial Machinery,NASDAQ,26800000000.0,44.46,1556870.0,US
+WRB,W.R. Berkley Corp,Financial,Insurance - Property & Casualty,NYSE,26400000000.0,70.92,1588713.0,US
+WSM,Williams-Sonoma Inc,Consumer Cyclical,Specialty Retail,NYSE,26360000000.0,223.83,987480.0,US
+ATI,ATI Inc,Industrials,Metal Fabrication,NYSE,26210000000.0,192.06,1219339.0,US
+HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,NYSE,26190000000.0,495.6,455590.0,US
+JBHT,J.B. Hunt Transport Services Inc,Industrials,Integrated Freight & Logistics,NASDAQ,26190000000.0,277.74,644019.0,US
+RF,Regions Financial Corp,Financial,Banks - Regional,NYSE,26010000000.0,30.48,7077029.0,US
+SYF,Synchrony Financial,Financial,Credit Services,NYSE,25920000000.0,77.05,2158232.0,US
+P,Everpure Inc,Technology,Computer Hardware,NYSE,25840000000.0,77.73,2203319.0,US
+OKTA,Okta Inc,Technology,Software - Infrastructure,NASDAQ,25830000000.0,148.6,2718551.0,US
+DG,Dollar General Corp,Consumer Defensive,Discount Stores,NYSE,25650000000.0,116.27,2141239.0,US
+TROW,T. Rowe Price Group Inc,Financial,Asset Management,NASDAQ,25520000000.0,119.12,2109570.0,US
+RIVN,Rivian Automotive Inc,Consumer Cyclical,Auto Manufacturers,NASDAQ,25380000000.0,20.14,42427064.0,US
+KEY,Keycorp,Financial,Banks - Regional,NYSE,25290000000.0,23.43,12371327.0,US
+WST,West Pharmaceutical Services Inc,Healthcare,Medical Instruments & Supplies,NYSE,25270000000.0,357.64,682879.0,US
+WWD,Woodward Inc,Industrials,Aerospace & Defense,NASDAQ,25230000000.0,423.48,424850.0,US
+FSLR,First Solar Inc,Technology,Solar,NASDAQ,25040000000.0,233.06,1671674.0,US
+PHM,PulteGroup Inc,Consumer Cyclical,Residential Construction,NYSE,25030000000.0,131.38,1273492.0,US
+MTSI,MACOM Technology Solutions Holdings Inc,Technology,Semiconductors,NASDAQ,25000000000.0,327.64,1534696.0,US
+ZM,Zoom Communications Inc,Technology,Software - Application,NASDAQ,24910000000.0,84.96,3401334.0,US
+MKSI,MKS Inc,Technology,Scientific & Technical Instruments,NASDAQ,24860000000.0,368.06,1277801.0,US
+LUV,Southwest Airlines Co,Industrials,Airlines,NYSE,24830000000.0,50.81,6541357.0,US
+FTAI,FTAI Aviation Ltd,Industrials,Aerospace & Defense,NASDAQ,24780000000.0,241.54,1099797.0,US
+FWONK,Liberty Media Corp,Communication Services,Entertainment,NASDAQ,24610000000.0,98.97,2259791.0,US
+VRSK,Verisk Analytics Inc,Industrials,Consulting Services,NASDAQ,24600000000.0,187.79,1738363.0,US
+LPLA,LPL Financial Holdings Inc,Financial,Capital Markets,NASDAQ,24370000000.0,304.75,521402.0,US
+ZS,Zscaler Inc,Technology,Software - Infrastructure,NASDAQ,24320000000.0,150.42,2161132.0,US
+PFG,Principal Financial Group Inc,Financial,Asset Management,NASDAQ,24310000000.0,112.55,1014110.0,US
+XPO,XPO Inc,Industrials,Trucking,NYSE,24280000000.0,206.78,646885.0,US
+INSM,Insmed Inc,Healthcare,Biotechnology,NASDAQ,24180000000.0,111.54,2232434.0,US
+TW,Tradeweb Markets Inc,Financial,Capital Markets,NASDAQ,24170000000.0,102.41,1065541.0,US
+L,Loews Corp,Financial,Insurance - Property & Casualty,NYSE,23930000000.0,116.3,606753.0,US
+SOFI,SoFi Technologies Inc,Financial,Credit Services,NASDAQ,23870000000.0,18.61,80881680.0,US
+FFIV,F5 Inc,Technology,Software - Infrastructure,NASDAQ,23640000000.0,419.03,448937.0,US
+DGX,Quest Diagnostics Inc,Healthcare,Diagnostics & Research,NYSE,23630000000.0,213.45,745939.0,US
+RL,Ralph Lauren Corp,Consumer Cyclical,Apparel Manufacturing,NYSE,23590000000.0,396.32,633182.0,US
+VRSN,Verisign Inc,Technology,Software - Infrastructure,NASDAQ,23580000000.0,259.13,691948.0,US
+DLTR,Dollar Tree Inc,Consumer Defensive,Discount Stores,NASDAQ,23340000000.0,121.46,4487680.0,US
+LH,Labcorp Holdings Inc,Healthcare,Diagnostics & Research,NYSE,23320000000.0,284.39,491376.0,US
+CPAY,Corpay Inc,Technology,Software - Infrastructure,NYSE,23300000000.0,356.55,484071.0,US
+DKNG,DraftKings Inc,Consumer Cyclical,Gambling,NASDAQ,23300000000.0,26.21,9557222.0,US
+DRI,Darden Restaurants Inc,Consumer Cyclical,Restaurants,NYSE,23280000000.0,203.22,1356853.0,US
+BRO,Brown & Brown Inc,Financial,Insurance Brokers,NYSE,23190000000.0,68.43,2509845.0,US
+INCY,Incyte Corp,Healthcare,Biotechnology,NASDAQ,23100000000.0,115.62,1277142.0,US
+CHD,Church & Dwight Co Inc,Consumer Defensive,Household & Personal Products,NYSE,23090000000.0,97.45,1582495.0,US
+OMC,Omnicom Group Inc,Communication Services,Advertising Agencies,NYSE,22770000000.0,79.9,3546582.0,US
+FDXF,FedEx Freight Holding Company Inc,Industrials,Integrated Freight & Logistics,NYSE,22730000000.0,152.68,985055.0,US
+VLTO,Veralto Corp,Industrials,Pollution & Treatment Controls,NYSE,22710000000.0,92.48,1767316.0,US
+USFD,US Foods Holding Corp,Consumer Defensive,Food Distribution,NYSE,22650000000.0,102.86,3658397.0,US
+GH,Guardant Health Inc,Healthcare,Diagnostics & Research,NASDAQ,22390000000.0,168.82,2171024.0,US
+STZ,Constellation Brands Inc,Consumer Defensive,Beverages - Brewers,NYSE,22320000000.0,130.68,3584690.0,US
+CHRW,C.H. Robinson Worldwide Inc,Industrials,Integrated Freight & Logistics,NASDAQ,22230000000.0,188.57,1129272.0,US
+FOX,Fox Corp,Communication Services,Entertainment,NASDAQ,22140000000.0,49.9,1366383.0,US
+FOXA,Fox Corp,Communication Services,Entertainment,NASDAQ,22140000000.0,55.87,6497561.0,US
+ENTG,Entegris Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,22140000000.0,145.17,2784641.0,US
+STRL,Sterling Infrastructure Inc,Industrials,Engineering & Construction,NASDAQ,22010000000.0,717.11,494248.0,US
+IOT,Samsara Inc,Technology,Software - Infrastructure,NYSE,21930000000.0,37.51,5051741.0,US
+TEAM,Atlassian Corp,Technology,Software - Application,NASDAQ,21700000000.0,85.5,2434271.0,US
+QNT,Quantinuum Inc,Technology,Software - Application,NASDAQ,21700000000.0,83.17,5285331.0,US
+EXPD,Expeditors International Of Washington Inc,Industrials,Integrated Freight & Logistics,NYSE,21670000000.0,165.7,880080.0,US
+FIS,Fidelity National Information Services Inc,Technology,Information Technology Services,NYSE,21330000000.0,41.27,3969156.0,US
+EXE,Expand Energy Corp,Energy,Oil & Gas E&P,NASDAQ,21270000000.0,88.89,3564289.0,US
+RBA,RB Global Inc,Industrials,Specialty Business Services,NYSE,21250000000.0,114.09,1056874.0,US
+GPN,Global Payments Inc,Technology,Software - Infrastructure,NYSE,21180000000.0,77.41,3478523.0,US
+IFF,International Flavors & Fragrances Inc,Basic Materials,Specialty Chemicals,NYSE,21130000000.0,82.77,2183276.0,US
+BG,Bunge Global SA,Consumer Defensive,Farm Products,NYSE,21110000000.0,108.78,1048251.0,US
+ROKU,Roku Inc,Communication Services,Entertainment,NASDAQ,21100000000.0,142.26,2443884.0,US
+SN,SharkNinja Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,21080000000.0,148.92,1387132.0,US
+LEN,Lennar Corp,Consumer Cyclical,Residential Construction,NYSE,21060000000.0,87.65,2236829.0,US
+PKG,Packaging Corp Of America,Consumer Cyclical,Packaging & Containers,NYSE,21060000000.0,236.39,549024.0,US
+HPQ,HP Inc,Technology,Computer Hardware,NYSE,20670000000.0,22.6,11210494.0,US
+ROL,Rollins Inc,Consumer Cyclical,Personal Services,NYSE,20570000000.0,42.73,4628917.0,US
+DKS,Dicks Sporting Goods Inc,Consumer Cyclical,Specialty Retail,NYSE,20500000000.0,229.02,832708.0,US
+EFX,Equifax Inc,Industrials,Consulting Services,NYSE,20470000000.0,171.94,1670473.0,US
+IP,International Paper Co,Consumer Cyclical,Packaging & Containers,NYSE,20430000000.0,38.58,4138970.0,US
+TSN,Tyson Foods Inc,Consumer Defensive,Farm Products,NYSE,20280000000.0,58.75,2525421.0,US
+VTRS,Viatris Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,19720000000.0,16.8,11422046.0,US
+DOW,Dow Inc,Basic Materials,Chemicals,NYSE,19700000000.0,27.33,8510777.0,US
+BURL,Burlington Stores Inc,Consumer Cyclical,Apparel Retail,NYSE,19660000000.0,312.36,564845.0,US
+CTSH,Cognizant Technology Solutions Corp,Technology,Information Technology Services,NASDAQ,19600000000.0,41.37,9970541.0,US
+ULTA,Ulta Beauty Inc,Consumer Cyclical,Specialty Retail,NASDAQ,19450000000.0,452.49,699232.0,US
+FTV,Fortive Corp,Technology,Scientific & Technical Instruments,NYSE,19390000000.0,63.6,3335063.0,US
+GIS,General Mills Inc,Consumer Defensive,Packaged Foods,NYSE,19280000000.0,36.12,12273369.0,US
+ARXS,Arxis Inc,Industrials,Aerospace & Defense,NASDAQ,19150000000.0,46.66,859914.0,US
+SNX,TD Synnex Corp,Technology,Electronics & Computer Distribution,NYSE,19100000000.0,238.92,1147815.0,US
+DD,DuPont de Nemours Inc,Basic Materials,Specialty Chemicals,NYSE,19040000000.0,141.05,1312300.0,US
+MAIR,Madison Air Solutions Corp,Industrials,Building Products & Equipment,NYSE,19000000000.0,37.91,1842220.0,US
+LSCC,Lattice Semiconductor Corp,Technology,Semiconductors,NASDAQ,18810000000.0,137.31,2033980.0,US
+CHTR,Charter Communications Inc,Communication Services,Telecom Services,NASDAQ,18760000000.0,135.44,2504805.0,US
+APG,APi Group Corp,Industrials,Engineering & Construction,NYSE,18730000000.0,42.83,2700670.0,US
+FLUT,Flutter Entertainment Plc,Consumer Cyclical,Gambling,NYSE,18690000000.0,107.43,1442391.0,US
+PAGP,Plains GP Holdings LP,Energy,Oil & Gas Midstream,NASDAQ,18410000000.0,24.17,808406.0,US
+IONQ,IonQ Inc,Technology,Computer Hardware,NYSE,18240000000.0,48.87,12516222.0,US
+H,Hyatt Hotels Corp,Consumer Cyclical,Lodging,NYSE,18220000000.0,193.48,704806.0,US
+BWXT,BWX Technologies Inc,Industrials,Aerospace & Defense,NYSE,18040000000.0,196.89,495417.0,US
+EWBC,East West Bancorp Inc,Financial,Banks - Regional,NASDAQ,18030000000.0,131.61,687978.0,US
+ULS,UL Solutions Inc,Industrials,Specialty Business Services,NYSE,17990000000.0,89.27,2132259.0,US
+RBRK,Rubrik Inc,Technology,Software - Infrastructure,NYSE,17980000000.0,87.36,4071129.0,US
+BEN,Franklin Resources Inc,Financial,Asset Management,NYSE,17900000000.0,34.44,3591458.0,US
+PFGC,Performance Food Group Company,Consumer Defensive,Food Distribution,NYSE,17870000000.0,113.74,1390714.0,US
+THC,Tenet Healthcare Corp,Healthcare,Medical Care Facilities,NYSE,17760000000.0,206.19,1163690.0,US
+GPC,Genuine Parts Co,Consumer Cyclical,Auto Parts,NYSE,17710000000.0,128.66,3516228.0,US
+SMCI,Super Micro Computer Inc,Technology,Computer Hardware,NASDAQ,17590000000.0,27.19,30951156.0,US
+NBIX,Neurocrine Biosciences Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,17510000000.0,174.1,921623.0,US
+CDE,Coeur Mining Inc,Basic Materials,Gold,NYSE,17510000000.0,16.99,23072996.0,US
+NXT,Nextpower Inc,Technology,Solar,NASDAQ,17440000000.0,115.03,2202269.0,US
+CF,CF Industries Holdings Inc,Basic Materials,Agricultural Inputs,NYSE,17390000000.0,113.2,3139881.0,US
+ZBH,Zimmer Biomet Holdings Inc,Healthcare,Medical Devices,NYSE,17370000000.0,89.76,2472720.0,US
+AMKR,AMKOR Technology Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,17320000000.0,69.88,5288088.0,US
+WES,Western Midstream Partners LP,Energy,Oil & Gas Midstream,NYSE,17200000000.0,43.69,880323.0,US
+RGLD,Royal Gold Inc,Basic Materials,Gold,NASDAQ,17140000000.0,201.91,644906.0,US
+CDW,CDW Corp,Technology,Information Technology Services,NASDAQ,17140000000.0,134.19,1568496.0,US
+TOST,Toast Inc,Technology,Software - Infrastructure,NYSE,17100000000.000002,29.48,9928740.0,US
+CRCL,Circle Internet Group Inc,Financial,Capital Markets,NYSE,17059999999.999998,68.65,13085912.0,US
+ITT,ITT Inc,Industrials,Specialty Industrial Machinery,NYSE,16989999999.999998,190.07,854812.0,US
+BALL,Ball Corp,Consumer Cyclical,Packaging & Containers,NYSE,16760000000.000002,62.95,2648490.0,US
+BR,Broadridge Financial Solutions Inc,Technology,Information Technology Services,NYSE,16739999999.999998,144.77,1320540.0,US
+IEX,Idex Corp,Industrials,Specialty Industrial Machinery,NYSE,16610000000.0,224.46,447392.0,US
+SGI,Somnigroup International Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,16450000000.0,78.2,2100751.0,US
+BBY,Best Buy Co Inc,Consumer Cyclical,Specialty Retail,NYSE,16440000000.000002,78.0,3214817.0,US
+QXO,QXO Inc,Industrials,Industrial Distribution,NYSE,16410000000.0,15.81,21449752.0,US
+AKAM,Akamai Technologies Inc,Technology,Software - Infrastructure,NASDAQ,16390000000.0,112.73,3017506.0,US
+TPG,TPG Inc,Financial,Asset Management,NASDAQ,16370000000.000002,42.59,2102133.0,US
+MAS,Masco Corp,Industrials,Building Products & Equipment,NYSE,16350000000.000002,81.04,1833020.0,US
+TXT,Textron Inc,Industrials,Aerospace & Defense,NYSE,16320000000.0,93.84,1527195.0,US
+SITM,SiTime Corp,Technology,Semiconductors,NASDAQ,16250000000.0,615.46,405017.0,US
+GEN,Gen Digital Inc,Technology,Software - Infrastructure,NASDAQ,16020000000.0,26.6,4621032.0,US
+CG,Carlyle Group Inc,Financial,Asset Management,NASDAQ,15850000000.0,44.04,3155037.0,US
+TSCO,Tractor Supply Co,Consumer Cyclical,Specialty Retail,NASDAQ,15850000000.0,30.22,8862475.0,US
+ALB,Albemarle Corp,Basic Materials,Specialty Chemicals,NYSE,15780000000.0,133.8,1531548.0,US
+SSNC,SS&C Technologies Holdings Inc,Technology,Software - Application,NASDAQ,15730000000.0,65.32,1233858.0,US
+PAA,Plains All American Pipeline LP,Energy,Oil & Gas Midstream,NASDAQ,15710000000.0,22.27,1273857.0,US
+CLH,Clean Harbors Inc,Industrials,Waste Management,NYSE,15570000000.0,294.56,353529.0,US
+TTMI,TTM Technologies Inc,Technology,Electronic Components,NASDAQ,15510000000.0,149.39,4262155.0,US
+WCC,Wesco International Inc,Industrials,Industrial Distribution,NYSE,15440000000.0,316.99,942101.0,US
+TRU,TransUnion,Financial,Financial Data & Stock Exchanges,NYSE,15290000000.0,79.28,3128885.0,US
+BBIO,BridgeBio Pharma Inc,Healthcare,Biotechnology,NASDAQ,15230000000.0,77.75,3136952.0,US
+PR,Permian Resources Holdings Inc,Energy,Oil & Gas E&P,NYSE,15230000000.0,18.19,6976616.0,US
+J,Jacobs Solutions Inc,Industrials,Engineering & Construction,NYSE,15230000000.0,128.98,870875.0,US
+NWSA,News Corp,Communication Services,Entertainment,NASDAQ,15200000000.0,26.64,4396841.0,US
+NWS,News Corp,Communication Services,Entertainment,NASDAQ,15200000000.0,30.02,1387185.0,US
+GNRC,Generac Holdings Inc,Industrials,Specialty Industrial Machinery,NYSE,15180000000.0,257.81,505887.0,US
+FPS,Forgent Power Solutions Inc,Industrials,Electrical Equipment & Parts,NYSE,15150000000.0,47.5,16703289.0,US
+PNFP,Pinnacle Financial Partners Inc,Financial,Banks - Regional,NYSE,15150000000.0,100.28,758885.0,US
+DVA,DaVita Inc,Healthcare,Medical Care Facilities,NYSE,15130000000.0,235.71,871213.0,US
+ONTO,Onto Innovation Inc,Technology,Semiconductor Equipment & Materials,NYSE,15120000000.0,303.86,973167.0,US
+OVV,Ovintiv Inc,Energy,Oil & Gas E&P,NYSE,14980000000.0,53.3,2060587.0,US
+OWL,Blue Owl Capital Inc,Financial,Asset Management,NYSE,14800000000.0,9.49,18309534.0,US
+ARMK,Aramark,Industrials,Specialty Business Services,NYSE,14730000000.0,56.0,2341480.0,US
+DTM,DT Midstream Inc,Energy,Oil & Gas Midstream,NYSE,14710000000.0,144.23,578601.0,US
+DECK,Deckers Outdoor Corp,Consumer Cyclical,Footwear & Accessories,NYSE,14680000000.0,105.67,2082815.0,US
+GFL,GFL Environmental Inc,Industrials,Waste Management,NYSE,14620000000.0,40.49,8201967.0,US
+RRX,Regal Rexnord Corp,Industrials,Specialty Industrial Machinery,NYSE,14510000000.0,217.91,942842.0,US
+TOL,Toll Brothers Inc,Consumer Cyclical,Residential Construction,NYSE,14500000000.0,155.13,799080.0,US
+PTC,PTC Inc,Technology,Software - Application,NASDAQ,14440000000.0,124.98,1751548.0,US
+VNOM,Viper Energy Inc,Energy,Oil & Gas Midstream,NASDAQ,14420000000.0,40.48,1988767.0,US
+SWK,Stanley Black & Decker Inc,Industrials,Tools & Accessories,NYSE,14390000000.0,92.56,1016432.0,US
+UNM,Unum Group,Financial,Insurance - Life,NYSE,14300000000.0,89.51,2744440.0,US
+WMG,Warner Music Group Corp,Communication Services,Entertainment,NASDAQ,14290000000.0,27.4,2311384.0,US
+ALLY,Ally Financial Inc,Financial,Credit Services,NYSE,14170000000.0,46.23,1702164.0,US
+NTNX,Nutanix Inc,Technology,Software - Infrastructure,NASDAQ,14170000000.0,52.42,4567424.0,US
+COO,Cooper Companies Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,14160000000.0,72.61,2623356.0,US
+PS,Pershing Square Inc,Financial,Asset Management,NYSE,14150000000.0,35.38,446292.0,US
+RPM,RPM International Inc,Basic Materials,Specialty Chemicals,NYSE,14080000000.0,110.33,862021.0,US
+CNA,CNA Financial Corp,Financial,Insurance - Property & Casualty,NYSE,13980000000.0,51.68,553717.0,US
+EXEL,Exelixis Inc,Healthcare,Biotechnology,NASDAQ,13960000000.0,55.53,3142065.0,US
+MKC,McCormick & Co Inc,Consumer Defensive,Packaged Foods,NYSE,13910000000.0,51.78,3126757.0,US
+BTSG,BrightSpring Health Services Inc,Healthcare,Health Information Services,NASDAQ,13850000000.0,70.56,3277952.0,US
+IONS,Ionis Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,13750000000.0,83.18,1847412.0,US
+GL,Globe Life Inc,Financial,Insurance - Life,NYSE,13740000000.0,176.98,606801.0,US
+CRBG,Corebridge Financial Inc,Financial,Asset Management,NYSE,13730000000.0,30.81,3908077.0,US
+DOCN,DigitalOcean Holdings Inc,Technology,Software - Infrastructure,NYSE,13710000000.0,131.37,2442445.0,US
+LDOS,Leidos Holdings Inc,Technology,Information Technology Services,NYSE,13680000000.0,108.72,1844136.0,US
+BWA,BorgWarner Inc,Consumer Cyclical,Auto Parts,NYSE,13520000000.0,65.91,2339128.0,US
+SOLV,Solventum Corp,Healthcare,Medical Instruments & Supplies,NYSE,13500000000.0,77.94,1089880.0,US
+ALGN,Align Technology Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,13490000000.0,188.39,1104604.0,US
+TYL,Tyler Technologies Inc,Technology,Software - Application,NYSE,13450000000.0,319.01,663737.0,US
+DINO,HF Sinclair Corp,Energy,Oil & Gas Refining & Marketing,NYSE,13420000000.0,74.45,1790420.0,US
+HRL,Hormel Foods Corp,Consumer Defensive,Packaged Foods,NYSE,13360000000.0,24.28,5344269.0,US
+ARCC,Ares Capital Corp,Financial,Asset Management,NASDAQ,13330000000.0,18.56,4413339.0,US
+AUR,Aurora Innovation Inc,Consumer Cyclical,Auto Parts,NASDAQ,13320000000.0,6.79,19688960.0,US
+DT,Dynatrace Inc,Technology,Software - Application,NYSE,13270000000.0,45.52,4947613.0,US
+AA,Alcoa Corp,Basic Materials,Aluminum,NYSE,13160000000.0,49.87,7297652.0,US
+FNF,Fidelity National Financial Inc,Financial,Insurance - Specialty,NYSE,13110000000.0,48.71,1168970.0,US
+VICR,Vicor Corp,Technology,Electronic Components,NASDAQ,13010000000.0,285.34,666204.0,US
+EQH,Equitable Holdings Inc,Financial,Asset Management,NYSE,12960000000.0,47.48,2649406.0,US
+U,Unity Software Inc,Technology,Software - Application,NYSE,12940000000.0,29.65,5658665.0,US
+DY,Dycom Industries Inc,Industrials,Engineering & Construction,NYSE,12940000000.0,431.0,466588.0,US
+SMTC,Semtech Corp,Technology,Semiconductors,NASDAQ,12940000000.0,138.89,2319645.0,US
+ZBRA,Zebra Technologies Corp,Technology,Communication Equipment,NASDAQ,12870000000.0,270.29,693323.0,US
+CR,Crane Co,Industrials,Specialty Industrial Machinery,NYSE,12710000000.0,220.06,275869.0,US
+AVY,Avery Dennison Corp,Consumer Cyclical,Packaging & Containers,NYSE,12700000000.0,166.04,608736.0,US
+CCK,Crown Holdings Inc,Consumer Cyclical,Packaging & Containers,NYSE,12660000000.0,113.28,974167.0,US
+RVTY,Revvity Inc,Healthcare,Diagnostics & Research,NYSE,12600000000.0,112.95,1006155.0,US
+MLI,Mueller Industries Inc,Industrials,Metal Fabrication,NYSE,12570000000.0,56.84,2353513.0,US
+WBS,Webster Financial Corp,Financial,Banks - Regional,NYSE,12570000000.0,77.6,3226972.0,US
+GGG,Graco Inc,Industrials,Specialty Industrial Machinery,NYSE,12560000000.0,75.67,1279707.0,US
+ELAN,Elanco Animal Health Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,12550000000.0,25.13,4227072.0,US
+COKE,Coca-Cola Consolidated Inc,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,12510000000.0,187.88,503479.0,US
+AXSM,Axsome Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,12480000000.0,242.6,841576.0,US
+PINS,Pinterest Inc,Communication Services,Internet Content & Information,NYSE,12460000000.0,22.25,8244858.0,US
+MOD,Modine Manufacturing Co,Consumer Cyclical,Auto Parts,NYSE,12420000000.0,235.19,1164008.0,US
+SMMT,Summit Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,12360000000.0,15.93,3922125.0,US
+IVZ,Invesco Ltd,Financial,Asset Management,NYSE,12340000000.0,27.83,2860353.0,US
+W,Wayfair Inc,Consumer Cyclical,Internet Retail,NYSE,12300000000.0,93.18,2107834.0,US
+FHN,First Horizon Corp,Financial,Banks - Regional,NYSE,12270000000.0,25.85,3979294.0,US
+RMBS,Rambus Inc,Technology,Semiconductors,NASDAQ,12250000000.0,113.25,2821791.0,US
+TXRH,Texas Roadhouse Inc,Consumer Cyclical,Restaurants,NASDAQ,12230000000.0,186.01,1155367.0,US
+TRMB,Trimble Inc,Technology,Scientific & Technical Instruments,NASDAQ,12230000000.0,52.47,2591746.0,US
+ARWR,Arrowhead Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,12190000000.0,86.55,2445847.0,US
+KNX,Knight-Swift Transportation Holdings Inc,Industrials,Trucking,NYSE,12160000000.0,74.81,2009992.0,US
+DRS,Leonardo DRS Inc,Industrials,Aerospace & Defense,NASDAQ,12100000000.0,45.37,1610634.0,US
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,NYSE,11990000000.0,46.88,2433103.0,US
+BF-B,Brown-Forman Corp,Consumer Defensive,Beverages - Wineries & Distilleries,NYSE,11940000000.0,25.75,2949153.0,US
+SJM,J.M. Smucker Co,Consumer Defensive,Packaged Foods,NYSE,11930000000.0,111.66,1714230.0,US
+FROG,JFrog Ltd,Technology,Software - Application,NASDAQ,11880000000.0,98.1,2437136.0,US
+NYT,New York Times Co,Communication Services,Publishing,NYSE,11860000000.0,73.27,1505051.0,US
+MOH,Molina Healthcare Inc,Healthcare,Healthcare Plans,NYSE,11860000000.0,227.7,823345.0,US
+AEIS,Advanced Energy Industries Inc,Industrials,Electrical Equipment & Parts,NASDAQ,11820000000.0,310.84,660053.0,US
+OC,Owens Corning,Industrials,Building Products & Equipment,NYSE,11820000000.0,146.79,1209471.0,US
+AFG,American Financial Group Inc,Financial,Insurance - Property & Casualty,NYSE,11800000000.0,142.03,600467.0,US
+CLX,Clorox Co,Consumer Defensive,Household & Personal Products,NYSE,11760000000.0,97.25,1936741.0,US
+AAL,American Airlines Group Inc,Industrials,Airlines,NASDAQ,11740000000.0,17.75,142895536.0,US
+HUT,Hut 8 Corp,Financial,Capital Markets,NASDAQ,11690000000.0,103.78,4204927.0,US
+BAX,Baxter International Inc,Healthcare,Medical Instruments & Supplies,NYSE,11660000000.0,22.58,4891600.0,US
+SANM,Sanmina Corp,Technology,Electronic Components,NASDAQ,11660000000.0,217.61,1039767.0,US
+SPXC,SPX Technologies Inc,Industrials,Building Products & Equipment,NYSE,11620000000.0,232.19,376559.0,US
+WMS,Advanced Drainage Systems Inc,Industrials,Building Products & Equipment,NYSE,11600000000.0,151.34,472446.0,US
+HII,Huntington Ingalls Industries Inc,Industrials,Aerospace & Defense,NYSE,11590000000.0,294.1,434180.0,US
+CGNX,Cognex Corp,Technology,Scientific & Technical Instruments,NASDAQ,11560000000.0,69.49,2022543.0,US
+SF,Stifel Financial Corp,Financial,Capital Markets,NYSE,11520000000.0,75.09,1086287.0,US
+APA,APA Corp,Energy,Oil & Gas E&P,NASDAQ,11470000000.0,32.46,3864514.0,US
+GWRE,Guidewire Software Inc,Technology,Software - Application,NYSE,11460000000.0,137.59,1237538.0,US
+VSAT,Viasat Inc,Technology,Communication Equipment,NASDAQ,11440000000.0,83.8,2325961.0,US
+SEIC,SEI Investments Co,Financial,Asset Management,NASDAQ,11420000000.0,94.99,691320.0,US
+BMRN,Biomarin Pharmaceutical Inc,Healthcare,Biotechnology,NASDAQ,11360000000.0,58.79,1788825.0,US
+GDDY,Godaddy Inc,Technology,Software - Infrastructure,NYSE,11340000000.0,85.61,1750434.0,US
+PSKY,Paramount Skydance Corp,Communication Services,Entertainment,NASDAQ,11290000000.0,10.09,6825867.0,US
+BROS,Dutch Bros Inc,Consumer Cyclical,Restaurants,NYSE,11220000000.0,68.09,3390564.0,US
+JEF,Jefferies Financial Group Inc,Financial,Capital Markets,NYSE,11210000000.0,54.84,1479479.0,US
+BJ,BJ's Wholesale Club Holdings Inc,Consumer Defensive,Discount Stores,NYSE,11180000000.0,87.53,2175288.0,US
+CRL,Charles River Laboratories International Inc,Healthcare,Diagnostics & Research,NYSE,11150000000.0,231.43,631921.0,US
+FIG,Figma Inc,Technology,Software - Application,NYSE,11140000000.0,21.08,12347059.0,US
+CART,Maplebear Inc,Consumer Cyclical,Internet Retail,NASDAQ,11130000000.0,47.35,3505647.0,US
+TECH,Bio-Techne Corp,Healthcare,Biotechnology,NASDAQ,11100000000.0,70.92,6777746.0,US
+PODD,Insulet Corp,Healthcare,Medical Devices,NASDAQ,11070000000.0,159.77,1370655.0,US
+HL,Hecla Mining Co,Basic Materials,Other Precious Metals & Mining,NYSE,11040000000.0,16.46,38120064.0,US
+HAS,Hasbro Inc,Consumer Cyclical,Leisure,NASDAQ,11030000000.0,77.98,2781781.0,US
+WULF,TeraWulf Inc,Financial,Capital Markets,NASDAQ,11010000000.0,22.21,74725720.0,US
+PL,Planet Labs PBC,Industrials,Aerospace & Defense,NYSE,11000000000.0,30.86,10337580.0,US
+UMBF,UMB Financial Corp,Financial,Banks - Regional,NASDAQ,10970000000.0,144.41,546589.0,US
+GMED,Globus Medical Inc,Healthcare,Medical Devices,NYSE,10920000000.0,80.5,1149572.0,US
+TEM,Tempus AI Inc,Healthcare,Health Information Services,NASDAQ,10900000000.0,60.7,4670679.0,US
+BPOP,Popular Inc,Financial,Banks - Regional,NASDAQ,10890000000.0,168.69,365932.0,US
+RYAN,Ryan Specialty Holdings Inc,Financial,Insurance - Specialty,NYSE,10870000000.0,41.21,2623735.0,US
+SOLS,Solstice Advanced Materials Inc,Basic Materials,Specialty Chemicals,NASDAQ,10810000000.0,68.05,12581820.0,US
+SCI,Service Corp International,Consumer Cyclical,Personal Services,NYSE,10750000000.0,77.78,901749.0,US
+AR,Antero Resources Corp,Energy,Oil & Gas E&P,NYSE,10750000000.0,34.68,4103427.0,US
+CYTK,Cytokinetics Inc,Healthcare,Biotechnology,NASDAQ,10650000000.0,85.57,2239258.0,US
+EHC,Encompass Health Corp,Healthcare,Medical Care Facilities,NYSE,10610000000.0,106.99,1236081.0,US
+DCI,Donaldson Co Inc,Industrials,Specialty Industrial Machinery,NYSE,10590000000.0,91.37,666894.0,US
+ALGM,Allegro Microsystems Inc,Technology,Semiconductors,NASDAQ,10540000000.0,56.56,4571387.0,US
+AM,Antero Midstream Corp,Energy,Oil & Gas Midstream,NYSE,10490000000.0,22.08,1897291.0,US
+VIAV,Viavi Solutions Inc,Technology,Communication Equipment,NASDAQ,10460000000.0,42.42,4527872.0,US
+JKHY,Jack Henry & Associates Inc,Technology,Information Technology Services,NASDAQ,10400000000.0,146.38,1257345.0,US
+ZION,Zions Bancorporation N.A,Financial,Banks - Regional,NASDAQ,10380000000.0,70.6,1359804.0,US
+SIRI,Sirius XM Holdings Inc,Communication Services,Entertainment,NASDAQ,10350000000.0,30.75,5164781.0,US
+GSAT,Globalstar Inc,Communication Services,Telecom Services,NASDAQ,10330000000.0,80.2,702128.0,US
+ESI,Element Solutions Inc,Basic Materials,Specialty Chemicals,NYSE,10310000000.0,42.32,18529290.0,US
+SARO,StandardAero Inc,Industrials,Aerospace & Defense,NYSE,10280000000.0,30.92,3700089.0,US
+ONB,Old National Bancorp,Financial,Banks - Regional,NASDAQ,10220000000.0,26.45,5113292.0,US
+GME,Gamestop Corp,Consumer Cyclical,Specialty Retail,NYSE,10210000000.0,22.76,4089836.0,US
+DPZ,Dominos Pizza Inc,Consumer Cyclical,Restaurants,NASDAQ,10180000000.0,305.91,827344.0,US
+ARW,Arrow Electronics Inc,Technology,Electronics & Computer Distribution,NYSE,10120000000.0,197.82,593625.0,US
+ORI,Old Republic International Corp,Financial,Insurance - Property & Casualty,NYSE,10120000000.0,41.57,1285903.0,US
+APGE,Apogee Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,10040000000.0,133.5,1595460.0,US
+KTOS,Kratos Defense & Security Solutions Inc,Industrials,Aerospace & Defense,NASDAQ,10040000000.0,53.54,3801591.0,US
+GTLS,Chart Industries Inc,Industrials,Specialty Industrial Machinery,NYSE,9990000000.0,208.73,1302640.0,US
+WYNN,Wynn Resorts Ltd,Consumer Cyclical,Resorts & Casinos,NASDAQ,9950000000.0,95.89,1573620.0,US
+BLD,TopBuild Corp,Industrials,Engineering & Construction,NYSE,9940000000.0,354.53,3121808.0,US
+HUBS,HubSpot Inc,Technology,Software - Application,NYSE,9930000000.0,193.84,1087745.0,US
+HLI,Houlihan Lokey Inc,Financial,Capital Markets,NYSE,9910000000.0,142.45,748070.0,US
+BSY,Bentley Systems Inc,Technology,Software - Application,NASDAQ,9900000000.0,32.6,3125424.0,US
+AAOI,Applied Optoelectronics Inc,Technology,Communication Equipment,NASDAQ,9900000000.0,123.36,8120626.0,US
+GLXY,Galaxy Digital Inc,Financial,Capital Markets,NASDAQ,9900000000.0,25.4,5232137.0,US
+TKR,Timken Co,Industrials,Tools & Accessories,NYSE,9890000000.0,142.36,959272.0,US
+HSIC,Henry Schein Inc,Healthcare,Medical Distribution,NASDAQ,9870000000.0,86.62,1240453.0,US
+SSB,SouthState Bank Corp,Financial,Banks - Regional,NYSE,9850000000.0,100.84,791174.0,US
+CORT,Corcept Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,9830000000.0,91.61,1171694.0,US
+CFR,Cullen Frost Bankers Inc,Financial,Banks - Regional,NYSE,9810000000.0,156.26,531949.0,US
+NUVL,Nuvalent Inc,Healthcare,Biotechnology,NASDAQ,9770000000.0,123.72,1863475.0,US
+VIRT,Virtu Financial Inc,Financial,Capital Markets,NYSE,9770000000.0,62.97,893278.0,US
+FIVE,Five Below Inc,Consumer Cyclical,Specialty Retail,NASDAQ,9750000000.0,176.4,1008100.0,US
+ENSG,Ensign Group Inc,Healthcare,Medical Care Facilities,NASDAQ,9750000000.0,166.83,458932.0,US
+SNEX,StoneX Group Inc,Financial,Capital Markets,NASDAQ,9690000000.0,122.28,555252.0,US
+ALSN,Allison Transmission Holdings Inc,Consumer Cyclical,Auto Parts,NYSE,9670000000.0,116.6,1232242.0,US
+SFD,Smithfield Foods Inc,Consumer Defensive,Packaged Foods,NASDAQ,9660000000.0,24.55,1787318.0,US
+WLK,Westlake Corp,Basic Materials,Specialty Chemicals,NYSE,9580000000.0,74.8,1366672.0,US
+HALO,Halozyme Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,9580000000.0,80.78,2504765.0,US
+APLD,Applied Digital Corp,Technology,Information Technology Services,NASDAQ,9570000000.0,33.5,13840807.0,US
+UHS,Universal Health Services Inc,Healthcare,Medical Care Facilities,NYSE,9570000000.0,158.05,791924.0,US
+FLS,Flowserve Corp,Industrials,Specialty Industrial Machinery,NYSE,9550000000.0,74.71,898761.0,US
+LEVI,Levi Strauss & Co,Consumer Cyclical,Apparel Manufacturing,NYSE,9490000000.0,24.68,2642960.0,US
+OSCR,Oscar Health Inc,Healthcare,Healthcare Plans,NYSE,9480000000.0,31.44,6387922.0,US
+KYMR,Kymera Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,9440000000.0,114.76,625148.0,US
+MP,MP Materials Corp,Basic Materials,Other Industrial Metals & Mining,NYSE,9440000000.0,53.01,3916559.0,US
+BRKR,Bruker Corp,Healthcare,Medical Devices,NASDAQ,9340000000.0,61.34,2445431.0,US
+IBRX,ImmunityBio Inc,Healthcare,Biotechnology,NASDAQ,9330000000.0,8.91,13475978.0,US
+COLB,Columbia Banking System Inc,Financial,Banks - Regional,NASDAQ,9330000000.0,32.24,2631696.0,US
+SWKS,Skyworks Solutions Inc,Technology,Semiconductors,NASDAQ,9310000000.0,61.91,4337270.0,US
+FORM,FormFactor Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,9250000000.0,118.67,2916111.0,US
+TTC,Toro Co,Industrials,Tools & Accessories,NYSE,9240000000.0,97.06,434597.0,US
+DAR,Darling Ingredients Inc,Consumer Defensive,Packaged Foods,NYSE,9200000000.0,57.89,2119160.0,US
+PRMB,Primo Brands Corp,Consumer Defensive,Beverages - Non-Alcoholic,NYSE,9170000000.0,25.28,2997357.0,US
+LTH,Life Time Group Holdings Inc,Consumer Cyclical,Leisure,NYSE,9160000000.0,41.13,2947078.0,US
+MANH,Manhattan Associates Inc,Technology,Software - Application,NASDAQ,9100000000.0,153.81,583670.0,US
+TTD,Trade Desk Inc,Communication Services,Advertising Agencies,NASDAQ,9080000000.0,19.31,13592833.0,US
+IT,Gartner Inc,Technology,Information Technology Services,NYSE,9050000000.0,135.11,945065.0,US
+POWL,Powell Industries Inc,Industrials,Electrical Equipment & Parts,NASDAQ,9040000000.0,248.05,588932.0,US
+WAL,Western Alliance Bancorp,Financial,Banks - Regional,NYSE,9010000000.0,82.5,893459.0,US
+SAIL,Sailpoint Inc,Technology,Software - Infrastructure,NASDAQ,8990000000.0,15.85,2755317.0,US
+OSK,Oshkosh Corp,Industrials,Farm & Heavy Construction Machinery,NYSE,8990000000.0,144.22,540725.0,US
+FDS,Factset Research Systems Inc,Financial,Financial Data & Stock Exchanges,NYSE,8970000000.0,252.2,1161583.0,US
+DOCU,DocuSign Inc,Technology,Software - Application,NASDAQ,8960000000.0,46.9,3470978.0,US
+AAON,AAON Inc,Industrials,Building Products & Equipment,NASDAQ,8960000000.0,109.35,865304.0,US
+AVAV,AeroVironment Inc,Industrials,Aerospace & Defense,NASDAQ,8950000000.0,176.84,2392579.0,US
+ACM,AECOM,Industrials,Engineering & Construction,NYSE,8950000000.0,69.61,1533195.0,US
+CNM,Core & Main Inc,Industrials,Industrial Distribution,NYSE,8900000000.0,45.98,2446458.0,US
+CIFR,Cipher Digital Inc,Technology,Information Technology Services,NASDAQ,8890000000.0,21.73,28330386.0,US
+BMNR,BitMine Immersion Technologies Inc,Financial,Capital Markets,NYSE,8860000000.0,15.55,46730956.0,US
+HIMS,Hims & Hers Health Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,8860000000.0,38.28,13739209.0,US
+BLDR,Builders Firstsource Inc,Industrials,Building Products & Equipment,NYSE,8860000000.0,82.33,1788417.0,US
+NCLH,Norwegian Cruise Line Holdings Ltd,Consumer Cyclical,Travel Services,NYSE,8840000000.0,19.26,13719362.0,US
+RRC,Range Resources Corp,Energy,Oil & Gas E&P,NYSE,8790000000.0,37.3,2546530.0,US
+MTCH,Match Group Inc,Communication Services,Internet Content & Information,NASDAQ,8790000000.0,37.67,2822520.0,US
+JOBY,Joby Aviation Inc,Industrials,Airports & Air Services,NYSE,8770000000.0,8.92,55783228.0,US
+GKOS,Glaukos Corp,Healthcare,Medical Devices,NYSE,8730000000.0,148.7,712964.0,US
+VOYA,Voya Financial Inc,Financial,Financial Conglomerates,NYSE,8730000000.0,96.28,871722.0,US
+CHWY,Chewy Inc,Consumer Cyclical,Internet Retail,NYSE,8720000000.0,21.29,8896998.0,US
+RIOT,Riot Platforms Inc,Financial,Capital Markets,NASDAQ,8650000000.0,22.87,17604222.0,US
+AOS,A.O. Smith Corp,Industrials,Specialty Industrial Machinery,NYSE,8610000000.0,62.45,1441744.0,US
+AGCO,AGCO Corp,Industrials,Farm & Heavy Construction Machinery,NYSE,8570000000.0,118.32,756391.0,US
+MXL,MaxLinear Inc,Technology,Semiconductors,NASDAQ,8570000000.0,95.68,3130660.0,US
+CBSH,Commerce Bancshares Inc,Financial,Banks - Regional,NASDAQ,8560000000.000001,58.74,943605.0,US
+PB,Prosperity Bancshares Inc,Financial,Banks - Regional,NYSE,8520000000.0,71.08,3013412.0,US
+TGTX,TG Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,8490000000.0,55.47,2699953.0,US
+PTGX,Protagonist Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,8460000000.000001,131.5,639987.0,US
+CELH,Celsius Holdings Inc,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,8449999999.999999,33.04,9298919.0,US
+LGN,Legence Corp,Industrials,Engineering & Construction,NASDAQ,8400000000.0,77.78,879616.0,US
+CAVA,Cava Group Inc,Consumer Cyclical,Restaurants,NYSE,8380000000.000001,71.91,3661395.0,US
+QBTS,D-Wave Quantum Inc,Technology,Computer Hardware,NYSE,8359999999.999999,22.56,17225002.0,US
+PCVX,Vaxcyte Inc,Healthcare,Biotechnology,NASDAQ,8220000000.000001,56.96,1310613.0,US
+ZWS,Zurn Elkay Water Solutions Corp,Industrials,Pollution & Treatment Controls,NYSE,8199999999.999999,49.15,730211.0,US
+VLY,Valley National Bancorp,Financial,Banks - Regional,NASDAQ,8199999999.999999,14.79,5283129.0,US
+CHYM,Chime Financial Inc,Technology,Software - Application,NASDAQ,8170000000.0,21.45,5614785.0,US
+FSS,Federal Signal Corp,Industrials,Farm & Heavy Construction Machinery,NYSE,8170000000.0,133.86,740731.0,US
+SFM,Sprouts Farmers Market Inc,Consumer Defensive,Grocery Stores,NASDAQ,8140000000.000001,86.57,2251358.0,US
+MIDD,Middleby Corp,Industrials,Specialty Industrial Machinery,NASDAQ,8100000000.0,179.2,660135.0,US
+TTEK,Tetra Tech Inc,Industrials,Engineering & Construction,NASDAQ,8080000000.0,31.15,2954220.0,US
+HQY,Healthequity Inc,Healthcare,Health Information Services,NASDAQ,8070000000.0,96.57,714514.0,US
+ATR,Aptargroup Inc,Healthcare,Medical Instruments & Supplies,NYSE,8039999999.999999,126.01,431430.0,US
+RGEN,Repligen Corp,Healthcare,Medical Instruments & Supplies,NASDAQ,7980000000.0,141.46,666096.0,US
+TEX,Terex Corp,Industrials,Farm & Heavy Construction Machinery,NYSE,7950000000.0,69.58,939837.0,US
+KNTK,Kinetik Holdings Inc,Energy,Oil & Gas Midstream,NYSE,7930000000.0,47.45,512241.0,US
+IMVT,Immunovant Inc,Healthcare,Biotechnology,NASDAQ,7920000000.0,38.6,1066380.0,US
+EMN,Eastman Chemical Co,Basic Materials,Specialty Chemicals,NYSE,7880000000.0,68.9,1060972.0,US
+HESM,Hess Midstream LP,Energy,Oil & Gas Midstream,NYSE,7870000000.0,38.18,574777.0,US
+POOL,Pool Corp,Industrials,Industrial Distribution,NASDAQ,7840000000.0,215.22,959287.0,US
+RAL,Ralliant Corp,Technology,Electronic Components,NYSE,7750000000.0,69.26,1544634.0,US
+PDI,PIMCO Dynamic Income Fund,Financial,Closed-End Fund - Debt,NYSE,7730000000.0,16.74,2821278.0,US
+SYRE,Spyre Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,7710000000.0,88.74,1388917.0,US
+JBTM,JBT Marel Corp,Industrials,Specialty Industrial Machinery,NYSE,7710000000.0,148.05,555942.0,US
+QRVO,Qorvo Inc,Technology,Semiconductors,NASDAQ,7690000000.0,87.13,937895.0,US
+RYTM,Rhythm Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,7660000000.0,111.68,672634.0,US
+HXL,Hexcel Corp,Industrials,Aerospace & Defense,NYSE,7640000000.0,101.3,1519460.0,US
+JXN,Jackson Financial Inc,Financial,Insurance - Life,NYSE,7630000000.0,109.36,656876.0,US
+CBC,Central Bancompany Inc,Financial,Banks - Regional,NASDAQ,7620000000.0,31.79,1452376.0,US
+LOAR,Loar Holdings Inc,Industrials,Aerospace & Defense,NYSE,7610000000.0,81.29,566638.0,US
+FIGR,Figure Technology Solutions Inc,Financial,Capital Markets,NASDAQ,7590000000.0,34.41,4702354.0,US
+YOU,Clear Secure Inc,Technology,Software - Application,NYSE,7580000000.0,56.74,1620715.0,US
+EAT,Brinker International Inc,Consumer Cyclical,Restaurants,NYSE,7560000000.0,176.28,930949.0,US
+Z,Zillow Group Inc,Communication Services,Internet Content & Information,NASDAQ,7540000000.0,32.96,4209151.0,US
+ZG,Zillow Group Inc,Communication Services,Internet Content & Information,NASDAQ,7540000000.0,32.95,1280600.0,US
+CRUS,Cirrus Logic Inc,Technology,Semiconductors,NASDAQ,7510000000.0,148.83,470423.0,US
+RSI,Rush Street Interactive Inc,Consumer Cyclical,Gambling,NYSE,7510000000.0,32.22,1869472.0,US
+AXTA,Axalta Coating Systems Ltd,Basic Materials,Specialty Chemicals,NYSE,7490000000.0,35.01,1233807.0,US
+BAH,Booz Allen Hamilton Holding Corp,Industrials,Consulting Services,NYSE,7470000000.0,62.31,2161520.0,US
+XE,X-Energy Inc,Industrials,Specialty Industrial Machinery,NASDAQ,7440000000.0,18.32,4442401.0,US
+NFG,National Fuel Gas Co,Energy,Oil & Gas Integrated,NYSE,7430000000.0,78.23,555648.0,US
+MIRM,Mirum Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,7430000000.0,121.91,449291.0,US
+TTAN,ServiceTitan Inc,Technology,Software - Application,NASDAQ,7420000000.0,77.79,1193260.0,US
+MRCY,Mercury Systems Inc,Industrials,Aerospace & Defense,NASDAQ,7390000000.0,123.07,426460.0,US
+ECG,Everus Construction Group,Industrials,Engineering & Construction,NYSE,7340000000.0,143.86,815347.0,US
+LNC,Lincoln National Corp,Financial,Insurance - Life,NYSE,7340000000.0,38.39,2041156.0,US
+CWAN,Clearwater Analytics Holdings Inc,Technology,Software - Application,NYSE,7330000000.0,24.56,24707636.0,US
+TAP,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,NYSE,7330000000.0,38.86,4140439.0,US
+CORZ,Core Scientific Inc,Technology,Software - Infrastructure,NASDAQ,7250000000.0,22.8,9436202.0,US
+FLR,Fluor Corp,Industrials,Engineering & Construction,NYSE,7190000000.0,51.46,1825030.0,US
+FAF,First American Financial Corp,Financial,Insurance - Specialty,NYSE,7140000000.0,70.09,770541.0,US
+KMX,Carmax Inc,Consumer Cyclical,Auto & Truck Dealerships,NYSE,7130000000.0,50.21,2360955.0,US
+ACA,Arcosa Inc,Industrials,Engineering & Construction,NYSE,7130000000.0,145.38,500364.0,US
+PACS,PACS Group Inc,Healthcare,Medical Care Facilities,NYSE,7120000000.0,45.0,1313099.0,US
+ETSY,Etsy Inc,Consumer Cyclical,Internet Retail,NYSE,7120000000.0,75.06,2442261.0,US
+KEX,Kirby Corp,Industrials,Marine Shipping,NYSE,7110000000.0,132.97,753207.0,US
+PTCT,PTC Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,7090000000.0,85.44,3806711.0,US
+VSH,Vishay Intertechnology Inc,Technology,Semiconductors,NYSE,7080000000.0,46.17,7711535.0,US
+AVTR,Avantor Inc,Healthcare,Medical Instruments & Supplies,NYSE,7080000000.0,10.37,7512089.0,US
+MHK,Mohawk Industries Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,7080000000.0,116.19,643427.0,US
+KRMN,Karman Holdings Inc,Industrials,Aerospace & Defense,NYSE,7070000000.0,53.36,4210692.0,US
+LQDA,Liquidia Corp,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,7040000000.0,79.21,1714910.0,US
+GAP,Gap Inc,Consumer Cyclical,Apparel Retail,NYSE,6970000000.0,19.37,8873871.0,US
+ACI,Albertsons Companies Inc,Consumer Defensive,Grocery Stores,NYSE,6950000000.0,14.18,5811111.0,US
+OMF,OneMain Holdings Inc,Financial,Credit Services,NYSE,6940000000.0,60.08,706357.0,US
+CMC,Commercial Metals Co,Industrials,Metal Fabrication,NYSE,6940000000.0,62.7,1337914.0,US
+GTES,Gates Industrial Corp Plc,Industrials,Specialty Industrial Machinery,NYSE,6900000000.0,27.15,2326386.0,US
+HNGE,Hinge Health Inc,Healthcare,Health Information Services,NYSE,6850000000.0,88.52,1709054.0,US
+GBCI,Glacier Bancorp Inc,Financial,Banks - Regional,NYSE,6840000000.0,52.54,1252161.0,US
+PPC,Pilgrim's Pride Corp,Consumer Defensive,Packaged Foods,NASDAQ,6820000000.0,28.65,1550194.0,US
+FNB,F.N.B. Corp,Financial,Banks - Regional,NYSE,6820000000.0,19.17,4307415.0,US
+ACMR,ACM Research Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,6810000000.0,98.52,1508197.0,US
+RRR,Red Rock Resorts Inc,Consumer Cyclical,Resorts & Casinos,NASDAQ,6790000000.0,65.04,630585.0,US
+MSM,MSC Industrial Direct Co Inc,Industrials,Industrial Distribution,NYSE,6770000000.0,121.14,1067028.0,US
+AVT,Avnet Inc,Technology,Electronics & Computer Distribution,NASDAQ,6760000000.0,82.46,1003927.0,US
+CPB,Campbells Co,Consumer Defensive,Packaged Foods,NASDAQ,6760000000.0,22.66,5356277.0,US
+COGT,Cogent Biosciences Inc,Healthcare,Biotechnology,NASDAQ,6740000000.0,39.44,1767569.0,US
+MOS,Mosaic Company,Basic Materials,Agricultural Inputs,NYSE,6730000000.0,21.18,7742397.0,US
+ST,Sensata Technologies Holding Plc,Technology,Scientific & Technical Instruments,NYSE,6710000000.0,46.12,1372365.0,US
+LEA,Lear Corp,Consumer Cyclical,Auto Parts,NYSE,6700000000.0,133.69,340946.0,US
+LNTH,Lantheus Holdings Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,6690000000.0,102.82,1022884.0,US
+NAVN,Navan Inc,Technology,Software - Application,NASDAQ,6690000000.0,26.3,3707875.0,US
+LUMN,Lumen Technologies Inc,Communication Services,Telecom Services,NYSE,6680000000.0,6.48,14210733.0,US
+KGS,Kodiak Gas Services Inc,Energy,Oil & Gas Equipment & Services,NYSE,6680000000.0,66.23,1867356.0,US
+VSEC,VSE Corp,Industrials,Aerospace & Defense,NASDAQ,6680000000.0,238.01,411859.0,US
+PAYC,Paycom Software Inc,Technology,Software - Application,NYSE,6660000000.0,139.9,911077.0,US
+PCOR,Procore Technologies Inc,Technology,Software - Application,NYSE,6650000000.0,44.04,3096069.0,US
+SRRK,Scholar Rock Holding Corp,Healthcare,Biotechnology,NASDAQ,6630000000.0,55.36,1182409.0,US
+LKQ,LKQ Corp,Consumer Cyclical,Auto Parts,NASDAQ,6620000000.0,25.99,2277353.0,US
+TMHC,Taylor Morrison Home Corp,Consumer Cyclical,Residential Construction,NYSE,6610000000.0,71.85,3112958.0,US
+BYD,Boyd Gaming Corp,Consumer Cyclical,Resorts & Casinos,NYSE,6600000000.0,88.84,829699.0,US
+CAG,Conagra Brands Inc,Consumer Defensive,Packaged Foods,NYSE,6600000000.0,13.79,16522419.0,US
+GVA,Granite Construction Inc,Industrials,Engineering & Construction,NYSE,6490000000.0,148.41,544508.0,US
+VFC,VF Corp,Consumer Cyclical,Apparel Manufacturing,NYSE,6470000000.0,16.5,6355004.0,US
+DBX,Dropbox Inc,Technology,Software - Infrastructure,NASDAQ,6420000000.0,28.51,2701224.0,US
+UBSI,United Bankshares Inc,Financial,Banks - Regional,NASDAQ,6410000000.0,46.49,791757.0,US
+AROC,Archrock Inc,Energy,Oil & Gas Equipment & Services,NYSE,6400000000.0,36.53,1597069.0,US
+NOV,NOV Inc,Energy,Oil & Gas Equipment & Services,NYSE,6380000000.0,17.79,3176353.0,US
+SSRM,SSR Mining Inc,Basic Materials,Gold,NASDAQ,6360000000.0,30.64,2587428.0,US
+LW,Lamb Weston Holdings Inc,Consumer Defensive,Packaged Foods,NYSE,6360000000.0,46.09,1508894.0,US
+MORN,Morningstar Inc,Financial,Financial Data & Stock Exchanges,NASDAQ,6330000000.0,166.38,369637.0,US
+SM,SM Energy Co,Energy,Oil & Gas E&P,NYSE,6320000000.0,26.35,3841289.0,US
+CHRD,Chord Energy Corp,Energy,Oil & Gas E&P,NASDAQ,6280000000.0,111.59,679265.0,US
+SNDR,Schneider National Inc,Industrials,Trucking,NYSE,6260000000.0,35.72,1022271.0,US
+KLIC,Kulicke & Soffa Industries Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,6260000000.0,119.61,1018303.0,US
+INGR,Ingredion Inc,Consumer Defensive,Packaged Foods,NYSE,6260000000.0,99.29,1042798.0,US
+CROX,Crocs Inc,Consumer Cyclical,Footwear & Accessories,NASDAQ,6250000000.0,125.78,868927.0,US
+M,Macy's Inc,Consumer Cyclical,Department Stores,NYSE,6230000000.0,23.68,3632070.0,US
+CHDN,Churchill Downs Inc,Consumer Cyclical,Gambling,NASDAQ,6220000000.0,89.24,1102392.0,US
+CVLT,Commvault Systems Inc,Technology,Software - Application,NASDAQ,6220000000.0,150.05,841634.0,US
+TWST,Twist Bioscience Corp,Healthcare,Diagnostics & Research,NASDAQ,6220000000.0,99.93,1446561.0,US
+S,SentinelOne Inc,Technology,Software - Infrastructure,NYSE,6220000000.0,18.15,12203274.0,US
+GTX,Garrett Motion Inc,Consumer Cyclical,Auto Parts,NASDAQ,6210000000.0,33.19,2951030.0,US
+MTDR,Matador Resources Co,Energy,Oil & Gas E&P,NYSE,6190000000.0,49.86,1485455.0,US
+VSXY,Victoria's Secret & Co,Consumer Cyclical,Apparel Retail,NYSE,6190000000.0,77.87,1530889.0,US
+FLG,Flagstar Bank NA,Financial,Banks - Regional,NYSE,6190000000.0,14.84,5355155.0,US
+FBIN,Fortune Brands Innovations Inc,Industrials,Building Products & Equipment,NYSE,6150000000.0,51.58,2107011.0,US
+PSN,Parsons Corp,Technology,Information Technology Services,NYSE,6150000000.0,57.45,1307317.0,US
+FND,Floor & Decor Holdings Inc,Consumer Cyclical,Home Improvement Retail,NYSE,6140000000.0,56.84,2836938.0,US
+CZR,Caesars Entertainment Inc,Consumer Cyclical,Resorts & Casinos,NASDAQ,6140000000.0,30.14,2821930.0,US
+PATH,UiPath Inc,Technology,Software - Infrastructure,NYSE,6130000000.0,11.83,69801976.0,US
+CWST,Casella Waste Systems Inc,Industrials,Waste Management,NASDAQ,6120000000.0,96.27,337601.0,US
+WH,Wyndham Hotels & Resorts Inc,Consumer Cyclical,Lodging,NYSE,6120000000.0,81.74,1480706.0,US
+CGON,Cg Oncology Inc,Healthcare,Biotechnology,NASDAQ,6110000000.0,69.26,526205.0,US
+ABCB,Ameris Bancorp,Financial,Banks - Regional,NYSE,6110000000.0,90.83,318179.0,US
+ROAD,Construction Partners Inc,Industrials,Engineering & Construction,NASDAQ,6110000000.0,108.09,505044.0,US
+PCTY,Paylocity Holding Corp,Technology,Software - Application,NASDAQ,6090000000.0,113.77,1825845.0,US
+HWC,Hancock Whitney Corp,Financial,Banks - Regional,NASDAQ,6090000000.0,75.05,750360.0,US
+ESTC,Elastic N.V,Technology,Software - Application,NYSE,6090000000.0,58.54,1318703.0,US
+INGM,Ingram Micro Holding Corp,Technology,Information Technology Services,NYSE,6090000000.0,26.27,1737605.0,US
+LMND,Lemonade Inc,Financial,Insurance - Property & Casualty,NYSE,6050000000.0,78.7,2717966.0,US
+DUOL,Duolingo Inc,Technology,Software - Application,NASDAQ,6040000000.0,129.72,1653708.0,US
+AUB,Atlantic Union Bankshares Corp,Financial,Banks - Regional,NYSE,6040000000.0,42.2,834204.0,US
+WFRD,Weatherford International plc,Energy,Oil & Gas Equipment & Services,NASDAQ,6030000000.0,83.9,1415720.0,US
+SEZL,Sezzle Inc,Financial,Credit Services,NASDAQ,6020000000.0,179.05,651479.0,US
+MTG,MGIC Investment Corp,Financial,Insurance - Specialty,NYSE,5970000000.0,28.21,1686775.0,US
+NE,Noble Corp Plc,Energy,Oil & Gas Drilling,NYSE,5970000000.0,37.41,1415618.0,US
+RGTI,Rigetti Computing Inc,Technology,Computer Hardware,NASDAQ,5970000000.0,17.96,19617650.0,US
+TFX,Teleflex Incorporated,Healthcare,Medical Instruments & Supplies,NYSE,5950000000.0,134.32,435022.0,US
+URBN,Urban Outfitters Inc,Consumer Cyclical,Apparel Retail,NASDAQ,5940000000.0,69.37,820548.0,US
+ESAB,ESAB Corp,Industrials,Metal Fabrication,NYSE,5910000000.0,97.04,500345.0,US
+GXO,GXO Logistics Inc,Industrials,Integrated Freight & Logistics,NYSE,5890000000.0,51.16,844453.0,US
+SIGI,Selective Insurance Group Inc,Financial,Insurance - Property & Casualty,NASDAQ,5880000000.0,98.27,319479.0,US
+DFTX,Definium Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,5880000000.0,44.33,2075230.0,US
+ENPH,Enphase Energy Inc,Technology,Solar,NASDAQ,5870000000.0,44.55,5562056.0,US
+NOVT,Novanta Inc,Technology,Scientific & Technical Instruments,NASDAQ,5870000000.0,164.89,472280.0,US
+ERAS,Erasca Inc,Healthcare,Biotechnology,NASDAQ,5860000000.0,18.85,4538498.0,US
+MC,Moelis & Co,Financial,Capital Markets,NYSE,5860000000.0,71.94,688530.0,US
+LYFT,Lyft Inc,Technology,Software - Application,NASDAQ,5840000000.0,15.39,11499278.0,US
+PBF,PBF Energy Inc,Energy,Oil & Gas Refining & Marketing,NYSE,5830000000.0,49.26,2131771.0,US
+HOMB,Home Bancshares Inc,Financial,Banks - Regional,NYSE,5790000000.0,28.74,1311386.0,US
+ACIW,ACI Worldwide Inc,Technology,Software - Infrastructure,NASDAQ,5690000000.0,55.93,1212027.0,US
+VCTR,Victory Capital Holdings Inc,Financial,Asset Management,NASDAQ,5680000000.0,90.78,575054.0,US
+RLI,RLI Corp,Financial,Insurance - Property & Casualty,NYSE,5680000000.0,61.78,961876.0,US
+BLLN,Billiontoone Inc,Healthcare,Diagnostics & Research,NASDAQ,5680000000.0,123.4,780902.0,US
+AUGO,Aura Minerals Inc,Basic Materials,Gold,NASDAQ,5680000000.0,67.73,1139168.0,US
+SON,Sonoco Products Co,Consumer Cyclical,Packaging & Containers,NYSE,5640000000.0,57.0,859470.0,US
+OZK,Bank OZK,Financial,Banks - Regional,NASDAQ,5630000000.0,49.65,1583024.0,US
+ALK,Alaska Air Group Inc,Industrials,Airlines,NYSE,5620000000.0,50.41,2723692.0,US
+CAR,Avis Budget Group Inc,Industrials,Rental & Leasing Services,NASDAQ,5600000000.0,158.4,568224.0,US
+REYN,Reynolds Consumer Products Inc,Consumer Cyclical,Packaging & Containers,NASDAQ,5580000000.0,26.46,1279863.0,US
+IRDM,Iridium Communications Inc,Communication Services,Telecom Services,NASDAQ,5570000000.0,52.59,2021469.0,US
+QLYS,Qualys Inc,Technology,Software - Infrastructure,NASDAQ,5570000000.0,158.26,1008732.0,US
+CLF,Cleveland-Cliffs Inc,Basic Materials,Steel,NYSE,5570000000.0,9.77,16341255.0,US
+GTLB,Gitlab Inc,Technology,Software - Infrastructure,NASDAQ,5550000000.0,32.85,2867922.0,US
+FTDR,Frontdoor Inc,Consumer Cyclical,Personal Services,NASDAQ,5550000000.0,79.07,570462.0,US
+LAUR,Laureate Education Inc,Consumer Defensive,Education & Training Services,NASDAQ,5540000000.0,39.59,1304653.0,US
+PRM,Perimeter Solutions Inc,Basic Materials,Specialty Chemicals,NYSE,5530000000.0,33.88,841004.0,US
+DOX,Amdocs Ltd,Technology,Software - Infrastructure,NASDAQ,5510000000.0,51.26,1544925.0,US
+AMTM,Amentum Holdings Inc,Industrials,Specialty Business Services,NYSE,5440000000.0,22.25,2391197.0,US
+ZETA,Zeta Global Holdings Corp,Technology,Software - Infrastructure,NYSE,5440000000.0,21.82,7786754.0,US
+SPHR,Sphere Entertainment Co,Communication Services,Entertainment,NYSE,5420000000.0,151.51,706463.0,US
+OBDC,Blue Owl Capital Corp,Financial,Asset Management,NYSE,5420000000.0,10.92,4362549.0,US
+LPX,Louisiana-Pacific Corp,Industrials,Building Products & Equipment,NYSE,5420000000.0,77.61,900663.0,US
+RDNT,Radnet Inc,Healthcare,Diagnostics & Research,NASDAQ,5420000000.0,68.92,1121459.0,US
+BXSL,Blackstone Secured Lending Fund,Financial,Asset Management,NYSE,5400000000.0,23.21,3827140.0,US
+AMRX,Amneal Pharmaceuticals Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,5400000000.0,16.92,1685695.0,US
+TVTX,Travere Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,5350000000.0,57.48,1866548.0,US
+MTH,Meritage Homes Corp,Consumer Cyclical,Residential Construction,NYSE,5330000000.0,79.9,775331.0,US
+BGC,BGC Group Inc,Financial,Capital Markets,NASDAQ,5320000000.0,11.1,2662157.0,US
+CELC,Celcuity Inc,Healthcare,Biotechnology,NASDAQ,5300000000.0,108.58,1137705.0,US
+VSNT,Versant Media Group Inc,Communication Services,Entertainment,NASDAQ,5250000000.0,37.22,2333835.0,US
+EBC,Eastern Bankshares Inc,Financial,Banks - Regional,NASDAQ,5250000000.0,22.71,1978514.0,US
+STEP,StepStone Group Inc,Financial,Asset Management,NASDAQ,5250000000.0,43.95,2533207.0,US
+VRNS,Varonis Systems Inc,Technology,Software - Infrastructure,NASDAQ,5240000000.0,45.67,3584126.0,US
+PEGA,Pegasystems Inc,Technology,Software - Application,NASDAQ,5230000000.0,31.28,3165643.0,US
+CE,Celanese Corp,Basic Materials,Chemicals,NYSE,5220000000.0,47.64,1338647.0,US
+GNTX,Gentex Corp,Consumer Cyclical,Auto Parts,NASDAQ,5210000000.0,24.47,2419171.0,US
+XMTR,Xometry Inc,Industrials,Industrial Distribution,NASDAQ,5210000000.0,94.29,759146.0,US
+LEGN,Legend Biotech Corp ADR,Healthcare,Biotechnology,NASDAQ,5210000000.0,28.04,1525613.0,US
+WEX,WEX Inc,Technology,Software - Infrastructure,NYSE,5190000000.0,149.67,510142.0,US
+PIPR,Piper Sandler Co's,Financial,Capital Markets,NYSE,5180000000.0,72.94,563703.0,US
+ALH,Alliance Laundry Holdings Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,5170000000.0,26.02,350037.0,US
+BC,Brunswick Corp,Consumer Cyclical,Recreational Vehicles,NYSE,5150000000.0,79.27,432163.0,US
+STUB,Stubhub Holdings Inc,Communication Services,Internet Content & Information,NYSE,5140000000.0,13.69,6439600.0,US
+RELY,Remitly Global Inc,Technology,Software - Infrastructure,NASDAQ,5100000000.0,24.23,2372888.0,US
+DNTH,Dianthus Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,5100000000.0,93.34,857883.0,US
+MANE,Veradermics Inc,Healthcare,Biotechnology,NYSE,5100000000.0,122.07,542619.0,US
+SHC,Sotera Health Co,Healthcare,Diagnostics & Research,NASDAQ,5090000000.0,17.86,1989210.0,US
+ASB,Associated Banc-Corp,Financial,Banks - Regional,NYSE,5090000000.0,30.65,2068216.0,US
+KVYO,Klaviyo Inc,Technology,Software - Application,NYSE,5090000000.0,17.0,6229681.0,US
+RDN,Radian Group Inc,Financial,Insurance - Specialty,NYSE,5080000000.0,38.19,711638.0,US
+ALHC,Alignment Healthcare Inc,Healthcare,Healthcare Plans,NASDAQ,5080000000.0,24.56,4743491.0,US
+TXG,10x Genomics Inc,Healthcare,Health Information Services,NASDAQ,5080000000.0,40.0,2329678.0,US
+MTN,Vail Resorts Inc,Consumer Cyclical,Resorts & Casinos,NYSE,5060000000.0,142.12,677852.0,US
+DAVE,Dave Inc,Technology,Software - Application,NASDAQ,5030000000.0,396.0,602648.0,US
+CAI,Caris Life Sciences Inc,Healthcare,Biotechnology,NASDAQ,5030000000.0,17.81,2611052.0,US
+PTRN,Pattern Group Inc,Technology,Software - Application,NASDAQ,5030000000.0,28.43,3072520.0,US
+TREX,TREX Co Inc,Industrials,Building Products & Equipment,NYSE,5020000000.0,48.3,1128156.0,US
+ORKA,Oruka Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,5010000000.0,83.13,1579465.0,US
+TFSL,TFS Financial Corp,Financial,Banks - Regional,NASDAQ,5010000000.0,17.87,702504.0,US
+FFIN,First Financial Bankshares Inc,Financial,Banks - Regional,NASDAQ,4980000000.0,34.75,587952.0,US
+HRB,H&R Block Inc,Consumer Cyclical,Personal Services,NYSE,4970000000.0,39.22,1253231.0,US
+SEI,Solaris Energy Infrastructure Inc,Energy,Oil & Gas Equipment & Services,NYSE,4960000000.0,67.47,2884116.0,US
+ADT,ADT Inc,Industrials,Security & Protection Services,NYSE,4950000000.0,6.75,10497192.0,US
+MARA,MARA Holdings Inc,Financial,Capital Markets,NASDAQ,4940000000.0,12.95,30610524.0,US
+NTSK,Netskope Inc,Technology,Software - Infrastructure,NASDAQ,4940000000.0,12.22,3294990.0,US
+GPGI,GPGI Inc,Industrials,Metal Fabrication,NYSE,4930000000.0,17.0,1308301.0,US
+VVV,Valvoline Inc,Consumer Cyclical,Auto & Truck Dealerships,NYSE,4920000000.0,38.59,2008060.0,US
+SITE,SiteOne Landscape Supply Inc,Industrials,Industrial Distribution,NYSE,4910000000.0,110.74,747348.0,US
+CNO,CNO Financial Group Inc,Financial,Insurance - Life,NYSE,4910000000.0,52.64,712770.0,US
+OCTV,Octave Intelligence Plc,Technology,Software - Application,NASDAQ,4900000000.0,18.24,1035816.0,US
+GBTG,Global Business Travel Group Inc,Consumer Cyclical,Travel Services,NYSE,4900000000.0,9.4,916112.0,US
+CHH,Choice Hotels International Inc,Consumer Cyclical,Lodging,NYSE,4900000000.0,107.67,708420.0,US
+PRIM,Primoris Services Corp,Industrials,Engineering & Construction,NYSE,4890000000.0,90.2,1142280.0,US
+HASI,HA Sustainable Infrastructure Capital Inc,Financial,Asset Management,NYSE,4890000000.0,38.28,625064.0,US
+INDV,Indivior Pharmaceuticals Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,4880000000.0,39.99,1944467.0,US
+SLGN,Silgan Holdings Inc,Consumer Cyclical,Packaging & Containers,NYSE,4880000000.0,46.17,871800.0,US
+IEP,Icahn Enterprises L P,Energy,Oil & Gas Refining & Marketing,NASDAQ,4880000000.0,7.26,486419.0,US
+TNGX,Tango Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,4870000000.0,29.94,2142423.0,US
+MAIN,Main Street Capital Corp,Financial,Asset Management,NYSE,4860000000.0,52.29,874785.0,US
+REZI,Resideo Technologies Inc,Industrials,Industrial Distribution,NYSE,4860000000.0,32.09,906003.0,US
+SAIC,Science Applications International Corp,Technology,Information Technology Services,NASDAQ,4850000000.0,114.7,813696.0,US
+SYNA,Synaptics Inc,Technology,Semiconductors,NASDAQ,4850000000.0,124.21,1186954.0,US
+KNF,Knife River Corp,Basic Materials,Building Materials,NYSE,4830000000.0,85.05,262856.0,US
+KTB,Kontoor Brands Inc,Consumer Cyclical,Apparel Manufacturing,NYSE,4820000000.0,87.15,829030.0,US
+BOOT,Boot Barn Holdings Inc,Consumer Cyclical,Apparel Retail,NYSE,4820000000.0,158.77,772985.0,US
+SLM,SLM Corp,Financial,Credit Services,NASDAQ,4810000000.0,25.53,4254827.0,US
+WSC,WillScot Holdings Corp,Industrials,Rental & Leasing Services,NASDAQ,4800000000.0,26.5,1930825.0,US
+OTF,Blue Owl Technology Finance Corp,Financial,Asset Management,NYSE,4800000000.0,10.37,2077478.0,US
+MGY,Magnolia Oil & Gas Corp,Energy,Oil & Gas E&P,NYSE,4760000000.0,25.01,1577338.0,US
+EQPT,Equipmentshare.Com Inc,Industrials,Rental & Leasing Services,NASDAQ,4750000000.0,18.79,1687065.0,US
+KBR,KBR Inc,Industrials,Engineering & Construction,NYSE,4750000000.0,37.43,2454087.0,US
+DLB,Dolby Laboratories Inc,Industrials,Specialty Business Services,NYSE,4730000000.0,50.04,1305272.0,US
+UCTT,Ultra Clean Hldgs Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,4730000000.0,105.53,1424438.0,US
+CNX,CNX Resources Corp,Energy,Oil & Gas E&P,NYSE,4720000000.0,33.38,1503805.0,US
+CECO,Ceco Environmental Corp,Industrials,Pollution & Treatment Controls,NASDAQ,4710000000.0,80.68,963888.0,US
+TNL,Travel+Leisure Co,Consumer Cyclical,Travel Services,NYSE,4710000000.0,75.51,642738.0,US
+FCN,FTI Consulting Inc,Industrials,Consulting Services,NYSE,4690000000.0,155.69,335657.0,US
+WING,Wingstop Inc,Consumer Cyclical,Restaurants,NASDAQ,4650000000.0,170.58,938000.0,US
+FULT,Fulton Financial Corp,Financial,Banks - Regional,NASDAQ,4650000000.0,24.33,1768167.0,US
+VCYT,Veracyte Inc,Healthcare,Diagnostics & Research,NASDAQ,4630000000.0,57.99,894569.0,US
+CENX,Century Aluminum Co,Basic Materials,Aluminum,NASDAQ,4620000000.0,46.68,2170347.0,US
+NP,Neptune Insurance Holdings Inc,Financial,Insurance Brokers,NYSE,4620000000.0,33.39,1093776.0,US
+FLY,Firefly Aerospace Inc,Industrials,Aerospace & Defense,NASDAQ,4600000000.0,28.0,3633573.0,US
+LIF,Life360 Inc,Technology,Software - Application,NASDAQ,4600000000.0,56.73,700797.0,US
+ALM,Almonty Industries Inc,Basic Materials,Other Industrial Metals & Mining,NASDAQ,4600000000.0,16.21,7865874.0,US
+WAY,Waystar Holding Corp,Healthcare,Health Information Services,NASDAQ,4590000000.0,23.91,2870202.0,US
+SKY,Champion Homes Inc,Consumer Cyclical,Residential Construction,NYSE,4590000000.0,83.68,524705.0,US
+HLNE,Hamilton Lane Inc,Financial,Asset Management,NASDAQ,4580000000.0,82.46,940451.0,US
+LBRDK,Liberty Broadband Corp,Communication Services,Telecom Services,NASDAQ,4560000000.0,31.75,1463269.0,US
+MUR,Murphy Oil Corp,Energy,Oil & Gas E&P,NYSE,4550000000.0,31.72,1513024.0,US
+TENB,Tenable Holdings Inc,Technology,Software - Infrastructure,NASDAQ,4550000000.0,41.29,5542945.0,US
+EPAM,EPAM Systems Inc,Technology,Information Technology Services,NYSE,4540000000.0,86.85,1812920.0,US
+HRI,Herc Holdings Inc,Industrials,Rental & Leasing Services,NYSE,4530000000.0,135.68,329803.0,US
+DIOD,Diodes Inc,Technology,Semiconductors,NASDAQ,4490000000.0,97.64,545044.0,US
+VKTX,Viking Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,4490000000.0,38.71,2122615.0,US
+NVST,Envista Holdings Corp,Healthcare,Medical Instruments & Supplies,NYSE,4480000000.0,27.51,2146191.0,US
+CRC,California Resources Corp,Energy,Oil & Gas E&P,NYSE,4470000000.0,50.32,571218.0,US
+QS,QuantumScape Corp,Consumer Cyclical,Auto Parts,NASDAQ,4450000000.0,7.24,15330936.0,US
+IPGP,IPG Photonics Corp,Technology,Semiconductor Equipment & Materials,NASDAQ,4440000000.0,104.7,321309.0,US
+CRNX,Crinetics Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,4430000000.0,42.03,5423141.0,US
+USAR,USA Rare Earth Inc,Basic Materials,Other Industrial Metals & Mining,NASDAQ,4420000000.0,19.35,7387861.0,US
+BBWI,Bath & Body Works Inc,Consumer Cyclical,Specialty Retail,NYSE,4420000000.0,21.92,4514114.0,US
+BDC,Belden Inc,Technology,Communication Equipment,NYSE,4410000000.0,113.24,493983.0,US
+ACAD,Acadia Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,4410000000.0,25.77,1155022.0,US
+FHI,Federated Hermes Inc,Financial,Asset Management,NYSE,4400000000.0,57.91,618037.0,US
+RXO,RXO Inc,Industrials,Trucking,NYSE,4390000000.0,26.59,1489912.0,US
+BETA,BETA Technologies Inc,Industrials,Aerospace & Defense,NYSE,4380000000.0,19.0,1247016.0,US
+BMI,Badger Meter Inc,Technology,Scientific & Technical Instruments,NYSE,4370000000.0,149.79,299488.0,US
+ELF,e.l.f. Beauty Inc,Consumer Defensive,Household & Personal Products,NYSE,4370000000.0,73.49,2852003.0,US
+OPLN,Openlane Inc,Consumer Cyclical,Auto & Truck Dealerships,NYSE,4360000000.0,41.14,797210.0,US
+PFSI,PennyMac Financial Services Inc,Financial,Mortgage Finance,NYSE,4350000000.0,83.75,537771.0,US
+KARD,Kardigan Inc,Healthcare,Biotechnology,NASDAQ,4340000000.0,23.78,304736.0,US
+EWTX,Edgewise Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,4310000000.0,40.1,511246.0,US
+ACLS,Axcelis Technologies Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,4300000000.0,139.97,672084.0,US
+MMED,MiniMed Group Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,4290000000.0,15.29,1031025.0,US
+HCC,Warrior Met Coal Inc,Basic Materials,Coking Coal,NYSE,4290000000.0,81.23,635183.0,US
+UCB,United Community Banks Inc,Financial,Banks - Regional,NYSE,4269999999.9999995,35.65,652649.0,US
+MMSI,Merit Medical Systems Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,4260000000.0,71.45,668793.0,US
+LFST,LifeStance Health Group Inc,Healthcare,Medical Care Facilities,NASDAQ,4260000000.0,10.99,4407105.0,US
+LAZ,Lazard Inc,Financial,Capital Markets,NYSE,4260000000.0,43.28,1706904.0,US
+ATMU,Atmus Filtration Technologies Inc,Consumer Cyclical,Auto Parts,NYSE,4250000000.0,52.0,549760.0,US
+MIR,Mirion Technologies Inc,Industrials,Specialty Industrial Machinery,NYSE,4240000000.0,16.91,3925895.0,US
+INSW,International Seaways Inc,Energy,Oil & Gas Midstream,NYSE,4219999999.9999995,85.26,458256.0,US
+TPC,Tutor Perini Corp,Industrials,Engineering & Construction,NYSE,4200000000.0,79.91,404353.0,US
+BFH,Bread Financial Holdings Inc,Financial,Credit Services,NYSE,4179999999.9999995,103.52,563447.0,US
+OLLI,Ollies Bargain Outlet Holdings Inc,Consumer Defensive,Discount Stores,NASDAQ,4179999999.9999995,69.17,3590099.0,US
+DOCS,Doximity Inc,Healthcare,Health Information Services,NYSE,4179999999.9999995,22.86,3673167.0,US
+CRK,Comstock Resources Inc,Energy,Oil & Gas E&P,NYSE,4160000000.0,14.16,1915890.0,US
+PLNT,Planet Fitness Inc,Consumer Cyclical,Leisure,NYSE,4160000000.0,52.42,1237386.0,US
+AXTI,AXT Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,4160000000.0,63.52,12035090.0,US
+EXLS,ExlService Holdings Inc,Technology,Information Technology Services,NASDAQ,4139999999.9999995,27.13,2792103.0,US
+IRTC,iRhythm Holdings Inc,Healthcare,Medical Devices,NASDAQ,4139999999.9999995,126.03,740323.0,US
+MKTX,MarketAxess Holdings Inc,Financial,Capital Markets,NASDAQ,4139999999.9999995,116.44,753419.0,US
+RLAY,Relay Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,4120000000.0,18.9,3146953.0,US
+DNP,DNP Select Income Fund Inc,Financial,Closed-End Fund - Equity,NYSE,4120000000.0,10.88,818251.0,US
+EXTR,Extreme Networks Inc,Technology,Communication Equipment,NASDAQ,4099999999.9999995,31.33,1341983.0,US
+LUNR,Intuitive Machines Inc,Industrials,Aerospace & Defense,NASDAQ,4099999999.9999995,18.89,11384344.0,US
+FBP,First Bancorp PR,Financial,Banks - Regional,NYSE,4099999999.9999995,26.5,849239.0,US
+VNT,Vontier Corp,Technology,Scientific & Technical Instruments,NYSE,4090000000.0,29.07,1689305.0,US
+ONDS,Ondas Inc,Technology,Communication Equipment,NASDAQ,4090000000.0,7.82,73383528.0,US
+DNLI,Denali Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,4090000000.0,25.74,1333591.0,US
+FOUR,Shift4 Payments Inc,Technology,Software - Infrastructure,NYSE,4080000000.0,51.38,1170906.0,US
+ACHR,Archer Aviation Inc,Industrials,Aerospace & Defense,NYSE,4080000000.0,5.37,36944408.0,US
+CON,Concentra Group Holdings Parent Inc,Healthcare,Medical Care Facilities,NYSE,4070000000.0000005,31.84,1036428.0,US
+HGV,Hilton Grand Vacations Inc,Consumer Cyclical,Resorts & Casinos,NYSE,4070000000.0000005,51.34,1505597.0,US
+POWI,Power Integrations Inc,Technology,Semiconductors,NASDAQ,4070000000.0000005,73.06,618005.0,US
+CNR,Core Natural Resources Inc,Energy,Thermal Coal,NYSE,4070000000.0000005,80.83,520120.0,US
+MIAX,Miami International Holdings Inc,Financial,Capital Markets,NYSE,4050000000.0,41.86,1821233.0,US
+WHD,Cactus Inc,Energy,Oil & Gas Equipment & Services,NYSE,4050000000.0,50.49,558891.0,US
+CALM,Cal-Maine Foods Inc,Consumer Defensive,Farm Products,NASDAQ,4040000000.0,85.19,751413.0,US
+CVBF,CVB Financial Corp,Financial,Banks - Regional,NASDAQ,4019999999.9999995,22.76,1427147.0,US
+BILL,BILL Holdings Inc,Technology,Software - Application,NYSE,4010000000.0,40.23,1865667.0,US
+POST,Post Holdings Inc,Consumer Defensive,Packaged Foods,NYSE,4010000000.0,88.5,855290.0,US
+ANF,Abercrombie & Fitch Co,Consumer Cyclical,Apparel Retail,NYSE,3990000000.0,89.77,902607.0,US
+BFAM,Bright Horizons Family Solutions Inc,Consumer Cyclical,Personal Services,NYSE,3980000000.0,75.71,966414.0,US
+RNST,Renasant Corp,Financial,Banks - Regional,NYSE,3970000000.0,42.99,708007.0,US
+MWA,Mueller Water Products Inc,Industrials,Specialty Industrial Machinery,NYSE,3970000000.0,25.35,1355957.0,US
+GEO,Geo Group Inc,Industrials,Security & Protection Services,NYSE,3970000000.0,29.72,3509246.0,US
+WBI,WaterBridge Infrastructure LLC,Energy,Oil & Gas Equipment & Services,NYSE,3970000000.0,32.16,1223440.0,US
+AADX,Applied Aerospace & Defense Inc,Industrials,Aerospace & Defense,NYSE,3940000000.0,23.08,812995.0,US
+THO,Thor Industries Inc,Consumer Cyclical,Recreational Vehicles,NYSE,3940000000.0,75.73,483458.0,US
+BOX,Box Inc,Technology,Software - Infrastructure,NYSE,3930000000.0,28.35,1991374.0,US
+SMG,Scotts Miracle-Gro Company,Basic Materials,Agricultural Inputs,NYSE,3900000000.0,67.08,738989.0,US
+GPCR,Structure Therapeutics Inc ADR,Healthcare,Biotechnology,NASDAQ,3890000000.0,54.75,509496.0,US
+OII,Oceaneering International Inc,Energy,Oil & Gas Equipment & Services,NYSE,3880000000.0,38.88,928518.0,US
+LFTO,Liftoff Mobile Inc,Communication Services,Advertising Agencies,NASDAQ,3860000000.0,23.19,686059.0,US
+WSBC,Wesbanco Inc,Financial,Banks - Regional,NASDAQ,3860000000.0,40.15,874355.0,US
+CPRX,Catalyst Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,3860000000.0,31.5,923113.0,US
+BWIN,Baldwin Insurance Group Inc,Financial,Insurance Brokers,NASDAQ,3860000000.0,27.09,1608970.0,US
+ITRI,Itron Inc,Technology,Scientific & Technical Instruments,NASDAQ,3850000000.0,86.74,636551.0,US
+LRN,Stride Inc,Consumer Defensive,Education & Training Services,NYSE,3840000000.0,90.28,656661.0,US
+BULL,Webull Corp,Technology,Software - Application,NASDAQ,3830000000.0,7.21,6946111.0,US
+FIBK,First Interstate BancSystem Inc,Financial,Banks - Regional,NASDAQ,3830000000.0,39.38,797909.0,US
+CAKE,Cheesecake Factory Inc,Consumer Cyclical,Restaurants,NASDAQ,3820000000.0,76.89,1299780.0,US
+COCO,Vita Coco Company Inc,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,3810000000.0,66.78,1081856.0,US
+PSUS,Pershing Square USA Ltd,Financial,Closed-End Fund - Equity,NYSE,3810000000.0,38.06,271856.0,US
+CDNL,Cardinal Infrastructure Group Inc,Industrials,Engineering & Construction,NASDAQ,3800000000.0,80.09,974445.0,US
+LBRT,Liberty Energy Inc,Energy,Oil & Gas Equipment & Services,NYSE,3800000000.0,23.29,2939297.0,US
+MAT,Mattel Inc,Consumer Cyclical,Leisure,NASDAQ,3790000000.0,13.05,5128152.0,US
+DYN,Dyne Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,3780000000.0,22.84,2919255.0,US
+RCUS,Arcus Biosciences Inc,Healthcare,Biotechnology,NYSE,3770000000.0,29.98,762037.0,US
+TDS,Telephone And Data Systems Inc,Communication Services,Telecom Services,NYSE,3760000000.0,35.35,848321.0,US
+OLED,Universal Display Corp,Technology,Electronic Components,NASDAQ,3760000000.0,80.52,991940.0,US
+FG,F&G Annuities & Life Inc,Financial,Insurance - Life,NYSE,3760000000.0,28.38,395282.0,US
+KBH,KB Home,Consumer Cyclical,Residential Construction,NYSE,3750000000.0,59.78,1181100.0,US
+IDYA,Ideaya Biosciences Inc,Healthcare,Biotechnology,NASDAQ,3740000000.0,39.37,1788918.0,US
+BHF,Brighthouse Financial Inc,Financial,Insurance - Life,NASDAQ,3730000000.0,64.88,564703.0,US
+BKD,Brookdale Senior Living Inc,Healthcare,Medical Care Facilities,NYSE,3720000000.0,15.57,4578450.0,US
+FHB,First Hawaiian INC,Financial,Banks - Regional,NASDAQ,3690000000.0,30.34,1789329.0,US
+LASR,nLIGHT Inc,Technology,Semiconductors,NASDAQ,3680000000.0,65.3,772709.0,US
+YETI,YETI Holdings Inc,Consumer Cyclical,Leisure,NYSE,3670000000.0,48.42,1151205.0,US
+PII,Polaris Inc,Consumer Cyclical,Recreational Vehicles,NYSE,3660000000.0,64.33,978559.0,US
+GNW,Genworth Financial Inc,Financial,Insurance - Life,NYSE,3650000000.0,9.54,2460463.0,US
+HAYW,Hayward Holdings Inc,Industrials,Electrical Equipment & Parts,NYSE,3650000000.0,16.82,3111577.0,US
+FFBC,First Financial Bancorp,Financial,Banks - Regional,NASDAQ,3630000000.0,34.63,847395.0,US
+BEAM,Beam Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,3630000000.0,35.32,2404218.0,US
+KFY,Korn Ferry,Industrials,Staffing & Employment Services,NYSE,3620000000.0,71.1,488709.0,US
+NVTS,Navitas Semiconductor Corp,Technology,Semiconductors,NASDAQ,3610000000.0,15.23,14123229.0,US
+WRBY,Warby Parker Inc,Healthcare,Medical Instruments & Supplies,NYSE,3590000000.0,29.22,2426083.0,US
+BKU,BankUnited Inc,Financial,Banks - Regional,NYSE,3590000000.0,49.46,798045.0,US
+ELVN,Enliven Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,3570000000.0,50.01,746182.0,US
+AVNT,Avient Corp,Basic Materials,Specialty Chemicals,NYSE,3570000000.0,38.89,1518968.0,US
+OGN,Organon & Co,Healthcare,Drug Manufacturers - General,NYSE,3560000000.0,13.56,4285680.0,US
+PVH,PVH Corp,Consumer Cyclical,Apparel Manufacturing,NYSE,3540000000.0,76.83,831536.0,US
+PAY,Paymentus Holdings Inc,Technology,Software - Infrastructure,NYSE,3540000000.0,28.15,879924.0,US
+NEA,Nuveen AMT-Free Quality Municipal Income Fund,Financial,Closed-End Fund - Debt,NYSE,3540000000.0,11.72,530214.0,US
+SMR,NuScale Power Corp,Industrials,Specialty Industrial Machinery,NYSE,3510000000.0,9.61,22711274.0,US
+PPLI,People Inc,Communication Services,Internet Content & Information,NASDAQ,3510000000.0,47.24,1159625.0,US
+SUNC,SunocoCorp LLC,Energy,Oil & Gas Midstream,NYSE,3500000000.0,67.86,784357.0,US
+CNK,Cinemark Holdings Inc,Communication Services,Entertainment,NYSE,3500000000.0,29.95,4355954.0,US
+AMBA,Ambarella Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,3500000000.0,79.73,1889625.0,US
+ALMS,Alumis Inc,Healthcare,Biotechnology,NASDAQ,3480000000.0,27.27,1405176.0,US
+CLSK,Cleanspark Inc,Financial,Capital Markets,NASDAQ,3470000000.0,13.51,16755602.0,US
+FA,First Advantage Corp,Industrials,Specialty Business Services,NASDAQ,3460000000.0,20.15,1950815.0,US
+PBLS,Parabilis Medicines Inc,Healthcare,Biotechnology,NASDAQ,3450000000.0,29.2,281863.0,US
+PENG,Penguin Solutions Inc,Technology,Information Technology Services,NASDAQ,3440000000.0,67.71,3014791.0,US
+ADPT,Adaptive Biotechnologies Corp,Healthcare,Diagnostics & Research,NASDAQ,3440000000.0,21.5,2525007.0,US
+TDC,Teradata Corp,Technology,Software - Infrastructure,NYSE,3430000000.0,36.44,3517461.0,US
+LEU,Centrus Energy Corp,Energy,Uranium,NYSE,3430000000.0,174.23,904873.0,US
+PRVA,Privia Health Group Inc,Healthcare,Health Information Services,NASDAQ,3430000000.0,27.19,981023.0,US
+HAE,Haemonetics Corp,Healthcare,Medical Devices,NYSE,3410000000.0,75.02,666205.0,US
+AAP,Advance Auto Parts Inc,Consumer Cyclical,Auto Parts,NYSE,3400000000.0,56.33,2414917.0,US
+RHI,Robert Half Inc,Industrials,Staffing & Employment Services,NYSE,3400000000.0,33.28,1535499.0,US
+TDW,Tidewater Inc,Energy,Oil & Gas Equipment & Services,NYSE,3390000000.0,68.19,665277.0,US
+NSIT,Insight Enterprises Inc,Technology,Electronics & Computer Distribution,NASDAQ,3370000000.0,111.71,413740.0,US
+VAC,Marriott Vacations Worldwide Corp,Consumer Cyclical,Resorts & Casinos,NYSE,3360000000.0,97.87,441824.0,US
+OPCH,Option Care Health Inc,Healthcare,Medical Care Facilities,NASDAQ,3350000000.0,21.36,2281738.0,US
+GBDC,Golub Capital BDC Inc,Financial,Asset Management,NASDAQ,3350000000.0,12.87,1471026.0,US
+TOWN,Townebank Portsmouth VA,Financial,Banks - Regional,NASDAQ,3350000000.0,36.3,695090.0,US
+ICHR,Ichor Holdings Ltd,Technology,Semiconductor Equipment & Materials,NASDAQ,3340000000.0,95.67,1038617.0,US
+CCC,CCC Intelligent Solutions Holdings Inc,Technology,Software - Application,NASDAQ,3340000000.0,5.69,7570553.0,US
+QTWO,Q2 Holdings Inc,Technology,Software - Application,NYSE,3340000000.0,53.41,493645.0,US
+VECO,Veeco Instruments Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,3320000000.0,54.42,1253669.0,US
+RARE,Ultragenyx Pharmaceutical Inc,Healthcare,Biotechnology,NASDAQ,3320000000.0,33.7,1551673.0,US
+NATL,NCR Atleos Corp,Technology,Software - Application,NYSE,3320000000.0,44.96,268789.0,US
+SFNC,Simmons First National Corp,Financial,Banks - Regional,NASDAQ,3300000000.0,22.77,1126859.0,US
+UPST,Upstart Holdings Inc,Financial,Credit Services,NASDAQ,3290000000.0,34.33,5653662.0,US
+RNG,RingCentral Inc,Technology,Software - Application,NYSE,3290000000.0,39.24,1331361.0,US
+CALY,Callaway Golf Co,Consumer Cyclical,Leisure,NYSE,3290000000.0,18.28,2286036.0,US
+ARQT,Arcutis Biotherapeutics Inc,Healthcare,Biotechnology,NASDAQ,3260000000.0,26.07,1290402.0,US
+PTEN,Patterson-UTI Energy Inc,Energy,Oil & Gas Drilling,NASDAQ,3250000000.0,8.56,9392189.0,US
+DK,Delek US Holdings Inc,Energy,Oil & Gas Refining & Marketing,NYSE,3250000000.0,52.97,1170790.0,US
+COLM,Columbia Sportswear Co,Consumer Cyclical,Apparel Manufacturing,NASDAQ,3240000000.0,63.3,442417.0,US
+ADEA,Adeia Inc,Technology,Software - Application,NASDAQ,3230000000.0,29.33,1242995.0,US
+SBCF,Seacoast Banking Corp Of Florida,Financial,Banks - Regional,NASDAQ,3230000000.0,33.18,687597.0,US
+CARG,CarGurus Inc,Consumer Cyclical,Auto & Truck Dealerships,NASDAQ,3220000000.0,35.66,1188689.0,US
+CLMT,Calumet Inc,Basic Materials,Specialty Chemicals,NASDAQ,3210000000.0,36.87,537138.0,US
+RH,RH,Consumer Cyclical,Specialty Retail,NYSE,3190000000.0,169.0,750263.0,US
+OUST,Ouster Inc,Technology,Electronic Components,NASDAQ,3170000000.0,49.83,6851170.0,US
+BANC,Banc of California Inc,Financial,Banks - Regional,NYSE,3170000000.0,20.56,2059101.0,US
+ITGR,Integer Holdings Corp,Healthcare,Medical Devices,NYSE,3170000000.0,93.4,512419.0,US
+KN,Knowles Corp,Technology,Electronic Components,NYSE,3150000000.0,36.77,938160.0,US
+GPK,Graphic Packaging Holding Co,Consumer Cyclical,Packaging & Containers,NYSE,3140000000.0,10.61,4245446.0,US
+FUL,H.B. Fuller Company,Basic Materials,Specialty Chemicals,NYSE,3140000000.0,58.39,998805.0,US
+NMIH,NMI Holdings Inc,Financial,Insurance - Specialty,NASDAQ,3140000000.0,41.38,468746.0,US
+ALGT,Allegiant Travel,Industrials,Airlines,NASDAQ,3110000000.0,115.62,508375.0,US
+YSS,York Space Systems Inc,Industrials,Aerospace & Defense,NYSE,3100000000.0,23.57,848263.0,US
+RUN,Sunrun Inc,Technology,Solar,NASDAQ,3090000000.0,12.97,8564499.0,US
+PFS,Provident Financial Services Inc,Financial,Banks - Regional,NYSE,3080000000.0,23.61,603893.0,US
+ATRO,Astronics Corp,Industrials,Aerospace & Defense,NASDAQ,3080000000.0,71.79,858270.0,US
+ASH,Ashland Inc,Basic Materials,Specialty Chemicals,NYSE,3050000000.0,66.7,596452.0,US
+PARR,Par Pacific Holdings Inc,Energy,Oil & Gas Refining & Marketing,NYSE,3050000000.0,60.74,933888.0,US
+HP,Helmerich & Payne Inc,Energy,Oil & Gas Drilling,NYSE,3050000000.0,30.53,1308261.0,US
+KLRA,Kailera Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,3020000000.0,23.3,481923.0,US
+CRGY,Crescent Energy Co,Energy,Oil & Gas E&P,NYSE,3020000000.0,9.14,5150562.0,US
+SOUN,SoundHound AI Inc,Technology,Software - Application,NASDAQ,3010000000.0,6.96,28305072.0,US
+NTCT,Netscout Systems Inc,Technology,Software - Infrastructure,NASDAQ,3010000000.0,42.11,766511.0,US
+CXW,CoreCivic Inc,Industrials,Security & Protection Services,NYSE,3010000000.0,30.42,2758908.0,US
+HTGC,Hercules Capital Inc,Financial,Asset Management,NYSE,3000000000.0,16.05,1715456.0,US
+CXT,Crane NXT Co,Industrials,Specialty Industrial Machinery,NYSE,2990000000.0,51.98,1155837.0,US
+MGNI,Magnite Inc,Communication Services,Advertising Agencies,NASDAQ,2980000000.0,20.84,2255262.0,US
+HNI,HNI Corp,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,2980000000.0,41.36,414123.0,US
+CLDX,Celldex Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2980000000.0,37.95,470040.0,US
+EXPO,Exponent Inc,Industrials,Engineering & Construction,NASDAQ,2970000000.0,61.18,381182.0,US
+EEFT,Euronet Worldwide Inc,Technology,Software - Infrastructure,NASDAQ,2970000000.0,77.96,414763.0,US
+GRAL,GRAIL Inc,Healthcare,Diagnostics & Research,NASDAQ,2960000000.0,68.95,240696.0,US
+BKV,BKV Corp,Energy,Oil & Gas E&P,NYSE,2960000000.0,27.05,641662.0,US
+DBRG,DigitalBridge Group Inc,Financial,Asset Management,NYSE,2960000000.0,15.78,2493141.0,US
+JPC,Nuveen Preferred & Income Opportunities Fund,Financial,Closed-End Fund - Debt,NYSE,2950000000.0,7.85,854807.0,US
+MMS,Maximus Inc,Industrials,Specialty Business Services,NYSE,2940000000.0,56.04,594429.0,US
+IRON,Disc Medicine Inc,Healthcare,Biotechnology,NASDAQ,2940000000.0,77.01,988777.0,US
+APAM,Artisan Partners Asset Management Inc,Financial,Asset Management,NYSE,2930000000.0,36.18,768810.0,US
+FRSH,Freshworks Inc,Technology,Software - Application,NASDAQ,2920000000.0,10.17,14470197.0,US
+ASO,Academy Sports and Outdoors Inc,Consumer Cyclical,Specialty Retail,NASDAQ,2910000000.0,46.88,1440827.0,US
+CVI,CVR Energy Inc,Energy,Oil & Gas Refining & Marketing,NYSE,2900000000.0,28.88,686852.0,US
+NIQ,NIQ Global Intelligence plc,Technology,Software - Application,NYSE,2900000000.0,9.82,1240895.0,US
+SHOO,Steven Madden Ltd,Consumer Cyclical,Footwear & Accessories,NASDAQ,2900000000.0,39.71,1099760.0,US
+WK,Workiva Inc,Technology,Software - Application,NYSE,2890000000.0,51.54,635889.0,US
+FSK,FS KKR Capital Corp,Financial,Asset Management,NYSE,2890000000.0,10.33,3969578.0,US
+VC,Visteon Corp,Consumer Cyclical,Auto Parts,NASDAQ,2880000000.0,107.85,541154.0,US
+VERA,Vera Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2880000000.0,40.13,2879778.0,US
+TARS,Tarsus Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,2880000000.0,67.05,1456968.0,US
+UA,Under Armour Inc,Consumer Cyclical,Apparel Manufacturing,NYSE,2870000000.0,6.64,4341610.0,US
+UAA,Under Armour Inc,Consumer Cyclical,Apparel Manufacturing,NYSE,2870000000.0,6.81,8684467.0,US
+ACHC,Acadia Healthcare Company Inc,Healthcare,Medical Care Facilities,NASDAQ,2860000000.0,31.09,2540505.0,US
+FSLY,Fastly Inc,Technology,Software - Application,NASDAQ,2860000000.0,18.25,2634979.0,US
+RUM,RUM Group Inc,Communication Services,Internet Content & Information,NASDAQ,2840000000.0,6.51,3356221.0,US
+PATK,Patrick Industries Inc,Consumer Cyclical,Recreational Vehicles,NASDAQ,2830000000.0,85.93,845425.0,US
+GRND,Grindr Inc,Technology,Software - Application,NYSE,2830000000.0,15.92,1599713.0,US
+PENN,PENN Entertainment Inc,Consumer Cyclical,Resorts & Casinos,NASDAQ,2830000000.0,21.15,3495273.0,US
+TRN,Trinity Industries Inc,Industrials,Railroads,NYSE,2830000000.0,35.56,844702.0,US
+UNFI,United Natural Foods Inc,Consumer Defensive,Food Distribution,NYSE,2820000000.0,46.66,581995.0,US
+WAFD,WaFd Inc,Financial,Banks - Regional,NASDAQ,2820000000.0,38.16,543775.0,US
+NAD,Nuveen Quality Municipal Income Fund,Financial,Closed-End Fund - Debt,NYSE,2820000000.0,12.06,617513.0,US
+WT,WisdomTree Inc,Financial,Asset Management,NYSE,2820000000.0,18.45,2546661.0,US
+DAN,Dana Inc,Consumer Cyclical,Auto Parts,NYSE,2810000000.0,26.13,2796504.0,US
+SHAZ,SharonAI Holdings Inc,Technology,Information Technology Services,NASDAQ,2810000000.0,79.96,3056436.0,US
+HUBG,Hub Group Inc,Industrials,Integrated Freight & Logistics,NASDAQ,2800000000.0,45.86,694578.0,US
+NESR,National Energy Services Reunited Corp,Energy,Oil & Gas Equipment & Services,NASDAQ,2790000000.0,27.63,2188984.0,US
+VISN,Vistance Networks Inc,Technology,Communication Equipment,NASDAQ,2790000000.0,12.38,5623644.0,US
+NVG,Nuveen AMT-Free Municipal Credit Income Fund,Financial,Closed-End Fund - Debt,NYSE,2770000000.0,12.84,339846.0,US
+COHU,Cohu Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,2770000000.0,58.7,1197094.0,US
+AEO,American Eagle Outfitters Inc,Consumer Cyclical,Apparel Retail,NYSE,2760000000.0,16.5,4156999.0,US
+BTU,Peabody Energy Corp,Energy,Thermal Coal,NYSE,2760000000.0,22.68,2701669.0,US
+MBX,MBX Biosciences Inc,Healthcare,Biotechnology,NASDAQ,2750000000.0,57.7,603279.0,US
+UTI,Universal Technical Institute Inc,Consumer Defensive,Education & Training Services,NYSE,2750000000.0,49.93,1133301.0,US
+SUPN,Supernus Pharmaceuticals Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,2740000000.0,47.24,882212.0,US
+CC,Chemours Company,Basic Materials,Specialty Chemicals,NYSE,2740000000.0,18.19,2983425.0,US
+EROK,EagleRock Land LLC,Energy,Oil & Gas Equipment & Services,NYSE,2730000000.0,21.03,250774.0,US
+BRZE,Braze Inc,Technology,Software - Application,NASDAQ,2720000000.0,24.15,1916562.0,US
+RDW,Redwire Corp,Industrials,Aerospace & Defense,NYSE,2710000000.0,11.36,17400422.0,US
+IMNM,Immunome Inc,Healthcare,Biotechnology,NASDAQ,2710000000.0,23.9,1783741.0,US
+KD,Kyndryl Holdings Inc,Technology,Information Technology Services,NYSE,2710000000.0,12.28,5009904.0,US
+ESTA,Establishment Labs Holdings Inc,Healthcare,Medical Devices,NASDAQ,2690000000.0,91.56,806851.0,US
+INFQ,Infleqtion Inc,Technology,Software - Infrastructure,NYSE,2690000000.0,12.33,8348210.0,US
+CLOV,Clover Health Investments Corp,Healthcare,Healthcare Plans,NASDAQ,2670000000.0,5.06,7259591.0,US
+HOG,Harley-Davidson Inc,Consumer Cyclical,Recreational Vehicles,NYSE,2670000000.0,25.32,2194767.0,US
+FRPT,Freshpet Inc,Consumer Defensive,Packaged Foods,NASDAQ,2660000000.0,54.09,1469779.0,US
+PPTA,Perpetua Resources Corp,Basic Materials,Other Precious Metals & Mining,NASDAQ,2640000000.0,21.14,893218.0,US
+ATEN,A10 Networks Inc,Technology,Software - Infrastructure,NYSE,2620000000.0,36.44,1105417.0,US
+KMT,Kennametal Inc,Industrials,Tools & Accessories,NYSE,2610000000.0,34.22,695527.0,US
+ABM,ABM Industries Inc,Industrials,Specialty Business Services,NYSE,2600000000.0,44.4,379783.0,US
+LCID,Lucid Group Inc,Consumer Cyclical,Auto Manufacturers,NASDAQ,2600000000.0,6.66,14264333.0,US
+SLS,SELLAS Life Sciences Group Inc,Healthcare,Biotechnology,NASDAQ,2590000000.0,13.94,9746518.0,US
+BCRX,Biocryst Pharmaceuticals Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,2580000000.0,10.17,4380034.0,US
+WERN,Werner Enterprises Inc,Industrials,Trucking,NASDAQ,2580000000.0,42.99,594882.0,US
+PTY,PIMCO Corporate & Income Opportunity Fund,Financial,Closed-End Fund - Debt,NYSE,2570000000.0,12.12,1161373.0,US
+MLYS,Mineralys Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2570000000.0,29.12,1717276.0,US
+AVPT,AvePoint Inc,Technology,Software - Infrastructure,NASDAQ,2550000000.0,12.05,2049314.0,US
+TRVI,Trevi Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2550000000.0,17.95,2368093.0,US
+WTTR,Select Water Solutions Inc,Energy,Oil & Gas Equipment & Services,NYSE,2540000000.0,18.1,1321400.0,US
+PTON,Peloton Interactive Inc,Consumer Cyclical,Leisure,NASDAQ,2540000000.0,5.87,11401454.0,US
+BBT,Beacon Financial Corp,Financial,Banks - Regional,NYSE,2540000000.0,30.24,611972.0,US
+NZF,Nuveen Municipal Credit Income Fund,Financial,Closed-End Fund - Debt,NYSE,2500000000.0,12.71,631843.0,US
+DRVN,Driven Brands Holdings Inc,Consumer Cyclical,Auto & Truck Dealerships,NASDAQ,2490000000.0,15.08,1393157.0,US
+BUSE,First Busey Corp,Financial,Banks - Regional,NASDAQ,2490000000.0,29.49,631598.0,US
+NTLA,Intellia Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2490000000.0,17.84,3845141.0,US
+NRIX,Nurix Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2490000000.0,24.04,744851.0,US
+WU,Western Union Company,Financial,Credit Services,NYSE,2490000000.0,7.98,6047475.0,US
+XRAY,DENTSPLY Sirona Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,2470000000.0,12.32,5876754.0,US
+NKTR,Nektar Therapeutics,Healthcare,Biotechnology,NASDAQ,2470000000.0,73.15,1086000.0,US
+WHR,Whirlpool Corp,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,2470000000.0,38.04,2947402.0,US
+BRUN,Boost Run Inc,Technology,Software - Infrastructure,NASDAQ,2470000000.0,32.31,1887399.0,US
+ALRM,Alarm.com Holdings Inc,Technology,Software - Application,NASDAQ,2470000000.0,49.87,369893.0,US
+TMDX,Transmedics Group Inc,Healthcare,Medical Devices,NASDAQ,2460000000.0,71.23,946222.0,US
+CALX,Calix Inc,Technology,Software - Infrastructure,NYSE,2450000000.0,38.47,1099470.0,US
+EROC,ERock Inc,Industrials,Specialty Industrial Machinery,NYSE,2440000000.0,14.26,1779802.0,US
+AXGN,Axogen Inc,Healthcare,Medical Devices,NASDAQ,2440000000.0,45.97,1631968.0,US
+TE,T1 Energy Inc,Industrials,Electrical Equipment & Parts,NYSE,2420000000.0,8.65,22083250.0,US
+PGNY,Progyny Inc,Healthcare,Healthcare Plans,NASDAQ,2420000000.0,30.93,1636924.0,US
+BHVN,Biohaven Ltd,Healthcare,Biotechnology,NYSE,2420000000.0,16.05,1945774.0,US
+PAYO,Payoneer Global Inc,Technology,Software - Infrastructure,NASDAQ,2410000000.0,7.13,2290640.0,US
+VVX,V2X Inc,Industrials,Aerospace & Defense,NYSE,2410000000.0,76.91,452573.0,US
+SLDE,Slide Insurance Holdings Inc,Financial,Insurance - Property & Casualty,NASDAQ,2400000000.0,20.97,1823984.0,US
+DJT,Trump Media & Technology Group Corp,Communication Services,Internet Content & Information,NASDAQ,2400000000.0,8.66,4294458.0,US
+INOD,Innodata Inc,Technology,Information Technology Services,NASDAQ,2390000000.0,73.12,1426952.0,US
+LCLN,Lincoln International Inc,Financial,Capital Markets,NYSE,2380000000.0,23.47,354589.0,US
+VCEL,Vericel Corp,Healthcare,Biotechnology,NASDAQ,2380000000.0,46.56,524431.0,US
+NWL,Newell Brands Inc,Consumer Defensive,Household & Personal Products,NASDAQ,2370000000.0,5.57,12043836.0,US
+NN,NextNav Inc,Technology,Software - Infrastructure,NASDAQ,2350000000.0,17.2,1585230.0,US
+AVEX,AEVEX Corp,Industrials,Aerospace & Defense,NYSE,2350000000.0,19.6,1596321.0,US
+HTFL,Heartflow Inc,Healthcare,Health Information Services,NASDAQ,2340000000.0,27.11,1579459.0,US
+PDFS,PDF Solutions Inc,Technology,Software - Application,NASDAQ,2340000000.0,56.75,835545.0,US
+DNOW,Dnow Inc,Industrials,Industrial Distribution,NYSE,2340000000.0,12.81,3304233.0,US
+ASTH,Astrana Health Inc,Healthcare,Medical Care Facilities,NASDAQ,2330000000.0,46.91,636581.0,US
+KOD,Kodiak Sciences Inc,Healthcare,Biotechnology,NASDAQ,2320000000.0,37.02,436336.0,US
+GOF,Guggenheim Strategic Opportunities Fund,Financial,Closed-End Fund - Debt,NYSE,2320000000.0,10.94,1340919.0,US
+SHAK,Shake Shack Inc,Consumer Cyclical,Restaurants,NYSE,2320000000.0,54.18,2349425.0,US
+PBH,Prestige Consumer Healthcare Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,2310000000.0,48.86,442716.0,US
+HAPN,Happen Inc,Financial,Banks - Regional,NASDAQ,2280000000.0,19.73,2964781.0,US
+PBI,Pitney Bowes Inc,Industrials,Integrated Freight & Logistics,NYSE,2280000000.0,16.8,2124489.0,US
+RAMP,LiveRamp Holdings Inc,Technology,Software - Infrastructure,NYSE,2280000000.0,37.54,483205.0,US
+NMZ,Nuveen Municipal High Income Opportunity Fund,Financial,Closed-End Fund - Debt,NYSE,2270000000.0,10.55,457209.0,US
+CTOS,Custom Truck One Source Inc,Industrials,Rental & Leasing Services,NYSE,2270000000.0,9.96,1227900.0,US
+AEHR,Aehr Test Systems,Technology,Semiconductor Equipment & Materials,NASDAQ,2270000000.0,72.32,2133830.0,US
+FLYW,Flywire Corp,Technology,Software - Infrastructure,NASDAQ,2260000000.0,18.33,2235875.0,US
+MD,Pediatrix Medical Group Inc,Healthcare,Medical Care Facilities,NYSE,2250000000.0,27.39,674448.0,US
+JBLU,Jetblue Airways Corp,Industrials,Airlines,NASDAQ,2250000000.0,6.06,38239640.0,US
+OLN,Olin Corp,Basic Materials,Chemicals,NYSE,2250000000.0,19.75,2729200.0,US
+SGRY,Surgery Partners Inc,Healthcare,Medical Care Facilities,NASDAQ,2220000000.0,17.0,1144826.0,US
+PRKS,United Parks & Resorts Inc,Consumer Cyclical,Leisure,NYSE,2220000000.0,47.19,638099.0,US
+AGIO,Agios Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,2220000000.0,37.39,476100.0,US
+NWBI,Northwest Bancshares Inc,Financial,Banks - Regional,NASDAQ,2210000000.0,15.11,1127963.0,US
+TALO,Talos Energy Inc,Energy,Oil & Gas E&P,NYSE,2200000000.0,13.2,1487524.0,US
+SPSC,SPS Commerce Inc,Technology,Software - Application,NASDAQ,2200000000.0,60.05,338222.0,US
+PRDO,Perdoceo Education Corp,Consumer Defensive,Education & Training Services,NASDAQ,2190000000.0,35.0,590299.0,US
+GENB,Generate Biomedicines Inc,Healthcare,Biotechnology,NASDAQ,2170000000.0,16.92,1042228.0,US
+EZPW,EZCorp Inc,Financial,Credit Services,NASDAQ,2170000000.0,35.27,1076646.0,US
+BFLY,Butterfly Network Inc,Healthcare,Medical Devices,NYSE,2150000000.0,8.23,13044003.0,US
+HYMC,Hycroft Mining Holding Corp,Basic Materials,Gold,NASDAQ,2150000000.0,23.49,1025571.0,US
+HRMY,Harmony Biosciences Holdings Inc,Healthcare,Biotechnology,NASDAQ,2140000000.0000002,37.01,443898.0,US
+INTA,Intapp Inc,Technology,Software - Application,NASDAQ,2130000000.0,27.6,644912.0,US
+OCUL,Ocular Therapeutix Inc,Healthcare,Biotechnology,NASDAQ,2120000000.0,9.66,2406818.0,US
+ADMA,Adma Biologics Inc,Healthcare,Biotechnology,NASDAQ,2120000000.0,9.16,2620464.0,US
+QUBT,Quantum Computing Inc,Technology,Computer Hardware,NASDAQ,2109999999.9999998,9.37,8616081.0,US
+VRDN,Viridian Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2100000000.0,18.99,1725224.0,US
+MNR,Mach Natural Resources LP,Energy,Oil & Gas E&P,NYSE,2100000000.0,12.56,156565.0,US
+BOBS,Bob's Discount Furniture Inc,Consumer Cyclical,Specialty Retail,NYSE,2100000000.0,16.07,577211.0,US
+VERX,Vertex Inc,Technology,Software - Application,NASDAQ,2080000000.0,12.85,1398603.0,US
+FCF,First Commonwealth Financial Corp,Financial,Banks - Regional,NYSE,2080000000.0,20.49,433178.0,US
+AVAH,Aveanna Healthcare Holdings Inc,Healthcare,Medical Care Facilities,NASDAQ,2080000000.0,9.53,3132572.0,US
+TSHA,Taysha Gene Therapies Inc,Healthcare,Biotechnology,NASDAQ,2069999999.9999998,6.38,1743325.0,US
+NEOG,Neogen Corp,Healthcare,Medical Devices,NASDAQ,2069999999.9999998,9.51,1644166.0,US
+OMCL,Omnicell Inc,Healthcare,Health Information Services,NASDAQ,2060000000.0,45.24,752655.0,US
+WOLF,Wolfspeed Inc,Technology,Semiconductors,NYSE,2049999999.9999998,39.47,3653859.0,US
+SEM,Select Medical Holdings Corp,Healthcare,Medical Care Facilities,NYSE,2049999999.9999998,16.51,27839100.0,US
+WGS,GeneDx Holdings Corp,Healthcare,Diagnostics & Research,NASDAQ,2049999999.9999998,68.89,690369.0,US
+ALKT,Alkami Technology Inc,Technology,Software - Application,NASDAQ,2029999999.9999998,18.95,1459871.0,US
+STOK,Stoke Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2020000000.0,32.43,696903.0,US
+SRPT,Sarepta Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,2020000000.0,19.18,2846513.0,US
+TILE,Interface Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NASDAQ,2020000000.0,34.81,471217.0,US
+MH,McGraw Hill Inc,Consumer Defensive,Education & Training Services,NYSE,2020000000.0,10.56,1471134.0,US
+FCEL,Fuelcell Energy Inc,Industrials,Electrical Equipment & Parts,NASDAQ,2009999999.9999998,29.73,9441617.0,US
+VOYG,Voyager Technologies Inc,Industrials,Aerospace & Defense,NYSE,2009999999.9999998,33.9,1140203.0,US
+NEXT,NextDecade Corp,Energy,Oil & Gas Equipment & Services,NASDAQ,2009999999.9999998,7.59,1906501.0,US
+AMBQ,Ambiq Micro Inc,Technology,Semiconductors,NYSE,2000000000.0,83.82,355188.0,US
+AMLX,Amylyx Pharmaceuticals Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,2000000000.0,17.97,1375793.0,US
+PGEN,Precigen Inc,Healthcare,Biotechnology,NASDAQ,2000000000.0,5.6,5158194.0,US
+FUN,Six Flags Entertainment Corp,Consumer Cyclical,Leisure,NYSE,2000000000.0,19.55,3741249.0,US
+GT,Goodyear Tire & Rubber Co,Consumer Cyclical,Auto Parts,NASDAQ,1990000000.0,6.93,12715805.0,US
+NCNO,Ncino Inc,Technology,Software - Application,NASDAQ,1990000000.0,18.14,2623936.0,US
+ZD,Ziff Davis Inc,Communication Services,Advertising Agencies,NASDAQ,1980000000.0,53.78,645538.0,US
+NEO,Neogenomics Inc,Healthcare,Diagnostics & Research,NASDAQ,1970000000.0,15.16,3165411.0,US
+NUVB,Nuvation Bio Inc,Healthcare,Biotechnology,NYSE,1960000000.0,5.6,5518774.0,US
+HAWK,HawkEye 360 Inc,Industrials,Aerospace & Defense,NYSE,1960000000.0,19.97,574781.0,US
+SNDX,Syndax Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,1960000000.0,22.08,1571955.0,US
+GLUE,Monte Rosa Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1960000000.0,23.25,996294.0,US
+SNDA,Sonida Senior Living Inc,Healthcare,Medical Care Facilities,NYSE,1950000000.0,41.18,511251.0,US
+ABSI,Absci Corp,Healthcare,Biotechnology,NASDAQ,1950000000.0,11.54,5484461.0,US
+NUV,Nuveen Municipal Value Fund Inc,Financial,Closed-End Fund - Debt,NYSE,1940000000.0,9.22,514957.0,US
+MBC,MasterBrand Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,1940000000.0,9.44,2068525.0,US
+BAND,Bandwidth Inc,Technology,Software - Infrastructure,NASDAQ,1940000000.0,60.67,660079.0,US
+BCAX,Bicara Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1920000000.0,29.22,531312.0,US
+KSS,Kohl's Corp,Consumer Cyclical,Department Stores,NYSE,1920000000.0,16.9,5931296.0,US
+CBZ,Cbiz Inc,Industrials,Specialty Business Services,NYSE,1900000000.0,35.36,446374.0,US
+PDO,PIMCO Dynamic Income Opportunities Fund,Financial,Closed-End Fund - Debt,NYSE,1890000000.0,13.28,585526.0,US
+NOG,Northern Oil and Gas Inc,Energy,Oil & Gas E&P,NYSE,1890000000.0,17.37,4405501.0,US
+GSHD,Goosehead Insurance Inc,Financial,Insurance Brokers,NASDAQ,1890000000.0,53.0,410295.0,US
+NAC,Nuveen California Quality Municipal Income Fund,Financial,Closed-End Fund - Debt,NYSE,1890000000.0,12.12,274267.0,US
+STGW,Stagwell Inc,Communication Services,Advertising Agencies,NASDAQ,1880000000.0,7.58,954682.0,US
+ZYME,Zymeworks BC Inc,Healthcare,Biotechnology,NASDAQ,1860000000.0,25.33,622914.0,US
+FIVN,Five9 Inc,Technology,Software - Infrastructure,NASDAQ,1850000000.0,24.1,2109408.0,US
+AMPX,Amprius Technologies Inc,Industrials,Electrical Equipment & Parts,NYSE,1850000000.0,13.09,6363657.0,US
+AMSC,American Superconductor Corp,Industrials,Specialty Industrial Machinery,NASDAQ,1850000000.0,38.13,846258.0,US
+ANAB,AnaptysBio Inc,Healthcare,Biotechnology,NASDAQ,1840000000.0,62.31,559559.0,US
+TYRA,Tyra Biosciences Inc,Healthcare,Biotechnology,NASDAQ,1840000000.0,30.86,500718.0,US
+OCFC,OceanFirst Financial Corp,Financial,Banks - Regional,NASDAQ,1840000000.0,19.05,796298.0,US
+DMRA,Damora Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1830000000.0,29.8,725348.0,US
+HUN,Huntsman Corp,Basic Materials,Chemicals,NYSE,1830000000.0,10.58,3834902.0,US
+FLO,Flowers Foods Inc,Consumer Defensive,Packaged Foods,NYSE,1830000000.0,8.61,6023887.0,US
+URGN,UroGen Pharma Ltd,Healthcare,Biotechnology,NASDAQ,1820000000.0,37.41,845635.0,US
+USA,Liberty All-Star Equity Fund,Financial,Closed-End Fund - Equity,NYSE,1810000000.0,5.87,1760278.0,US
+TIC,TIC Solutions Inc,Industrials,Specialty Business Services,NYSE,1810000000.0,8.18,2122572.0,US
+VSTS,Vestis Corp,Industrials,Rental & Leasing Services,NYSE,1800000000.0,13.59,1152388.0,US
+EOSE,Eos Energy Enterprises Inc,Industrials,Electrical Equipment & Parts,NASDAQ,1790000000.0,5.06,28152528.0,US
+ULCC,Frontier Group Holdings Inc,Industrials,Airlines,NASDAQ,1790000000.0,7.81,2173748.0,US
+MAN,ManpowerGroup,Industrials,Staffing & Employment Services,NYSE,1790000000.0,38.44,1131204.0,US
+DV,DoubleVerify Holdings Inc,Communication Services,Advertising Agencies,NYSE,1790000000.0,11.67,5653641.0,US
+APPN,Appian Corp,Technology,Software - Infrastructure,NASDAQ,1790000000.0,24.38,468435.0,US
+MAZE,Maze Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1790000000.0,32.35,592071.0,US
+MQ,Marqeta Inc,Technology,Software - Infrastructure,NASDAQ,1780000000.0,16.83,1245148.0,US
+GAB,Gabelli Equity Trust Inc,Financial,Closed-End Fund - Equity,NYSE,1780000000.0,5.72,703884.0,US
+SHLS,Shoals Technologies Group Inc,Technology,Solar,NASDAQ,1780000000.0,10.58,5101401.0,US
+EVTC,Evertec Inc,Technology,Software - Infrastructure,NYSE,1770000000.0,28.8,464894.0,US
+TH,Target Hospitality Corp,Industrials,Specialty Business Services,NASDAQ,1770000000.0,17.74,1804524.0,US
+PURR,Hyperliquid Strategies Inc,Financial,Capital Markets,NASDAQ,1730000000.0,8.82,8722076.0,US
+AESI,Atlas Energy Solutions Inc,Energy,Oil & Gas Equipment & Services,NYSE,1730000000.0,13.82,3098077.0,US
+HOPE,Hope Bancorp Inc,Financial,Banks - Regional,NASDAQ,1730000000.0,13.53,956406.0,US
+PRG,PROG Holdings Inc,Industrials,Rental & Leasing Services,NYSE,1730000000.0,43.25,410731.0,US
+PLAB,Photronics Inc,Technology,Semiconductor Equipment & Materials,NASDAQ,1720000000.0,29.2,1630144.0,US
+BDJ,BlackRock Enhanced Equity Dividend Trust,Financial,Closed-End Fund - Equity,NYSE,1720000000.0,9.7,565872.0,US
+LINC,Lincoln Educational Services Corp,Consumer Defensive,Education & Training Services,NASDAQ,1720000000.0,54.11,618645.0,US
+FLOC,Flowco Holdings Inc,Energy,Oil & Gas Equipment & Services,NYSE,1710000000.0,18.97,918338.0,US
+BL,BlackLine Inc,Technology,Software - Application,NASDAQ,1710000000.0,29.1,743479.0,US
+COUR,Coursera Inc,Consumer Defensive,Education & Training Services,NYSE,1700000000.0,5.93,5237900.0,US
+KMPR,Kemper Corp,Financial,Insurance - Property & Casualty,NYSE,1700000000.0,28.8,1182795.0,US
+TRLV,Trulieve Cannabis Corp,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,1700000000.0,8.82,2292458.0,US
+WKC,World Kinect Corp,Energy,Oil & Gas Refining & Marketing,NYSE,1700000000.0,33.17,829641.0,US
+HCSG,Healthcare Services Group Inc,Healthcare,Medical Care Facilities,NASDAQ,1690000000.0,24.62,532035.0,US
+BCAT,BlackRock Capital Allocation Term Trust,Financial,Closed-End Fund - Equity,NYSE,1690000000.0,15.99,610701.0,US
+FTRE,Fortrea Holdings Inc,Healthcare,Biotechnology,NASDAQ,1690000000.0,17.85,923680.0,US
+VIR,Vir Biotechnology Inc,Healthcare,Biotechnology,NASDAQ,1690000000.0,10.02,1568320.0,US
+KRP,Kimbell Royalty Partners LP,Energy,Oil & Gas E&P,NYSE,1690000000.0,14.47,358008.0,US
+NSP,Insperity Inc,Industrials,Staffing & Employment Services,NYSE,1690000000.0,44.24,445864.0,US
+TDOC,Teladoc Health Inc,Healthcare,Health Information Services,NYSE,1680000000.0,9.29,4504746.0,US
+SKYT,SkyWater Technology Inc,Technology,Semiconductors,NASDAQ,1680000000.0,34.09,548919.0,US
+BW,Babcock & Wilcox Enterprises Inc,Industrials,Specialty Industrial Machinery,NYSE,1680000000.0,11.32,4105287.0,US
+ZBIO,Zenas Biopharma Inc,Healthcare,Biotechnology,NASDAQ,1670000000.0,26.45,605323.0,US
+HYT,BlackRock Corporate High Yield Fund Inc,Financial,Closed-End Fund - Debt,NYSE,1670000000.0,8.55,482773.0,US
+HROW,Harrow Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,1670000000.0,44.93,949422.0,US
+LIND,Lindblad Expeditions Holdings Inc,Consumer Cyclical,Travel Services,NASDAQ,1670000000.0,25.48,706476.0,US
+ASAN,Asana Inc,Technology,Software - Application,NYSE,1660000000.0,7.21,4704919.0,US
+FIGS,Figs Inc,Consumer Cyclical,Apparel Manufacturing,NYSE,1650000000.0,9.88,2662918.0,US
+ATRC,Atricure Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,1640000000.0,32.39,837120.0,US
+VPG,Vishay Precision Group Inc,Technology,Scientific & Technical Instruments,NYSE,1640000000.0,123.0,683631.0,US
+RQI,Cohen & Steers Quality Income Realty Fund Inc,Financial,Closed-End Fund - Equity,NYSE,1640000000.0,12.23,909230.0,US
+TSLX,Sixth Street Specialty Lending Inc,Financial,Asset Management,NYSE,1630000000.0,17.2,820445.0,US
+PRCH,Porch Group Inc,Financial,Insurance - Property & Casualty,NASDAQ,1630000000.0,14.88,2070314.0,US
+PWP,Perella Weinberg Partners,Financial,Capital Markets,NASDAQ,1630000000.0,17.22,1054400.0,US
+DXC,DXC Technology Co,Technology,Information Technology Services,NYSE,1630000000.0,10.04,8227861.0,US
+AEVA,Aeva Technologies Inc,Technology,Software - Infrastructure,NASDAQ,1630000000.0,24.2,1419162.0,US
+LPG,Dorian LPG Ltd,Energy,Oil & Gas Midstream,NYSE,1620000000.0,37.78,637108.0,US
+TRIP,TripAdvisor Inc,Consumer Cyclical,Travel Services,NASDAQ,1620000000.0,13.88,2196659.0,US
+RVLV,Revolve Group Inc,Consumer Cyclical,Internet Retail,NYSE,1620000000.0,22.65,608203.0,US
+SONO,Sonos Inc,Technology,Consumer Electronics,NASDAQ,1620000000.0,13.6,1531039.0,US
+INVA,Innoviva Inc,Healthcare,Biotechnology,NASDAQ,1610000000.0,21.82,660421.0,US
+AIP,Arteris Inc,Technology,Semiconductors,NASDAQ,1610000000.0,34.82,1092406.0,US
+LEG,Leggett & Platt Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,1610000000.0,11.8,2653753.0,US
+AVBP,ArriVent BioPharma Inc,Healthcare,Biotechnology,NASDAQ,1610000000.0,34.49,467321.0,US
+LIME,Neutron Holdings Inc,Industrials,Rental & Leasing Services,NASDAQ,1600000000.0,25.0,713419.0,US
+RXT,Rackspace Technology Inc,Technology,Software - Infrastructure,NASDAQ,1600000000.0,6.43,12493644.0,US
+EYE,National Vision Holdings Inc,Consumer Cyclical,Specialty Retail,NASDAQ,1600000000.0,19.97,1496263.0,US
+XPRO,Expro Group Holdings NV,Energy,Oil & Gas Equipment & Services,NYSE,1590000000.0,14.02,1104368.0,US
+PRGS,Progress Software Corp,Technology,Software - Infrastructure,NASDAQ,1590000000.0,38.74,662005.0,US
+TRIN,Trinity Capital Inc,Financial,Asset Management,NASDAQ,1580000000.0,17.63,1301276.0,US
+LZB,La-Z-Boy Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,1570000000.0,39.4,351910.0,US
+VIA,Via Transportation Inc,Technology,Software - Application,NYSE,1570000000.0,19.34,1107109.0,US
+BRBR,Bellring Brands Inc,Consumer Defensive,Packaged Foods,NYSE,1560000000.0,13.45,5145452.0,US
+HLMN,Hillman Solutions Corp,Industrials,Tools & Accessories,NASDAQ,1560000000.0,7.95,1325723.0,US
+ARDT,Ardent Health Inc,Healthcare,Medical Care Facilities,NYSE,1550000000.0,10.82,643403.0,US
+PGY,Pagaya Technologies Ltd,Technology,Software - Infrastructure,NASDAQ,1550000000.0,18.71,3488443.0,US
+NVAX,Novavax Inc,Healthcare,Biotechnology,NASDAQ,1540000000.0,9.35,2958019.0,US
+RCAT,Red Cat Holdings Inc,Industrials,Aerospace & Defense,NASDAQ,1540000000.0,10.11,11450709.0,US
+PCT,PureCycle Technologies Inc,Industrials,Pollution & Treatment Controls,NASDAQ,1540000000.0,7.74,3151855.0,US
+OI,O-I Glass Inc,Consumer Cyclical,Packaging & Containers,NYSE,1540000000.0,10.04,1386268.0,US
+MRVI,Maravai LifeSciences Holdings Inc,Healthcare,Biotechnology,NASDAQ,1520000000.0,5.9,2367374.0,US
+ADNT,Adient plc,Consumer Cyclical,Auto Parts,NYSE,1520000000.0,19.41,1005587.0,US
+PUMP,ProPetro Holding Corp,Energy,Oil & Gas Equipment & Services,NYSE,1510000000.0,12.29,8937030.0,US
+SVV,Savers Value Village Inc,Consumer Cyclical,Specialty Retail,NYSE,1510000000.0,9.79,631324.0,US
+HLIT,Harmonic Inc,Technology,Communication Equipment,NASDAQ,1510000000.0,13.95,1755183.0,US
+TBLA,Taboola.com Ltd,Communication Services,Internet Content & Information,NASDAQ,1510000000.0,5.53,5271883.0,US
+DFH,Dream Finders Homes Inc,Consumer Cyclical,Residential Construction,NYSE,1500000000.0,16.38,682561.0,US
+PSNL,Personalis Inc,Healthcare,Diagnostics & Research,NASDAQ,1500000000.0,14.34,4578101.0,US
+GBX,Greenbrier Cos. Inc,Industrials,Railroads,NYSE,1500000000.0,48.33,837111.0,US
+CDNA,Caredx Inc,Healthcare,Diagnostics & Research,NASDAQ,1500000000.0,29.06,723628.0,US
+WEN,Wendy's Co,Consumer Cyclical,Restaurants,NASDAQ,1500000000.0,7.9,20173138.0,US
+LILA,Liberty Latin America Ltd,Communication Services,Telecom Services,NASDAQ,1490000000.0,7.53,959434.0,US
+LILAK,Liberty Latin America Ltd,Communication Services,Telecom Services,NASDAQ,1490000000.0,7.4,1281555.0,US
+ENOV,Enovis Corp,Healthcare,Medical Devices,NYSE,1490000000.0,25.9,2155004.0,US
+CSWC,Capital Southwest Corp,Financial,Asset Management,NASDAQ,1480000000.0,23.78,737888.0,US
+ENR,Energizer Holdings Inc,Industrials,Electrical Equipment & Parts,NYSE,1460000000.0,21.34,667884.0,US
+XERS,Xeris Biopharma Holdings Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,1450000000.0,8.37,1914787.0,US
+YELP,Yelp Inc,Communication Services,Internet Content & Information,NYSE,1450000000.0,26.34,982703.0,US
+AI,C3.ai Inc,Technology,Software - Infrastructure,NYSE,1440000000.0,9.28,5060020.0,US
+OPFI,OppFi Inc,Financial,Credit Services,NYSE,1440000000.0,10.01,865182.0,US
+CRI,Carters Inc,Consumer Cyclical,Apparel Retail,NYSE,1440000000.0,39.1,1158036.0,US
+AMRC,Ameresco Inc,Industrials,Engineering & Construction,NYSE,1430000000.0,27.05,482998.0,US
+ARLO,Arlo Technologies Inc,Industrials,Building Products & Equipment,NYSE,1430000000.0,13.19,1302552.0,US
+MLKN,MillerKnoll Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NASDAQ,1430000000.0,20.91,628294.0,US
+ATEC,Alphatec Holdings Inc,Healthcare,Medical Devices,NASDAQ,1430000000.0,9.33,2727459.0,US
+CNXC,Concentrix Corp,Technology,Information Technology Services,NASDAQ,1430000000.0,23.42,2166789.0,US
+WLTH,Wealthfront Corp,Technology,Software - Application,NASDAQ,1430000000.0,9.55,1141901.0,US
+INSP,Inspire Medical Systems Inc,Healthcare,Medical Devices,NYSE,1420000000.0,49.45,1168474.0,US
+FMC,FMC Corp,Basic Materials,Agricultural Inputs,NYSE,1420000000.0,11.38,4451304.0,US
+GIII,G-III Apparel Group Ltd,Consumer Cyclical,Apparel Manufacturing,NASDAQ,1420000000.0,33.6,632138.0,US
+IART,Integra Lifesciences Holdings Corp,Healthcare,Medical Devices,NASDAQ,1410000000.0,18.18,882014.0,US
+MRTN,Marten Transport Ltd,Industrials,Trucking,NASDAQ,1400000000.0,17.22,482385.0,US
+AHCO,AdaptHealth Corp,Healthcare,Medical Devices,NASDAQ,1400000000.0,10.27,1207196.0,US
+WWW,Wolverine World Wide Inc,Consumer Cyclical,Footwear & Accessories,NYSE,1390000000.0,17.0,734990.0,US
+AMN,AMN Healthcare Services Inc,Healthcare,Medical Care Facilities,NYSE,1390000000.0,35.77,1154500.0,US
+REAL,Therealreal Inc,Consumer Cyclical,Luxury Goods,NASDAQ,1380000000.0,11.46,2475184.0,US
+WYFI,Whitefiber Inc,Technology,Information Technology Services,NASDAQ,1370000000.0,35.54,2181826.0,US
+TTI,Tetra Technologies Inc,Industrials,Conglomerates,NYSE,1370000000.0,9.4,1977136.0,US
+STAA,Staar Surgical Co,Healthcare,Medical Instruments & Supplies,NASDAQ,1360000000.0,27.34,760490.0,US
+BLFS,Biolife Solutions Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,1360000000.0,27.79,550305.0,US
+OMDA,Omada Health Inc,Healthcare,Health Information Services,NASDAQ,1360000000.0,22.85,727967.0,US
+APPS,Digital Turbine Inc,Technology,Software - Application,NASDAQ,1350000000.0,11.18,6293732.0,US
+SBH,Sally Beauty Holdings Inc,Consumer Cyclical,Specialty Retail,NYSE,1350000000.0,14.16,1861878.0,US
+BLKB,Blackbaud Inc,Technology,Software - Application,NASDAQ,1340000000.0,29.27,534134.0,US
+BV,BrightView Holdings Inc,Industrials,Specialty Business Services,NYSE,1340000000.0,14.42,979442.0,US
+HLF,Herbalife Ltd,Consumer Defensive,Packaged Foods,NYSE,1330000000.0,12.87,1187827.0,US
+ARDX,Ardelyx Inc,Healthcare,Biotechnology,NASDAQ,1320000000.0,5.34,3612995.0,US
+YSWY,Yesway Inc,Consumer Defensive,Grocery Stores,NASDAQ,1320000000.0,20.89,280126.0,US
+DCH,Dauch Corp,Consumer Cyclical,Auto Parts,NYSE,1310000000.0,5.51,3102849.0,US
+CAPR,Capricor Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1300000000.0,22.43,2126762.0,US
+ACVA,ACV Auctions Inc,Consumer Cyclical,Auto & Truck Dealerships,NYSE,1300000000.0,7.43,3192537.0,US
+JBIO,Jade Biosciences Inc,Healthcare,Biotechnology,NASDAQ,1300000000.0,21.3,1056288.0,US
+MSDL,Morgan Stanley Direct Lending Fund,Financial,Asset Management,NYSE,1300000000.0,15.38,416427.0,US
+PRA,Proassurance Corp,Financial,Insurance - Property & Casualty,NYSE,1290000000.0,25.0,3381976.0,US
+ECVT,Ecovyst Inc,Basic Materials,Specialty Chemicals,NYSE,1290000000.0,11.81,1285256.0,US
+MGTX,MeiraGTx Holdings plc,Healthcare,Biotechnology,NASDAQ,1290000000.0,13.89,656953.0,US
+GOLD,Gold.com Inc,Financial,Capital Markets,NYSE,1280000000.0,44.05,428682.0,US
+CRVS,Corvus Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,1280000000.0,15.17,1085264.0,US
+SVRA,Savara Inc,Healthcare,Biotechnology,NASDAQ,1270000000.0,6.2,1334838.0,US
+TDAY,USA TODAY Co Inc,Communication Services,Publishing,NYSE,1270000000.0,8.67,1442986.0,US
+SDGR,Schrodinger Inc,Healthcare,Health Information Services,NASDAQ,1270000000.0,17.0,983781.0,US
+CXM,Sprinklr Inc,Technology,Software - Application,NYSE,1260000000.0,5.4,2848428.0,US
+GCT,GigaCloud Technology Inc,Technology,Software - Infrastructure,NASDAQ,1250000000.0,34.08,703744.0,US
+CMP,Compass Minerals International Inc,Basic Materials,Other Industrial Metals & Mining,NYSE,1250000000.0,29.8,319336.0,US
+HLX,Helix Energy Solutions Group Inc,Energy,Oil & Gas Equipment & Services,NYSE,1250000000.0,8.51,907850.0,US
+JFR,Nuveen Floating Rate Income Fund,Financial,Closed-End Fund - Debt,NYSE,1240000000.0,7.7,527927.0,US
+CEVA,Ceva Inc,Technology,Semiconductors,NASDAQ,1240000000.0,44.64,891254.0,US
+AVLN,Avalyn Pharma Inc,Healthcare,Biotechnology,NASDAQ,1230000000.0,27.65,518810.0,US
+EPC,Edgewell Personal Care Co,Consumer Defensive,Household & Personal Products,NYSE,1230000000.0,26.67,680148.0,US
+ENVX,Enovix Corp,Industrials,Electrical Equipment & Parts,NASDAQ,1230000000.0,5.62,5223093.0,US
+QDEL,QuidelOrtho Corp,Healthcare,Medical Devices,NASDAQ,1230000000.0,18.0,1058709.0,US
+RES,RPC Inc,Energy,Oil & Gas Equipment & Services,NYSE,1220000000.0,5.5,1568758.0,US
+LIFE,Ethos Technologies Inc,Financial,Insurance Brokers,NASDAQ,1220000000.0,19.42,789797.0,US
+LMRI,Lumexa Imaging Holdings Inc,Healthcare,Medical Devices,NASDAQ,1220000000.0,12.7,515325.0,US
+VYX,NCR Voyix Corp,Technology,Information Technology Services,NYSE,1210000000.0,8.76,2327146.0,US
+EYPT,EyePoint Inc,Healthcare,Biotechnology,NASDAQ,1210000000.0,14.44,1587945.0,US
+LZ,LegalZoom.com Inc,Industrials,Specialty Business Services,NASDAQ,1210000000.0,7.04,2893376.0,US
+PRCT,Procept BioRobotics Corp,Healthcare,Medical Devices,NASDAQ,1210000000.0,21.21,1407683.0,US
+AORT,Artivion Inc,Healthcare,Medical Devices,NYSE,1200000000.0,24.66,690814.0,US
+SBET,Sharplink Inc,Financial,Capital Markets,NASDAQ,1200000000.0,5.67,9959877.0,US
+UPBD,Upbound Group Inc,Technology,Software - Application,NASDAQ,1200000000.0,20.53,777255.0,US
+NPKI,NPK International Inc,Industrials,Building Products & Equipment,NYSE,1190000000.0,14.14,881166.0,US
+AZTA,Azenta Inc,Healthcare,Medical Instruments & Supplies,NASDAQ,1180000000.0,25.67,526910.0,US
+AMPL,Amplitude Inc,Technology,Software - Application,NASDAQ,1180000000.0,8.91,1832789.0,US
+AVNS,Avanos Medical Inc,Healthcare,Medical Devices,NYSE,1170000000.0,24.92,408605.0,US
+SMPL,Simply Good Foods Co,Consumer Defensive,Packaged Foods,NASDAQ,1170000000.0,12.96,2265328.0,US
+NMAX,Newsmax Inc,Communication Services,Broadcasting,NYSE,1170000000.0,9.05,735478.0,US
+AVO,Mission Produce Inc,Consumer Defensive,Food Distribution,NASDAQ,1170000000.0,13.29,1915066.0,US
+UTZ,Utz Brands Inc,Consumer Defensive,Packaged Foods,NYSE,1170000000.0,8.12,1641066.0,US
+EVC,Entravision Communications Corp,Communication Services,Advertising Agencies,NYSE,1160000000.0,12.58,1909346.0,US
+ABX,Abacus Global Management Inc,Financial,Insurance - Life,NYSE,1150000000.0,12.0,797118.0,US
+ARHS,Arhaus Inc,Consumer Cyclical,Specialty Retail,NASDAQ,1150000000.0,8.15,1139746.0,US
+EVLV,Evolv Technologies Holdings Inc,Industrials,Security & Protection Services,NASDAQ,1150000000.0,6.38,2744223.0,US
+HTLD,Heartland Express Inc,Industrials,Trucking,NASDAQ,1150000000.0,14.9,407161.0,US
+AOSL,Alpha & Omega Semiconductor Ltd,Technology,Semiconductors,NASDAQ,1140000000.0,38.24,534511.0,US
+LWLG,Lightwave Logic Inc,Basic Materials,Specialty Chemicals,NASDAQ,1140000000.0,7.4,2917547.0,US
+PZZA,Papa John's International Inc,Consumer Cyclical,Restaurants,NASDAQ,1140000000.0,34.64,791327.0,US
+ORIC,ORIC Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,1130000000.0,10.91,2622017.0,US
+CBRL,Cracker Barrel Old Country Store Inc,Consumer Cyclical,Restaurants,NASDAQ,1130000000.0,50.57,926762.0,US
+OLMA,Olema Pharmaceuticals Inc,Healthcare,Biotechnology,NASDAQ,1120000000.0,12.77,1277605.0,US
+CERT,Certara Inc,Healthcare,Health Information Services,NASDAQ,1110000000.0,7.13,6479991.0,US
+FUBO,fuboTV Inc,Communication Services,Broadcasting,NYSE,1110000000.0,10.23,981860.0,US
+XNCR,Xencor Inc,Healthcare,Biotechnology,NASDAQ,1100000000.0,14.89,504597.0,US
+GPRE,Green Plains Inc,Basic Materials,Chemicals,NASDAQ,1100000000.0,15.75,817091.0,US
+SLDB,Solid Biosciences Inc,Healthcare,Biotechnology,NASDAQ,1090000000.0,11.07,2851161.0,US
+VOR,Vor Biopharma Inc,Healthcare,Biotechnology,NASDAQ,1090000000.0,20.1,1595132.0,US
+UPWK,Upwork Inc,Communication Services,Internet Content & Information,NASDAQ,1090000000.0,8.86,2355732.0,US
+CGEM,Cullinan Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1090000000.0,17.81,771769.0,US
+UAMY,United States Antimony Corp,Basic Materials,Other Industrial Metals & Mining,NYSE,1080000000.0,7.26,4347550.0,US
+ARRY,Array Technologies Inc,Technology,Solar,NASDAQ,1080000000.0,7.02,5285696.0,US
+CFFN,Capitol Federal Financial,Financial,Banks - Regional,NASDAQ,1070000000.0000001,8.46,619315.0,US
+ASST,Strive Inc,Financial,Asset Management,NASDAQ,1070000000.0000001,13.11,3861883.0,US
+OCSL,Oaktree Specialty Lending Corp,Financial,Asset Management,NASDAQ,1060000000.0,12.03,495994.0,US
+CNMD,Conmed Corp,Healthcare,Medical Devices,NYSE,1060000000.0,35.11,691860.0,US
+KDK,Kodiak AI Inc,Technology,Software - Infrastructure,NASDAQ,1060000000.0,5.32,619818.0,US
+TNDM,Tandem Diabetes Care Inc,Healthcare,Medical Devices,NASDAQ,1060000000.0,15.42,1322417.0,US
+NNE,Nano Nuclear Energy Inc,Industrials,Specialty Industrial Machinery,NASDAQ,1050000000.0,20.19,2181986.0,US
+AVTX,Avalo Therapeutics Inc,Healthcare,Biotechnology,NASDAQ,1050000000.0,19.96,1615154.0,US
+ADTN,ADTRAN Holdings Inc,Technology,Communication Equipment,NASDAQ,1040000000.0,12.89,955821.0,US
+GSBD,Goldman Sachs BDC Inc,Financial,Asset Management,NYSE,1030000000.0,9.18,1151617.0,US
+GO,Grocery Outlet Holding Corp,Consumer Defensive,Grocery Stores,NASDAQ,1030000000.0,10.38,1846311.0,US
+AVR,Anteris Technologies Global Corp,Healthcare,Medical Instruments & Supplies,NASDAQ,1030000000.0,10.57,2345845.0,US
+PCRX,Pacira BioSciences Inc,Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,1010000000.0,25.59,310814.0,US
+BKSY,BlackSky Technology Inc,Industrials,Specialty Business Services,NYSE,1010000000.0,27.16,1171022.0,US
+GRPN,Groupon Inc,Communication Services,Internet Content & Information,NASDAQ,1010000000.0,26.57,1771718.0,US

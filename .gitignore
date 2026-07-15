@@ -16,11 +16,7 @@ env/
 *.local
 
 # Generated data & outputs (regenerable via the pipeline)
-data/universe/*.csv
-data/signals/*.csv
 data/signals/*.json
-data/*.csv
-output/*.csv
 
 # Keep the directory scaffolding
 !**/.gitkeep
